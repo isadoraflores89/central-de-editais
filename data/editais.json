@@ -2,7 +2,7 @@
   "schema": 2,
   "licenca": "CC-BY-4.0",
   "atribuicao": "Central de Editais — Flores Educação e Cultura e Ponto de Cultura Lab Garra. Dados sob CC-BY 4.0; cite também a fonte original de cada registro (campo source_url).",
-  "total": 229,
+  "total": 230,
   "editais": [
     {
       "id": "2-premio-pretas-potencias-instituto-feira-preta-5cb0d7",
@@ -1144,7 +1144,7 @@
       "source_url": "https://on-the-move.org/news/berkeley-repertory-theatre-2027-summer-residency-lab-usa",
       "fontes_secundarias": [],
       "captured_at": "2026-11-24T19:51:40Z",
-      "updated_at": "2026-11-28T08:14:20Z",
+      "updated_at": "2026-11-28T17:15:26Z",
       "prioridade": 55,
       "curadoria": {
         "oculto": false,
@@ -1760,7 +1760,7 @@
       "source_url": "https://on-the-move.org/news/cca-wri-research-fellowship-2027-vacancy-canada",
       "fontes_secundarias": [],
       "captured_at": "2026-11-25T18:53:40Z",
-      "updated_at": "2026-11-28T08:14:20Z",
+      "updated_at": "2026-11-28T17:15:26Z",
       "prioridade": 35,
       "curadoria": {
         "oculto": false,
@@ -2021,7 +2021,7 @@
       "source_url": "https://seer.ufrgs.br/index.php/horizontesantropologicos/announcement/view/2127",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-11-28T08:14:02Z",
+      "updated_at": "2026-11-28T17:15:05Z",
       "prioridade": 10,
       "curadoria": {
         "oculto": false,
@@ -2103,7 +2103,7 @@
       "source_url": "https://seer.ufrgs.br/index.php/horizontesantropologicos/announcement/view/2234",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-11-28T08:14:02Z",
+      "updated_at": "2026-11-28T17:15:05Z",
       "prioridade": 0,
       "curadoria": {
         "oculto": false,
@@ -2194,7 +2194,7 @@
       "source_url": "https://periodicos.ufba.br/index.php/pculturais/announcement/view/937",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-11-28T08:14:02Z",
+      "updated_at": "2026-11-28T17:15:05Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -2277,7 +2277,7 @@
       "source_url": "https://periodicos.ufba.br/index.php/pculturais/announcement/view/972",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-11-28T08:14:02Z",
+      "updated_at": "2026-11-28T17:15:05Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -2562,7 +2562,7 @@
       "source_url": "https://on-the-move.org/news/communaute-de-communes-des-deux-rives-residency-photography-france",
       "fontes_secundarias": [],
       "captured_at": "2026-11-25T18:53:40Z",
-      "updated_at": "2026-11-28T08:14:20Z",
+      "updated_at": "2026-11-28T17:15:26Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -3000,7 +3000,7 @@
       "source_url": "https://revistas.usp.br/extraprensa/pt_BR/announcement/view/2105",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-11-28T08:14:02Z",
+      "updated_at": "2026-11-28T17:15:05Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -3082,7 +3082,7 @@
       "source_url": "https://revistas.usp.br/extraprensa/pt_BR/announcement/view/2088",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-11-28T08:14:02Z",
+      "updated_at": "2026-11-28T17:15:05Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -3165,7 +3165,7 @@
       "source_url": "https://periodicos.ufba.br/index.php/contemporaneaposcom/announcement/view/995",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-11-28T08:14:02Z",
+      "updated_at": "2026-11-28T17:15:05Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -3621,7 +3621,7 @@
       "source_url": "https://on-the-move.org/news/eit-culture-creativity-redpro-project-manager-job-remote",
       "fontes_secundarias": [],
       "captured_at": "2026-11-26T08:14:11Z",
-      "updated_at": "2026-11-28T08:14:20Z",
+      "updated_at": "2026-11-28T17:15:26Z",
       "prioridade": 55,
       "curadoria": {
         "oculto": false,
@@ -4058,7 +4058,7 @@
       "source_url": "https://on-the-move.org/news/european-commission-experts-new-european-bauhaus-prizes-2027",
       "fontes_secundarias": [],
       "captured_at": "2026-11-27T18:33:47Z",
-      "updated_at": "2026-11-28T08:14:20Z",
+      "updated_at": "2026-11-28T17:15:26Z",
       "prioridade": 65,
       "curadoria": {
         "oculto": false,
@@ -8353,14 +8353,14 @@
       "valor_por_projeto_max": null,
       "valor_total": null,
       "valor_texto": null,
-      "prazo_texto": "Inscrições As inscrições são gratuitas e vão de 10 a 23 de novembro de 2026, pelos formulá",
-      "data_limite": "2026-11-23",
+      "prazo_texto": "inscrições são gratuitas e permanecem abertas até 30 de novembro de 2026, devendo ser real",
+      "data_limite": "2026-11-30",
       "fluxo_continuo": false,
       "data_abertura": null,
-      "status": "encerrado",
-      "resumo": "Dourados abre edital para Pontos de Cultura com R$ 210 mil Pular para o conteúdo Pular para o menu Fechar Início Cidades CULTURA Dourados abre edital para selecionar seis Pontos e Pontões de Cultura com R$ 210 mil da Lei Aldir Blanc Inscrições são gratuitas e vão de 10 a 23 de novembro; coletivos informais também podem participar Ricardo Eugenio 13/11/2026 06:49 Compartilhar Compartilhar Siga A Crítica de Campo Grande no Google Veja nossas notícias com mais destaque nas suas buscas.",
-      "link_inscricao": "https://acritica.net/cultura/dourados-edital-pontos-pontoes-cultura-aldir-blanc-210-mil",
-      "link_edital": "https://acritica.net/cultura/dourados-edital-pontos-pontoes-cultura-aldir-blanc-210-mil",
+      "status": "prorrogado",
+      "resumo": "Abertas as inscrições para edital de ocupação 2027 do Teatro Paschoal Carlos Magno ✕ --> Cidade Abertas as inscrições para edital de ocupação 2027 do Teatro Paschoal Carlos Magno Inscrições gratuitas para projetos culturais no primeiro semestre de 2027 vão até 30 de novembro Por por redação Publicado em 03 de Novembro, 2026 às 16:01 Teatro Paschoal Carlos Magno ser?",
+      "link_inscricao": "https://www.acessa.com/cidade/2026/11/amp/343516-abertas-as-inscricoes-para-edital-de-ocupacao-2027-do-teatro-paschoal-carlos-magno.html",
+      "link_edital": "https://www.acessa.com/cidade/2026/11/amp/343516-abertas-as-inscricoes-para-edital-de-ocupacao-2027-do-teatro-paschoal-carlos-magno.html",
       "observacoes": "Lido de Portal da Produção Cultural — Radar de Editais em 2026-11-21 pelo buscador.",
       "imagem": null,
       "imagem_verificada_em": "2026-11-21T08:30:54Z",
@@ -8368,8 +8368,8 @@
       "source_url": "https://obidos.net.br/index.php/noticias/9017-obidos-abertas-inscricoes-para-edital-complementar-da-lei-aldir-blanc-com-investimento-de-mais-de-r-68-mil",
       "fontes_secundarias": [],
       "captured_at": "2026-11-21T08:14:25Z",
-      "updated_at": "2026-11-24T08:33:17Z",
-      "prioridade": 0,
+      "updated_at": "2026-11-28T17:36:25Z",
+      "prioridade": 35,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -8416,6 +8416,34 @@
           "antes": "prorrogado",
           "depois": "encerrado",
           "motivo": "prazo vencido"
+        },
+        {
+          "em": "2026-11-28T17:36:25Z",
+          "campo": "data_limite",
+          "antes": "2026-11-23",
+          "depois": "2026-11-30",
+          "motivo": "prorrogado"
+        },
+        {
+          "em": "2026-11-28T17:36:25Z",
+          "campo": "prazo_texto",
+          "antes": "Inscrições As inscrições são gratuitas e vão de 10 a 23 de novembro de 2026, pelos formulá",
+          "depois": "inscrições são gratuitas e permanecem abertas até 30 de novembro de 2026, devendo ser real",
+          "motivo": null
+        },
+        {
+          "em": "2026-11-28T17:36:25Z",
+          "campo": "link_inscricao",
+          "antes": "https://acritica.net/cultura/dourados-edital-pontos-pontoes-cultura-aldir-blanc-210-mil",
+          "depois": "https://www.acessa.com/cidade/2026/11/amp/343516-abertas-as-inscricoes-para-edital-de-ocupacao-2027-do-teatro-paschoal-carlos-magno.html",
+          "motivo": null
+        },
+        {
+          "em": "2026-11-28T17:36:25Z",
+          "campo": "status",
+          "antes": "encerrado",
+          "depois": "prorrogado",
+          "motivo": null
         }
       ],
       "aliases": [],
@@ -8553,9 +8581,9 @@
       "fluxo_continuo": false,
       "data_abertura": null,
       "status": "prorrogado",
-      "resumo": "Centro Cultural Câmara dos Deputados Agenda Cultural 2027 · Radar de Editais Radar de Editais Editais Abertos Um mapa dos editais culturais no Brasil e no mundo.",
-      "link_inscricao": "https://portaldaproducaocultural.com.br/editais/46a88524-48c6-454c-ab80-567d43b31ea4",
-      "link_edital": "https://portaldaproducaocultural.com.br/editais/46a88524-48c6-454c-ab80-567d43b31ea4",
+      "resumo": "SÍM Residency Reykjavík — Open Call 2026 · Radar de Editais Radar de Editais Editais Abertos Um mapa dos editais culturais no Brasil e no mundo.",
+      "link_inscricao": "https://portaldaproducaocultural.com.br/editais/834a226b-1be8-4ec2-9fcb-8771148c31ff",
+      "link_edital": "https://portaldaproducaocultural.com.br/editais/834a226b-1be8-4ec2-9fcb-8771148c31ff",
       "observacoes": "Lido de Portal da Produção Cultural — Radar de Editais em 2026-11-21 pelo buscador.",
       "imagem": "https://storage.googleapis.com/gpt-engineer-file-uploads/8NprHyN1PFdfKJxm715li33VEmy2/social-images/social-1783549103684-producao-cultural-mock.webp",
       "imagem_verificada_em": "2026-11-21T08:30:54Z",
@@ -8563,7 +8591,7 @@
       "source_url": "https://portaldaproducaocultural.com.br/editais/38b43378-53cc-48c2-ba43-cab6c609e106",
       "fontes_secundarias": [],
       "captured_at": "2026-11-21T08:14:25Z",
-      "updated_at": "2026-11-28T08:32:41Z",
+      "updated_at": "2026-11-28T17:36:25Z",
       "prioridade": 35,
       "curadoria": {
         "oculto": false,
@@ -8610,6 +8638,13 @@
           "campo": "status",
           "antes": "encerrado",
           "depois": "prorrogado",
+          "motivo": null
+        },
+        {
+          "em": "2026-11-28T17:36:25Z",
+          "campo": "link_inscricao",
+          "antes": "https://portaldaproducaocultural.com.br/editais/46a88524-48c6-454c-ab80-567d43b31ea4",
+          "depois": "https://portaldaproducaocultural.com.br/editais/834a226b-1be8-4ec2-9fcb-8771148c31ff",
           "motivo": null
         }
       ],
@@ -8668,9 +8703,9 @@
       "fluxo_continuo": false,
       "data_abertura": null,
       "status": "prorrogado",
-      "resumo": "Biguaçu (SC) – 3 editais PNAB Ciclo 2: projetos, Pontos e premiação · Radar de Editais Radar de Editais Editais Abertos Um mapa dos editais culturais no Brasil e no mundo.",
-      "link_inscricao": "https://portaldaproducaocultural.com.br/editais/03b3bee6-5817-465b-b776-ddd8e9bcae10",
-      "link_edital": "https://portaldaproducaocultural.com.br/editais/03b3bee6-5817-465b-b776-ddd8e9bcae10",
+      "resumo": "Edital de Ocupação 2027/1 – Teatro Paschoal Carlos Magno (Juiz de Fora) · Radar de Editais Radar de Editais Editais Abertos Um mapa dos editais culturais no Brasil e no mundo.",
+      "link_inscricao": "https://portaldaproducaocultural.com.br/editais/24f779e9-2d2b-42d9-8a07-f606f85f4863",
+      "link_edital": "https://portaldaproducaocultural.com.br/editais/24f779e9-2d2b-42d9-8a07-f606f85f4863",
       "observacoes": "Lido de Portal da Produção Cultural — Radar de Editais em 2026-11-21 pelo buscador.",
       "imagem": "https://storage.googleapis.com/gpt-engineer-file-uploads/8NprHyN1PFdfKJxm715li33VEmy2/social-images/social-1783549103684-producao-cultural-mock.webp",
       "imagem_verificada_em": "2026-11-21T08:30:54Z",
@@ -8678,7 +8713,7 @@
       "source_url": "https://portaldaproducaocultural.com.br/editais/76048896-16f4-4ba6-902f-a3919ae07b4e",
       "fontes_secundarias": [],
       "captured_at": "2026-11-21T08:14:25Z",
-      "updated_at": "2026-11-28T08:32:41Z",
+      "updated_at": "2026-11-28T17:36:25Z",
       "prioridade": 35,
       "curadoria": {
         "oculto": false,
@@ -8732,6 +8767,13 @@
           "campo": "status",
           "antes": "encerrado",
           "depois": "prorrogado",
+          "motivo": null
+        },
+        {
+          "em": "2026-11-28T17:36:25Z",
+          "campo": "link_inscricao",
+          "antes": "https://portaldaproducaocultural.com.br/editais/03b3bee6-5817-465b-b776-ddd8e9bcae10",
+          "depois": "https://portaldaproducaocultural.com.br/editais/24f779e9-2d2b-42d9-8a07-f606f85f4863",
           "motivo": null
         }
       ],
@@ -8967,6 +9009,85 @@
       "fontes_secundarias": [],
       "captured_at": "2026-11-28T08:14:37Z",
       "updated_at": "2026-11-28T08:14:37Z",
+      "prioridade": 35,
+      "curadoria": {
+        "oculto": false,
+        "destaque": false,
+        "tags": [],
+        "nota": null
+      },
+      "marcadores": [
+        "coleta:pagina",
+        "fonte:portal-da-producao-cultural-radar-de-editais"
+      ],
+      "valores_coletados": {},
+      "historico": [],
+      "aliases": [],
+      "revisao_pendente": false
+    },
+    {
+      "id": "https-portaldaproducaocultural-com-br-editais-ffa5e9ec-b366-15c839",
+      "titulo": "Educação",
+      "orgao": "Portal da Produção Cultural — Radar de Editais",
+      "vertical": "fomento",
+      "idiomas": [
+        "pt"
+      ],
+      "pais_organizador": "BR",
+      "elegivel_brasileiros": null,
+      "formato": null,
+      "taxa_inscricao": null,
+      "taxa_moeda": null,
+      "cobre": [],
+      "moeda": null,
+      "valor_original": null,
+      "valor_brl_estimado": null,
+      "cotacao_data": null,
+      "modalidade": null,
+      "formato_academico": null,
+      "periodico": null,
+      "evento": null,
+      "issn": null,
+      "qualis": null,
+      "indexadores": [],
+      "apc": null,
+      "apc_moeda": null,
+      "data_resumo": null,
+      "data_texto_completo": null,
+      "data_evento": null,
+      "tema_dossie": null,
+      "organizadores": [],
+      "link_normas": null,
+      "tipo_apoio": null,
+      "mecanismo": [],
+      "leis_estaduais": [],
+      "exige_projeto_aprovado": null,
+      "abrangencia": "nacional",
+      "ufs": [],
+      "cidades": [],
+      "areas": [],
+      "publico_prioritario": [],
+      "proponente": [],
+      "valor_por_projeto_min": null,
+      "valor_por_projeto_max": null,
+      "valor_total": null,
+      "valor_texto": null,
+      "prazo_texto": "Inscrições até 29/11/2026 Mais Informações Múltiplas Cultura Botucatu Premiação Pontos de",
+      "data_limite": "2026-11-29",
+      "fluxo_continuo": false,
+      "data_abertura": null,
+      "status": "aberto",
+      "resumo": "ETH Zurich – Excellence Scholarship (ESOP) – Mestrado, outono 2027 · Radar de Editais Radar de Editais Editais Abertos Um mapa dos editais culturais no Brasil e no mundo.",
+      "link_inscricao": "https://portaldaproducaocultural.com.br/editais/ffa5e9ec-b366-4411-b5ef-400a94d45632",
+      "link_edital": "https://portaldaproducaocultural.com.br/editais/ffa5e9ec-b366-4411-b5ef-400a94d45632",
+      "observacoes": "Lido de Portal da Produção Cultural — Radar de Editais em 2026-11-28 pelo buscador.",
+      "imagem": "https://storage.googleapis.com/gpt-engineer-file-uploads/8NprHyN1PFdfKJxm715li33VEmy2/social-images/social-1783549103684-producao-cultural-mock.webp",
+      "imagem_verificada_em": "2026-11-28T17:36:25Z",
+      "fonte": "portal-da-producao-cultural-radar-de-editais",
+      "source_url": "https://portaldaproducaocultural.com.br/editais/ffa5e9ec-b366-4411-b5ef-400a94d45632",
+      "fontes_secundarias": [],
+      "captured_at": "2026-11-28T17:15:43Z",
+      "updated_at": "2026-11-28T17:15:43Z",
       "prioridade": 35,
       "curadoria": {
         "oculto": false,
@@ -9281,9 +9402,9 @@
       "fluxo_continuo": false,
       "data_abertura": null,
       "status": "prorrogado",
-      "resumo": "Prosas | Entre para a conversa Menu {{'editais' | translate}} {{ 'esqueceu-senha.possui-perfil' | translate }}?",
-      "link_inscricao": "https://produtos.prosas.com.br/editais/edital?edital_id=19867",
-      "link_edital": "https://produtos.prosas.com.br/editais/edital?edital_id=19867",
+      "resumo": "Prosas | Edital - EDITAL 009/2026 DE SOLICITAÇÃO DE PAUTA DO TEATRO Menu {{'editais' | translate}} EDITAL 009/2026 DE SOLICITAÇÃO DE PAUTA DO TEATRO MUNICIPAL DE ITAJAÍ - 2º SEMESTRE DE 2026 Edit mode_edit Manage settings Edit mode_edit {{ 'empreendedor.show.inscricoes' | translate }}: {{oportunidade.inicio_inscricoes | date:\"dd/MM/yyyy HH:mm\"}} {{ 'painel-configuracoes.de-ate' | translate }} {{oportunidade.encerramento_das_inscricoes | date:\"dd/MM/yyyy HH:mm\"}} {{ 'aba-meus-editais.inscricoes-prorrogadas' | translate }}: {{oportunidade.data_publicacao_prorrogacao | date:\"dd/MM/yyyy HH:mm\"}} …",
+      "link_inscricao": "https://prosas.com.br/editais/17380",
+      "link_edital": "https://prosas.com.br/editais/17380",
       "observacoes": "Lido de LabEC — Oportunidades em 2026-11-19 pelo buscador. Sem prazo confirmado: confira na fonte e aprove com campos.data_limite.",
       "imagem": null,
       "imagem_verificada_em": "2026-11-19T20:52:39Z",
@@ -9291,7 +9412,7 @@
       "source_url": "https://produtos.prosas.com.br/editais/edital?edital_id=19865",
       "fontes_secundarias": [],
       "captured_at": "2026-11-19T20:35:47Z",
-      "updated_at": "2026-11-28T08:32:41Z",
+      "updated_at": "2026-11-28T17:36:25Z",
       "prioridade": 35,
       "curadoria": {
         "oculto": false,
@@ -9563,6 +9684,13 @@
           "campo": "link_inscricao",
           "antes": "https://mapacultural.secult.ce.gov.br/oportunidade/8065",
           "depois": "https://produtos.prosas.com.br/editais/edital?edital_id=19867",
+          "motivo": null
+        },
+        {
+          "em": "2026-11-28T17:36:25Z",
+          "campo": "link_inscricao",
+          "antes": "https://produtos.prosas.com.br/editais/edital?edital_id=19867",
+          "depois": "https://prosas.com.br/editais/17380",
           "motivo": null
         }
       ],
@@ -15555,7 +15683,7 @@
       "source_url": "https://on-the-move.org/news/mbzuai-site-specific-artwork-commission-2027-uae",
       "fontes_secundarias": [],
       "captured_at": "2026-11-27T18:33:47Z",
-      "updated_at": "2026-11-28T08:14:20Z",
+      "updated_at": "2026-11-28T17:15:26Z",
       "prioridade": 50,
       "curadoria": {
         "oculto": false,
@@ -15721,7 +15849,7 @@
       "source_url": "https://on-the-move.org/resources/funding/mobility-funding-guide-france",
       "fontes_secundarias": [],
       "captured_at": "2026-11-27T18:33:47Z",
-      "updated_at": "2026-11-28T08:14:20Z",
+      "updated_at": "2026-11-28T17:15:26Z",
       "prioridade": 35,
       "curadoria": {
         "oculto": false,
@@ -16249,7 +16377,7 @@
       "source_url": "https://periodicos.unemat.br/recs/pt_BR/announcement/view/84",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-11-28T08:14:02Z",
+      "updated_at": "2026-11-28T17:15:05Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -16420,7 +16548,7 @@
       "source_url": "https://on-the-move.org/news/new-orleans-jazz-heritage-archive-fellowship-research-grant-2027-usa",
       "fontes_secundarias": [],
       "captured_at": "2026-11-25T08:16:23Z",
-      "updated_at": "2026-11-28T08:14:20Z",
+      "updated_at": "2026-11-28T17:15:26Z",
       "prioridade": 20,
       "curadoria": {
         "oculto": false,
@@ -16502,7 +16630,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1033",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-11-28T08:14:02Z",
+      "updated_at": "2026-11-28T17:15:05Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -16599,7 +16727,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1066",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-11-28T08:14:02Z",
+      "updated_at": "2026-11-28T17:15:05Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -17228,7 +17356,7 @@
       "source_url": "https://periodicos.ufba.br/index.php/contemporaneaposcom/announcement/view/934",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-11-28T08:14:02Z",
+      "updated_at": "2026-11-28T17:15:05Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -17310,7 +17438,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1056",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-11-28T08:14:02Z",
+      "updated_at": "2026-11-28T17:15:05Z",
       "prioridade": 35,
       "curadoria": {
         "oculto": false,
@@ -17500,7 +17628,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1088",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-11-28T08:14:02Z",
+      "updated_at": "2026-11-28T17:15:05Z",
       "prioridade": 35,
       "curadoria": {
         "oculto": false,
@@ -17694,7 +17822,7 @@
       "source_url": "https://on-the-move.org/resources/funding/risk-and-displaced-artists-and-culture-professionals",
       "fontes_secundarias": [],
       "captured_at": "2026-11-27T18:33:47Z",
-      "updated_at": "2026-11-28T08:14:20Z",
+      "updated_at": "2026-11-28T17:15:26Z",
       "prioridade": 20,
       "curadoria": {
         "oculto": false,
@@ -19194,7 +19322,7 @@
       "source_url": "https://on-the-move.org/news/studio17-residency-2027-norway",
       "fontes_secundarias": [],
       "captured_at": "2026-11-24T08:15:38Z",
-      "updated_at": "2026-11-28T08:14:20Z",
+      "updated_at": "2026-11-28T17:15:26Z",
       "prioridade": 35,
       "curadoria": {
         "oculto": false,
@@ -19277,7 +19405,7 @@
       "source_url": "https://periodicos.ufba.br/index.php/contemporaneaposcom/announcement/view/1019",
       "fontes_secundarias": [],
       "captured_at": "2026-11-13T16:50:27Z",
-      "updated_at": "2026-11-28T08:14:02Z",
+      "updated_at": "2026-11-28T17:15:05Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
