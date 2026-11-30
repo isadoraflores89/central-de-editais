@@ -1,23 +1,9 @@
 {
- "atualizado_em": "2026-11-29",
+ "atualizado_em": "2026-11-30",
  "fonte": "busca diária na web (agente Claude)",
  "licenca": "CC BY 4.0",
- "total": 33,
+ "total": 35,
  "itens": [
-  {
-   "titulo": "Programa de Estágio",
-   "organizacao": "Itaú Cultural",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "remoto": false,
-   "area": "gestao_cultural",
-   "regime": "estagio",
-   "prazo": "2026-11-30",
-   "salario": "",
-   "resumo": "Programa de estágio do Itaú Cultural em várias áreas.",
-   "link": "https://itaucultural.gupy.io/jobs/12150807?jobBoardSource=gupy_public_page",
-   "visto_em": "2026-10-29"
-  },
   {
    "titulo": "Credenciamento de pareceristas e habilitadores (PNAB e Profice)",
    "organizacao": "Secretaria de Estado da Cultura do Paraná",
@@ -30,7 +16,7 @@
    "salario": "",
    "resumo": "Credenciamento em fluxo contínuo de pareceristas de qualquer estado para analisar projetos da PNAB e do Profice, pelo SIC.Cultura.",
    "link": "https://www.cultura.pr.gov.br/Noticia/Governo-do-Estado-lanca-edital-de-pareceristas-para-analise-de-editais-da-PNAB-e-do-Profice",
-   "visto_em": "2026-10-29"
+   "visto_em": "2026-11-30"
   },
   {
    "titulo": "Estágio em Mediação Cultural",
@@ -465,6 +451,48 @@
    "resumo": "Coordenação assistente de atividades culturais em CEU da Zona Norte de São Paulo, pelo Instituto Baccarelli.",
    "link": "https://www.idealist.org/pt/ong-emprego/286f47cd9dfd44dabd01f648b2b2bd91-coordenador-assistente-de-cultura-sp-zona-norte-instituto-baccarelli-sao-paulo",
    "visto_em": "2026-11-05"
+  },
+  {
+   "titulo": "Consultor(a) Individual — Perfil Centro Vivo / Ciências Humanas",
+   "organizacao": "IPHAN (projeto 914BRZ4027, cooperação com a UNESCO)",
+   "cidade": "Brasília",
+   "uf": "DF",
+   "remoto": false,
+   "area": "patrimonio",
+   "regime": "pj",
+   "prazo": "",
+   "salario": "",
+   "resumo": "Consultoria listada como aberta no site do IPHAN para atuação no Centro Vivo, com perfil de ciências humanas, no âmbito do projeto de cooperação com a UNESCO.",
+   "link": "https://www.gov.br/iphan/pt-br/acesso-a-informacao/editais-e-selecoes/abertos/projeto-914brz4027-edital-no-30-2026-perfil-humanas-iphan-sede-brasilia-df/30-tor-consultor-a-individual-centro-vivo-perfil-30_sem-valor.pdf",
+   "visto_em": "2026-11-30"
+  },
+  {
+   "titulo": "Consultor(a) Individual — Engenharia Civil (remoto)",
+   "organizacao": "IPHAN (projeto 914BRZ4027, cooperação com a UNESCO)",
+   "cidade": "",
+   "uf": "",
+   "remoto": true,
+   "area": "patrimonio",
+   "regime": "pj",
+   "prazo": "",
+   "salario": "",
+   "resumo": "Consultoria listada como aberta no site do IPHAN para projetos de engenharia civil ligados a bens de patrimônio cultural, em modalidade remota.",
+   "link": "https://www.gov.br/iphan/pt-br/acesso-a-informacao/editais-e-selecoes/abertos/projeto-914brz4027-edital-no-18-2026-perfil-engenharia-civil-modalidade-remoto/18-tor-consultor-a-individual-engenheiro-projetos-1-perfil-18_sem-valor.pdf",
+   "visto_em": "2026-11-30"
+  },
+  {
+   "titulo": "Credenciamento de Especialistas Técnicos, Artísticos e Culturais (CultSP Pro)",
+   "organizacao": "Instituto de Desenvolvimento e Gestão (IDG) / CultSP Pro — Secretaria de Cultura de São Paulo",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "remoto": false,
+   "area": "gestao_cultural",
+   "regime": "credenciamento",
+   "prazo": "",
+   "salario": "",
+   "resumo": "Credenciamento não exclusivo de especialistas técnicos, artísticos e criativos (artes cênicas, audiovisual, música, museus, artes visuais, entre outros) para convocação sob demanda pelo programa CultSP Pro.",
+   "link": "https://www.cultsppro.org.br/wp-content/uploads/2026/05/Edital-03-2026_ESPECIALISTAS-TECNICOS-3.docx.pdf",
+   "visto_em": "2026-11-30"
   }
  ]
 }
