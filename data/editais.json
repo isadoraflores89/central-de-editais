@@ -2,7 +2,7 @@
   "schema": 2,
   "licenca": "CC-BY-4.0",
   "atribuicao": "Central de Editais — Flores Educação e Cultura e Ponto de Cultura Lab Garra. Dados sob CC-BY 4.0; cite também a fonte original de cada registro (campo source_url).",
-  "total": 248,
+  "total": 250,
   "editais": [
     {
       "id": "2-premio-pretas-potencias-instituto-feira-preta-5cb0d7",
@@ -635,7 +635,7 @@
       "fontes_secundarias": [],
       "captured_at": "2026-11-11T16:45:44Z",
       "updated_at": "2026-11-17T08:14:53Z",
-      "prioridade": 35,
+      "prioridade": 25,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -1220,7 +1220,7 @@
       "data_limite": "2026-11-30",
       "fluxo_continuo": false,
       "data_abertura": "2026-11-04",
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "Bernheim Arboretum and Research Forest’s artist in residence programme annually awards artists the opportunity to live and create site-specific work inspired by their total immersion experience in the natural environment.",
       "link_inscricao": "https://bernheim.org/news/call-for-2027-artist-in-residence/",
       "link_edital": "https://on-the-move.org/news/bernheim-arboretum-and-research-forest-artist-residence-programme-2027-usa",
@@ -1231,8 +1231,8 @@
       "source_url": "https://on-the-move.org/news/bernheim-arboretum-and-research-forest-artist-residence-programme-2027-usa",
       "fontes_secundarias": [],
       "captured_at": "2026-11-04T16:40:10Z",
-      "updated_at": "2026-11-11T08:15:44Z",
-      "prioridade": 20,
+      "updated_at": "2026-12-01T08:36:33Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -1243,7 +1243,15 @@
         "coleta:onthemove"
       ],
       "valores_coletados": {},
-      "historico": [],
+      "historico": [
+        {
+          "em": "2026-12-01T08:36:33Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
+        }
+      ],
       "aliases": [],
       "revisao_pendente": false
     },
@@ -1406,7 +1414,7 @@
       "data_limite": "2026-11-30",
       "fluxo_continuo": false,
       "data_abertura": "2026-11-05",
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "Blois Danse is organising the 8th edition of the International Choreographic Festival of Blois – Blois Danse -, a two-week event dedicated to dance with performances, master classes, film screenings and other activities.",
       "link_inscricao": "https://www.bloisdanse.com/opencall",
       "link_edital": "https://on-the-move.org/news/blois-danse-international-choreographic-festival-2027-france",
@@ -1417,8 +1425,8 @@
       "source_url": "https://on-the-move.org/news/blois-danse-international-choreographic-festival-2027-france",
       "fontes_secundarias": [],
       "captured_at": "2026-11-05T17:00:54Z",
-      "updated_at": "2026-11-11T08:15:44Z",
-      "prioridade": 45,
+      "updated_at": "2026-12-01T08:36:33Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -1429,7 +1437,15 @@
         "coleta:onthemove"
       ],
       "valores_coletados": {},
-      "historico": [],
+      "historico": [
+        {
+          "em": "2026-12-01T08:36:33Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
+        }
+      ],
       "aliases": [],
       "revisao_pendente": false
     },
@@ -1659,7 +1675,7 @@
       "data_limite": "2026-11-30",
       "fluxo_continuo": false,
       "data_abertura": null,
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "Chamada da CBMM para projetos de cultura e artes, educação, saúde, esporte, formação para o trabalho, desenvolvimento comunitário e assistência social. Inscrição pela plataforma Prosas.",
       "link_inscricao": "https://prosas.com.br/editais/17327",
       "link_edital": null,
@@ -1676,8 +1692,8 @@
         }
       ],
       "captured_at": "2026-09-24T12:00:00-03:00",
-      "updated_at": "2026-09-24T12:00:00-03:00",
-      "prioridade": 35,
+      "updated_at": "2026-12-01T08:36:33Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -1689,7 +1705,15 @@
         "aba:editais"
       ],
       "valores_coletados": {},
-      "historico": [],
+      "historico": [
+        {
+          "em": "2026-12-01T08:36:33Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
+        }
+      ],
       "aliases": [],
       "revisao_pendente": false
     },
@@ -1749,7 +1773,7 @@
       "data_limite": "2026-11-30",
       "fluxo_continuo": false,
       "data_abertura": "2026-11-25",
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "The CCA-WRI Research Fellowship Programme is calling for applications from researchers, architects, landscape architects, urban planners, urban decision makers, cultural producers, and artists for the 2027 edition, which will take place at the CCA in Montréal for one to three months between July and October 2027.",
       "link_inscricao": "https://www.cca.qc.ca/en/101525/cca-wri-research-fellowship-program",
       "link_edital": "https://on-the-move.org/news/cca-wri-research-fellowship-2027-vacancy-canada",
@@ -1760,8 +1784,8 @@
       "source_url": "https://on-the-move.org/news/cca-wri-research-fellowship-2027-vacancy-canada",
       "fontes_secundarias": [],
       "captured_at": "2026-11-25T18:53:40Z",
-      "updated_at": "2026-11-29T17:21:34Z",
-      "prioridade": 35,
+      "updated_at": "2026-12-01T08:36:33Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -1772,7 +1796,15 @@
         "coleta:onthemove"
       ],
       "valores_coletados": {},
-      "historico": [],
+      "historico": [
+        {
+          "em": "2026-12-01T08:36:33Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
+        }
+      ],
       "aliases": [],
       "revisao_pendente": false
     },
@@ -1833,7 +1865,7 @@
       "data_limite": "2026-11-30",
       "fluxo_continuo": false,
       "data_abertura": "2026-11-20",
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "fwd supports international mobility for emerging literary artists (writers and translators in fwd languages) and for literary professionals in fwd member countries.",
       "link_inscricao": "https://www.cela-europe.com/fwd/",
       "link_edital": "https://on-the-move.org/news/cela-fwd-mobility-grant-emerging-literary-artists-and-event-organisers",
@@ -1844,8 +1876,8 @@
       "source_url": "https://on-the-move.org/news/cela-fwd-mobility-grant-emerging-literary-artists-and-event-organisers",
       "fontes_secundarias": [],
       "captured_at": "2026-11-20T17:24:42Z",
-      "updated_at": "2026-11-25T08:16:23Z",
-      "prioridade": 45,
+      "updated_at": "2026-12-01T08:36:33Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -1856,7 +1888,15 @@
         "coleta:onthemove"
       ],
       "valores_coletados": {},
-      "historico": [],
+      "historico": [
+        {
+          "em": "2026-12-01T08:36:33Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
+        }
+      ],
       "aliases": [],
       "revisao_pendente": false
     },
@@ -2021,7 +2061,7 @@
       "source_url": "https://seer.ufrgs.br/index.php/horizontesantropologicos/announcement/view/2127",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-11-30T21:46:18Z",
+      "updated_at": "2026-12-01T08:13:43Z",
       "prioridade": 10,
       "curadoria": {
         "oculto": false,
@@ -2103,7 +2143,7 @@
       "source_url": "https://seer.ufrgs.br/index.php/horizontesantropologicos/announcement/view/2234",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-11-30T21:46:18Z",
+      "updated_at": "2026-12-01T08:13:43Z",
       "prioridade": 0,
       "curadoria": {
         "oculto": false,
@@ -2551,7 +2591,7 @@
       "data_limite": "2026-11-30",
       "fluxo_continuo": false,
       "data_abertura": "2026-11-25",
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "The Communauté de communes des Deux Rives is launching a call for applications for a photography residency-mission in a rural area of Occitanie, France, under the theme ‘Nos regards font territoire’.",
       "link_inscricao": "https://www.culture.gouv.fr/catalogue-des-demarches-et-subventions/appels-a-projet-partenaires/residence-mission-photographie-a-la-communaute-de-communes-des-deux-rives",
       "link_edital": "https://on-the-move.org/news/communaute-de-communes-des-deux-rives-residency-photography-france",
@@ -2562,8 +2602,8 @@
       "source_url": "https://on-the-move.org/news/communaute-de-communes-des-deux-rives-residency-photography-france",
       "fontes_secundarias": [],
       "captured_at": "2026-11-25T18:53:40Z",
-      "updated_at": "2026-11-30T21:46:37Z",
-      "prioridade": 25,
+      "updated_at": "2026-12-01T08:36:33Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -2574,7 +2614,15 @@
         "coleta:onthemove"
       ],
       "valores_coletados": {},
-      "historico": [],
+      "historico": [
+        {
+          "em": "2026-12-01T08:36:33Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
+        }
+      ],
       "aliases": [],
       "revisao_pendente": false
     },
@@ -3000,7 +3048,7 @@
       "source_url": "https://revistas.usp.br/extraprensa/pt_BR/announcement/view/2105",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-11-30T21:46:18Z",
+      "updated_at": "2026-12-01T08:13:43Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -3082,7 +3130,7 @@
       "source_url": "https://revistas.usp.br/extraprensa/pt_BR/announcement/view/2088",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-11-30T21:46:18Z",
+      "updated_at": "2026-12-01T08:13:43Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -3621,7 +3669,7 @@
       "source_url": "https://on-the-move.org/news/eit-culture-creativity-redpro-project-manager-job-remote",
       "fontes_secundarias": [],
       "captured_at": "2026-11-26T08:14:11Z",
-      "updated_at": "2026-11-30T21:46:37Z",
+      "updated_at": "2026-12-01T08:18:45Z",
       "prioridade": 55,
       "curadoria": {
         "oculto": false,
@@ -4058,7 +4106,7 @@
       "source_url": "https://on-the-move.org/news/european-commission-experts-new-european-bauhaus-prizes-2027",
       "fontes_secundarias": [],
       "captured_at": "2026-11-27T18:33:47Z",
-      "updated_at": "2026-11-30T21:46:37Z",
+      "updated_at": "2026-12-01T08:18:45Z",
       "prioridade": 65,
       "curadoria": {
         "oculto": false,
@@ -4699,7 +4747,7 @@
       "fontes_secundarias": [],
       "captured_at": "2026-11-06T16:27:45Z",
       "updated_at": "2026-11-12T08:19:22Z",
-      "prioridade": 65,
+      "prioridade": 55,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -5352,7 +5400,7 @@
       "source_url": "https://on-the-move.org/news/george-town-festival-2027-international-open-call-malaysia",
       "fontes_secundarias": [],
       "captured_at": "2026-11-30T08:16:05Z",
-      "updated_at": "2026-11-30T21:46:37Z",
+      "updated_at": "2026-12-01T08:18:45Z",
       "prioridade": 55,
       "curadoria": {
         "oculto": false,
@@ -6422,7 +6470,7 @@
       "data_limite": "2026-11-30",
       "fluxo_continuo": false,
       "data_abertura": null,
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "Edital Teatro Municipal Itajaí 2026: Guia de Pauta · Capitaai Índice do artigo + Quem pode aplicar (e quem deveria nem tentar) Perfis aceitos pelo edital Quem não se encaixa O que esse edital realmente financia Áreas temáticas elegíveis Faixas de valor e contrapartidas Como aplicar passo a passo Os 5 erros que mais reprovam projetos similares Como aumentar suas chances de aprovação Antes de começar a escrever Durante a escrita do projeto Antes de submeter Perguntas frequentes sobre o edital Quem exatamente pode aplicar neste edital?",
       "link_inscricao": "https://capitaai.com.br/captacao/edital-0092026-solicitacao-pauta-teatro-municipal-itajai-semestre-s373lh",
       "link_edital": "https://capitaai.com.br/captacao/edital-0092026-solicitacao-pauta-teatro-municipal-itajai-semestre-s373lh",
@@ -6433,8 +6481,8 @@
       "source_url": "https://capitaai.com.br/captacao/edital-0092026-solicitacao-pauta-teatro-municipal-itajai-semestre-s373lh",
       "fontes_secundarias": [],
       "captured_at": "2026-11-22T08:15:17Z",
-      "updated_at": "2026-11-22T08:15:17Z",
-      "prioridade": 35,
+      "updated_at": "2026-12-01T08:36:33Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -6446,7 +6494,15 @@
         "fonte:capitaai"
       ],
       "valores_coletados": {},
-      "historico": [],
+      "historico": [
+        {
+          "em": "2026-12-01T08:36:33Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
+        }
+      ],
       "aliases": [],
       "revisao_pendente": false
     },
@@ -8786,6 +8842,86 @@
       "revisao_pendente": true
     },
     {
+      "id": "https-gestaodepatrocinios-petrobras-com-br-pt-b71c29",
+      "titulo": "Plataforma de inscrição e gestão de patrocínios",
+      "orgao": "Petrobras Cultural",
+      "vertical": "fomento",
+      "idiomas": [
+        "pt"
+      ],
+      "pais_organizador": "BR",
+      "elegivel_brasileiros": null,
+      "formato": null,
+      "taxa_inscricao": null,
+      "taxa_moeda": null,
+      "cobre": [],
+      "moeda": null,
+      "valor_original": null,
+      "valor_brl_estimado": null,
+      "cotacao_data": null,
+      "modalidade": null,
+      "formato_academico": null,
+      "periodico": null,
+      "evento": null,
+      "issn": null,
+      "qualis": null,
+      "indexadores": [],
+      "apc": null,
+      "apc_moeda": null,
+      "data_resumo": null,
+      "data_texto_completo": null,
+      "data_evento": null,
+      "tema_dossie": null,
+      "organizadores": [],
+      "link_normas": null,
+      "tipo_apoio": null,
+      "mecanismo": [],
+      "leis_estaduais": [],
+      "exige_projeto_aprovado": null,
+      "abrangencia": "nacional",
+      "ufs": [],
+      "cidades": [],
+      "areas": [],
+      "publico_prioritario": [],
+      "proponente": [],
+      "valor_por_projeto_min": null,
+      "valor_por_projeto_max": null,
+      "valor_total": null,
+      "valor_texto": null,
+      "prazo_texto": null,
+      "data_limite": null,
+      "fluxo_continuo": false,
+      "data_abertura": null,
+      "status": "indefinido",
+      "resumo": "Gestão de Patrocínios Patrocínios de Comunicação Olá, receba as nossas boas-vindas!",
+      "link_inscricao": "https://gestaodepatrocinios.petrobras.com.br/pt",
+      "link_edital": "https://gestaodepatrocinios.petrobras.com.br/pt",
+      "observacoes": "Lido de Petrobras Cultural em 2026-12-01 pelo buscador. Sem prazo confirmado: confira na fonte e aprove com campos.data_limite.",
+      "imagem": null,
+      "imagem_verificada_em": null,
+      "fonte": "petrobras-cultural",
+      "source_url": "https://gestaodepatrocinios.petrobras.com.br/pt",
+      "fontes_secundarias": [],
+      "captured_at": "2026-12-01T08:19:02Z",
+      "updated_at": "2026-12-01T08:19:02Z",
+      "prioridade": 25,
+      "curadoria": {
+        "oculto": false,
+        "destaque": false,
+        "tags": [],
+        "nota": null
+      },
+      "marcadores": [
+        "coleta:pagina",
+        "fonte:petrobras-cultural",
+        "aguardando_aprovacao"
+      ],
+      "valores_coletados": {},
+      "historico": [],
+      "aliases": [],
+      "revisao_pendente": true
+    },
+    {
       "id": "https-goias-gov-br-cultura-arranjosregionais-2543bf",
       "titulo": "Edital Arranjos Regionais FSA",
       "orgao": "Secretaria de Estado da Cultura de Goiás",
@@ -9400,7 +9536,7 @@
       "data_limite": "2026-11-30",
       "fluxo_continuo": false,
       "data_abertura": null,
-      "status": "prorrogado",
+      "status": "encerrado",
       "resumo": "Abertas as inscrições para edital de ocupação 2027 do Teatro Paschoal Carlos Magno ✕ --> Cidade Abertas as inscrições para edital de ocupação 2027 do Teatro Paschoal Carlos Magno Inscrições gratuitas para projetos culturais no primeiro semestre de 2027 vão até 30 de novembro Por por redação Publicado em 03 de Novembro, 2026 às 16:01 Teatro Paschoal Carlos Magno ser?",
       "link_inscricao": "https://www.acessa.com/cidade/2026/11/amp/343516-abertas-as-inscricoes-para-edital-de-ocupacao-2027-do-teatro-paschoal-carlos-magno.html",
       "link_edital": "https://www.acessa.com/cidade/2026/11/amp/343516-abertas-as-inscricoes-para-edital-de-ocupacao-2027-do-teatro-paschoal-carlos-magno.html",
@@ -9411,8 +9547,8 @@
       "source_url": "https://obidos.net.br/index.php/noticias/9017-obidos-abertas-inscricoes-para-edital-complementar-da-lei-aldir-blanc-com-investimento-de-mais-de-r-68-mil",
       "fontes_secundarias": [],
       "captured_at": "2026-11-21T08:14:25Z",
-      "updated_at": "2026-11-28T17:36:25Z",
-      "prioridade": 35,
+      "updated_at": "2026-12-01T08:36:33Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -9487,6 +9623,13 @@
           "antes": "encerrado",
           "depois": "prorrogado",
           "motivo": null
+        },
+        {
+          "em": "2026-12-01T08:36:33Z",
+          "campo": "status",
+          "antes": "prorrogado",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
         }
       ],
       "aliases": [],
@@ -10482,10 +10625,10 @@
       "data_limite": "2026-11-30",
       "fluxo_continuo": false,
       "data_abertura": null,
-      "status": "prorrogado",
-      "resumo": "Prosas | Edital - EDITAL Nº009/2026-EJs/DEX/PROEC/ UEMS EDITAL DE Menu {{'editais' | translate}} EDITAL Nº009/2026-EJs/DEX/PROEC/ UEMS EDITAL DE FLUXO CONTÍNUO PARA PROJETOS DE EXTENSÃO VINCULADOS À CRIAÇÃO DE EMPRESAS JUNIORES NO ÂMBITO DA UNIVERSIDADE ESTADUAL DE MATO GROSSO DO SUL – EJs/DEX/PROEC/UEMS Editar mode_edit Gerenciar settings Editar mode_edit {{ 'empreendedor.show.inscricoes' | translate }}: {{oportunidade.inicio_inscricoes | date:\"dd/MM/yyyy HH:mm\"}} {{ 'painel-configuracoes.de-ate' | translate }} {{oportunidade.encerramento_das_inscricoes | date:\"dd/MM/yyyy HH:mm\"}} {{ 'aba-me…",
-      "link_inscricao": "https://prosas.com.br/editais/17307",
-      "link_edital": "https://prosas.com.br/editais/17307",
+      "status": "encerrado",
+      "resumo": "Prosas | Entre para a conversa Menu {{'editais' | translate}} {{ 'esqueceu-senha.possui-perfil' | translate }}?",
+      "link_inscricao": "https://produtos.prosas.com.br/editais/edital?edital_id=20066",
+      "link_edital": "https://produtos.prosas.com.br/editais/edital?edital_id=20066",
       "observacoes": "Lido de LabEC — Oportunidades em 2026-11-19 pelo buscador. Sem prazo confirmado: confira na fonte e aprove com campos.data_limite.",
       "imagem": null,
       "imagem_verificada_em": "2026-11-19T20:52:39Z",
@@ -10493,8 +10636,8 @@
       "source_url": "https://produtos.prosas.com.br/editais/edital?edital_id=19865",
       "fontes_secundarias": [],
       "captured_at": "2026-11-19T20:35:47Z",
-      "updated_at": "2026-11-30T22:01:14Z",
-      "prioridade": 35,
+      "updated_at": "2026-12-01T08:36:33Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -10801,6 +10944,20 @@
           "antes": "https://produtos.prosas.com.br/editais/edital?edital_id=19804",
           "depois": "https://prosas.com.br/editais/17307",
           "motivo": null
+        },
+        {
+          "em": "2026-12-01T08:36:33Z",
+          "campo": "link_inscricao",
+          "antes": "https://prosas.com.br/editais/17307",
+          "depois": "https://produtos.prosas.com.br/editais/edital?edital_id=20066",
+          "motivo": null
+        },
+        {
+          "em": "2026-12-01T08:36:33Z",
+          "campo": "status",
+          "antes": "prorrogado",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
         }
       ],
       "aliases": [],
@@ -11859,6 +12016,87 @@
       "historico": [],
       "aliases": [],
       "revisao_pendente": true
+    },
+    {
+      "id": "https-www-cultura-sc-gov-br-programacao-4100-filme-sergio-205e50",
+      "titulo": "Filme \"Antigas Brincadeiras\" - Mostra História do Prêmio Catarinense de Cinema 2026 19:00 Cinema Gilberto Gerlach - No Centro Integrado de Cultura (CIC)",
+      "orgao": "Fundação Catarinense de Cultura",
+      "vertical": "fomento",
+      "idiomas": [
+        "pt"
+      ],
+      "pais_organizador": "BR",
+      "elegivel_brasileiros": null,
+      "formato": null,
+      "taxa_inscricao": null,
+      "taxa_moeda": null,
+      "cobre": [],
+      "moeda": null,
+      "valor_original": null,
+      "valor_brl_estimado": null,
+      "cotacao_data": null,
+      "modalidade": null,
+      "formato_academico": null,
+      "periodico": null,
+      "evento": null,
+      "issn": null,
+      "qualis": null,
+      "indexadores": [],
+      "apc": null,
+      "apc_moeda": null,
+      "data_resumo": null,
+      "data_texto_completo": null,
+      "data_evento": null,
+      "tema_dossie": null,
+      "organizadores": [],
+      "link_normas": null,
+      "tipo_apoio": null,
+      "mecanismo": [],
+      "leis_estaduais": [],
+      "exige_projeto_aprovado": null,
+      "abrangencia": "estadual",
+      "ufs": [
+        "SC"
+      ],
+      "cidades": [],
+      "areas": [],
+      "publico_prioritario": [],
+      "proponente": [],
+      "valor_por_projeto_min": null,
+      "valor_por_projeto_max": null,
+      "valor_total": null,
+      "valor_texto": null,
+      "prazo_texto": "ategoria : CIC Data: 04/12/2026 19:00 Local Cinema Gilberto Gerlach - No Centro Int",
+      "data_limite": "2026-12-04",
+      "fluxo_continuo": false,
+      "data_abertura": null,
+      "status": "aberto",
+      "resumo": "FCC - Fundação Catarinense de Cultura - Filme \"Antigas Brincadeiras\" - Mostra História do Prêmio Catarinense de Cinema 2026 Pesquisar...",
+      "link_inscricao": "https://www.cultura.sc.gov.br/programacao/4100-filme-sergio-ricardo-uma-outra-historia-do-cinema-novo-mostra-historia-do-premio-catarinense-de-cinema-2032?date=2026-12-04-19-00",
+      "link_edital": "https://www.cultura.sc.gov.br/programacao/4100-filme-sergio-ricardo-uma-outra-historia-do-cinema-novo-mostra-historia-do-premio-catarinense-de-cinema-2032?date=2026-12-04-19-00",
+      "observacoes": "Lido de Fundação Catarinense de Cultura em 2026-12-01 pelo buscador.",
+      "imagem": "https://www.cultura.sc.gov.br/images/noticias/2026/Dez/filme_antigas_brincadeiras.jpg",
+      "imagem_verificada_em": "2026-12-01T08:36:33Z",
+      "fonte": "fundacao-catarinense-de-cultura",
+      "source_url": "https://www.cultura.sc.gov.br/programacao/4100-filme-sergio-ricardo-uma-outra-historia-do-cinema-novo-mostra-historia-do-premio-catarinense-de-cinema-2032?date=2026-12-04-19-00",
+      "fontes_secundarias": [],
+      "captured_at": "2026-12-01T08:19:02Z",
+      "updated_at": "2026-12-01T08:19:02Z",
+      "prioridade": 10,
+      "curadoria": {
+        "oculto": false,
+        "destaque": false,
+        "tags": [],
+        "nota": null
+      },
+      "marcadores": [
+        "coleta:pagina",
+        "fonte:fundacao-catarinense-de-cultura"
+      ],
+      "valores_coletados": {},
+      "historico": [],
+      "aliases": [],
+      "revisao_pendente": false
     },
     {
       "id": "https-www-cultura-sp-gov-br-1dmy-amp-pswid-z7-590210",
@@ -14489,7 +14727,7 @@
       "data_limite": "2026-11-30",
       "fluxo_continuo": false,
       "data_abertura": null,
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "Call for 2027 curatorial research fellowship | Flanders Arts Institute Our offices are open!",
       "link_inscricao": "https://www.kunsten.be/en/calls/call-for-2027-curatorial-research-fellowship",
       "link_edital": "https://www.kunsten.be/en/calls/call-for-2027-curatorial-research-fellowship",
@@ -14500,8 +14738,8 @@
       "source_url": "https://www.kunsten.be/en/calls/call-for-2027-curatorial-research-fellowship",
       "fontes_secundarias": [],
       "captured_at": "2026-11-26T08:14:27Z",
-      "updated_at": "2026-11-26T08:14:27Z",
-      "prioridade": 10,
+      "updated_at": "2026-12-01T08:36:33Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -14513,7 +14751,15 @@
         "fonte:flanders-state-of-the-art-kunstenpunt"
       ],
       "valores_coletados": {},
-      "historico": [],
+      "historico": [
+        {
+          "em": "2026-12-01T08:36:33Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
+        }
+      ],
       "aliases": [],
       "revisao_pendente": false
     },
@@ -15651,7 +15897,7 @@
       "data_limite": "2026-11-30",
       "fluxo_continuo": false,
       "data_abertura": "2026-11-20",
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "Centro Huarte and Idensitat are calling for applications for their Artistic Research and Production Residencies, one in Huarte, the other in Barcelona.",
       "link_inscricao": "https://www.idensitat.net/en/current-projects/transversal-aesthetics-2/1930-transversal-aesthetics-2027",
       "link_edital": "https://on-the-move.org/news/idensitatcentro-huarte-transversal-aesthetics-2027-research-and-production-residencies-spain",
@@ -15662,8 +15908,8 @@
       "source_url": "https://on-the-move.org/news/idensitatcentro-huarte-transversal-aesthetics-2027-research-and-production-residencies-spain",
       "fontes_secundarias": [],
       "captured_at": "2026-11-20T17:24:42Z",
-      "updated_at": "2026-11-24T19:51:40Z",
-      "prioridade": 25,
+      "updated_at": "2026-12-01T08:36:33Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -15674,7 +15920,15 @@
         "coleta:onthemove"
       ],
       "valores_coletados": {},
-      "historico": [],
+      "historico": [
+        {
+          "em": "2026-12-01T08:36:33Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
+        }
+      ],
       "aliases": [],
       "revisao_pendente": false
     },
@@ -16300,7 +16554,7 @@
       "source_url": "https://on-the-move.org/news/koinono-residency-responding-traditional-dovecotes-greece",
       "fontes_secundarias": [],
       "captured_at": "2026-11-30T08:16:05Z",
-      "updated_at": "2026-11-30T21:46:37Z",
+      "updated_at": "2026-12-01T08:18:45Z",
       "prioridade": 55,
       "curadoria": {
         "oculto": false,
@@ -16650,7 +16904,7 @@
       "data_limite": "2026-11-30",
       "fluxo_continuo": false,
       "data_abertura": "2026-10-30",
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "Les Rencontres d’Arles is calling for applications from exhibition curators for their Curatorial Research Fellowship to be undertaken throughout 2027.",
       "link_inscricao": "https://www.rencontres-arles.com/en/bourse-de-recherche-curatoriale-2027",
       "link_edital": "https://on-the-move.org/news/les-rencontres-darles-curatorial-research-fellowship-2027-france",
@@ -16661,8 +16915,8 @@
       "source_url": "https://on-the-move.org/news/les-rencontres-darles-curatorial-research-fellowship-2027-france",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:41:13Z",
-      "updated_at": "2026-11-06T08:25:27Z",
-      "prioridade": 10,
+      "updated_at": "2026-12-01T08:36:33Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -16673,7 +16927,15 @@
         "coleta:onthemove"
       ],
       "valores_coletados": {},
-      "historico": [],
+      "historico": [
+        {
+          "em": "2026-12-01T08:36:33Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
+        }
+      ],
       "aliases": [],
       "revisao_pendente": false
     },
@@ -16928,7 +17190,7 @@
       "source_url": "https://on-the-move.org/news/maja-arte-contemporanea-photography-residency-2027-women-artists-italy",
       "fontes_secundarias": [],
       "captured_at": "2026-11-30T08:16:05Z",
-      "updated_at": "2026-11-30T21:46:37Z",
+      "updated_at": "2026-12-01T08:18:45Z",
       "prioridade": 20,
       "curadoria": {
         "oculto": false,
@@ -17125,7 +17387,7 @@
       "source_url": "https://on-the-move.org/news/mbzuai-site-specific-artwork-commission-2027-uae",
       "fontes_secundarias": [],
       "captured_at": "2026-11-27T18:33:47Z",
-      "updated_at": "2026-11-30T21:46:37Z",
+      "updated_at": "2026-12-01T08:18:45Z",
       "prioridade": 50,
       "curadoria": {
         "oculto": false,
@@ -17291,7 +17553,7 @@
       "source_url": "https://on-the-move.org/resources/funding/mobility-funding-guide-france",
       "fontes_secundarias": [],
       "captured_at": "2026-11-27T18:33:47Z",
-      "updated_at": "2026-11-30T21:46:37Z",
+      "updated_at": "2026-12-01T08:18:45Z",
       "prioridade": 35,
       "curadoria": {
         "oculto": false,
@@ -17819,7 +18081,7 @@
       "source_url": "https://periodicos.unemat.br/recs/pt_BR/announcement/view/84",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-11-30T21:46:18Z",
+      "updated_at": "2026-12-01T08:13:43Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -17996,7 +18258,7 @@
       "source_url": "https://on-the-move.org/news/narva-art-residency-artistic-research-fellowship-2027-commoning-securities-green-practices-and",
       "fontes_secundarias": [],
       "captured_at": "2026-11-30T08:16:05Z",
-      "updated_at": "2026-11-30T21:46:37Z",
+      "updated_at": "2026-12-01T08:18:45Z",
       "prioridade": 55,
       "curadoria": {
         "oculto": false,
@@ -18161,7 +18423,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1033",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-11-30T21:46:18Z",
+      "updated_at": "2026-12-01T08:13:43Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -18258,7 +18520,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1066",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-11-30T21:46:18Z",
+      "updated_at": "2026-12-01T08:13:43Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -18958,7 +19220,7 @@
       "data_limite": "2026-11-30",
       "fluxo_continuo": false,
       "data_abertura": "2026-05-26",
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "Dossiê \"Cultura e Economia Noturnas: Dinâmicas Urbanas, Sociais, Identitárias e Territoriais\" Organizadores: Élvis Christian Madureira Ramos (UFMS), Wellington dos Santos Figueiredo (Centro Paula Souza/SP). Eli Fernando Tavano Toledo (IFSP). Este dossiê propõe reunir pesquisas e análises sobre as múltiplas interfaces entre cultura e economia noturnas em ambientes urbanos. O foco concentra-se nas dinâmicas, agentes e expressões que ocupam as cidades à noite, entendendo-a como um espaço cronotópico distinto, marcado por relações próprias de trabalho, lazer e circuitos econômicos, além de diferentes agenciamentos, cenas e territorialidades. O dossiê busca estimular o diálogo interdisciplinar e promover reflexões críticas sobre a noite como espaço cultural de criatividade, experimentação, sociabilidade, pluralidade e vitalidade econômica. São bem-vindas contribuições teóricas, empíricas, metodológicas e aplicadas com o intuito de ampliar o entendimento sobre as culturas e economias…",
       "link_inscricao": "https://periodicos.uff.br/pragmatizes/announcement/view/1056",
       "link_edital": "https://periodicos.uff.br/pragmatizes/announcement/view/1056",
@@ -18969,8 +19231,8 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1056",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-11-30T21:46:18Z",
-      "prioridade": 35,
+      "updated_at": "2026-12-01T08:36:33Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -18995,6 +19257,13 @@
           "antes": "https://200.20.0.39/pragmatizes/announcement/view/1056",
           "depois": "https://periodicos.uff.br/pragmatizes/announcement/view/1056",
           "motivo": null
+        },
+        {
+          "em": "2026-12-01T08:36:33Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
         }
       ],
       "aliases": [],
@@ -19148,7 +19417,7 @@
       "data_limite": "2026-11-30",
       "fluxo_continuo": false,
       "data_abertura": "2026-09-10",
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "Artigos livres, Resenhas e Entrevistas A Revista Pragmatizes recebe artigos livres, resenhas e entrevistas em fluxo contínuo. Próximos dossiês: Dossiê: Cultura e Economia Noturnas: Dinâmicas Urbanas, Sociais, Identitárias e Territoriais Organizadores: Élvis Christian Madureira Ramos (UFMS), Wellington dos Santos Figueiredo (Centro Paula Souza/SP). Eli Fernando Tavano Toledo (IFSP). Ementa: Este dossiê propõe reunir pesquisas e análises sobre as múltiplas interfaces entre cultura e economia noturnas em ambientes urbanos. O foco concentra-se nas dinâmicas, agentes e expressões que ocupam as cidades à noite, entendendo-a como um espaço cronotópico distinto, marcado por relações próprias de trabalho, lazer e circuitos econômicos, além de diferentes agenciamentos, cenas e territorialidades. O dossiê busca estimular o diálogo interdisciplinar e promover reflexões críticas sobre a noite como espaço cultural de criatividade, experimentação, sociabilidade, pluralidade e vitalidade econômica.…",
       "link_inscricao": "https://periodicos.uff.br/pragmatizes/announcement/view/1088",
       "link_edital": "https://periodicos.uff.br/pragmatizes/announcement/view/1088",
@@ -19159,8 +19428,8 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1088",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-11-30T21:46:18Z",
-      "prioridade": 35,
+      "updated_at": "2026-12-01T08:36:33Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -19185,6 +19454,13 @@
           "antes": "https://200.20.0.39/pragmatizes/announcement/view/1088",
           "depois": "https://periodicos.uff.br/pragmatizes/announcement/view/1088",
           "motivo": null
+        },
+        {
+          "em": "2026-12-01T08:36:33Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
         }
       ],
       "aliases": [],
@@ -19353,7 +19629,7 @@
       "source_url": "https://on-the-move.org/resources/funding/risk-and-displaced-artists-and-culture-professionals",
       "fontes_secundarias": [],
       "captured_at": "2026-11-27T18:33:47Z",
-      "updated_at": "2026-11-30T21:46:37Z",
+      "updated_at": "2026-12-01T08:18:45Z",
       "prioridade": 20,
       "curadoria": {
         "oculto": false,
@@ -19722,7 +19998,7 @@
       "data_limite": "2026-11-30",
       "fluxo_continuo": false,
       "data_abertura": "2026-11-20",
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "The Käte Hamburger Centre for Cultural Practices of Reparation (KHK CURE) at Saarland University (UdS) has an open call for international and interdisciplinary fellows to join the centre in Saarbrücken, Germany.",
       "link_inscricao": "https://cure.uni-saarland.de/en/fellows/call-for-applications/",
       "link_edital": "https://on-the-move.org/news/saarland-university-post-doctorate-fellowship-reparation-20272028-germany",
@@ -19733,8 +20009,8 @@
       "source_url": "https://on-the-move.org/news/saarland-university-post-doctorate-fellowship-reparation-20272028-germany",
       "fontes_secundarias": [],
       "captured_at": "2026-11-20T17:24:42Z",
-      "updated_at": "2026-11-24T08:15:38Z",
-      "prioridade": 55,
+      "updated_at": "2026-12-01T08:36:33Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -19745,7 +20021,15 @@
         "coleta:onthemove"
       ],
       "valores_coletados": {},
-      "historico": [],
+      "historico": [
+        {
+          "em": "2026-12-01T08:36:33Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
+        }
+      ],
       "aliases": [],
       "revisao_pendente": false
     },
@@ -19982,7 +20266,7 @@
       "data_limite": "2026-11-30",
       "fluxo_continuo": false,
       "data_abertura": "2026-10-30",
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "Horizons ‘Arts-Nature’ in Sancy, scheduled from 19 June to 26 September 2027, is calling for works of ephemeral plastic works created specifically for the Massif du Sancy open-air art exhibition.",
       "link_inscricao": "https://horizons.wiin.io/en/applications/horizons-2027?page-section=general-conditions-regulations",
       "link_edital": "https://on-the-move.org/news/sancy-tourist-office-horizons-2027-arts-nature-public-art-france",
@@ -19993,8 +20277,8 @@
       "source_url": "https://on-the-move.org/news/sancy-tourist-office-horizons-2027-arts-nature-public-art-france",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:41:13Z",
-      "updated_at": "2026-11-05T08:14:59Z",
-      "prioridade": 35,
+      "updated_at": "2026-12-01T08:36:33Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -20005,7 +20289,15 @@
         "coleta:onthemove"
       ],
       "valores_coletados": {},
-      "historico": [],
+      "historico": [
+        {
+          "em": "2026-12-01T08:36:33Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
+        }
+      ],
       "aliases": [],
       "revisao_pendente": false
     },
@@ -20270,7 +20562,7 @@
       "data_limite": "2026-11-30",
       "fluxo_continuo": false,
       "data_abertura": "2026-11-16",
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "Sharjah Art Foundation is accepting applications for the Sharjah Art Foundation Collection Research Fellowship, a two-year programme (March 2027–March 2029) supporting sustained research into the Foundation’s collection and archives.",
       "link_inscricao": "https://www.sharjahart.org/en/open-calls/details/sharjah-art-foundation-announces-open-call-for-collection-research-fellowship",
       "link_edital": "https://on-the-move.org/news/sharjah-art-foundation-collection-research-fellowship-2027-2029-uae-remote",
@@ -20281,8 +20573,8 @@
       "source_url": "https://on-the-move.org/news/sharjah-art-foundation-collection-research-fellowship-2027-2029-uae-remote",
       "fontes_secundarias": [],
       "captured_at": "2026-11-16T08:19:42Z",
-      "updated_at": "2026-11-20T08:16:17Z",
-      "prioridade": 35,
+      "updated_at": "2026-12-01T08:36:33Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -20293,7 +20585,15 @@
         "coleta:onthemove"
       ],
       "valores_coletados": {},
-      "historico": [],
+      "historico": [
+        {
+          "em": "2026-12-01T08:36:33Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
+        }
+      ],
       "aliases": [],
       "revisao_pendente": false
     },
@@ -20749,7 +21049,7 @@
       "data_limite": "2026-11-30",
       "fluxo_continuo": false,
       "data_abertura": "2026-11-18",
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "Stockholm Fringe is looking for artists, companies and collectives with innovative work for two outdoor stages in Stockholm during the opening weeks of Stockholm Fringe Festival, August–September 2027.",
       "link_inscricao": "https://stockholmfringe.com/fringe-x-outdoor",
       "link_edital": "https://on-the-move.org/news/stockholm-fringe-festival-2027-outdoor-performances-sweden",
@@ -20760,8 +21060,8 @@
       "source_url": "https://on-the-move.org/news/stockholm-fringe-festival-2027-outdoor-performances-sweden",
       "fontes_secundarias": [],
       "captured_at": "2026-11-19T13:46:07Z",
-      "updated_at": "2026-11-22T16:46:23Z",
-      "prioridade": 35,
+      "updated_at": "2026-12-01T08:36:33Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -20779,6 +21079,13 @@
           "antes": "https://stockholmfringe.com/fringe-x-parkteatern",
           "depois": "https://stockholmfringe.com/fringe-x-outdoor",
           "motivo": null
+        },
+        {
+          "em": "2026-12-01T08:36:33Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
         }
       ],
       "aliases": [],
@@ -21106,7 +21413,7 @@
       "data_limite": "2026-11-30",
       "fluxo_continuo": false,
       "data_abertura": "2026-11-12",
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "The International Performing Arts Festival of Ushuaia TURBA invites applications from artists from South American countries (excluding Argentina) working in the field of movement arts – dance, performance and related practices – for its third edition, taking place from 15 to 25 April 2027 in Ushuaia, Tierra del Fuego, Argentina.",
       "link_inscricao": "https://drive.google.com/file/d/1GEdeo90JWdh_Km9z_aVGIsKofxoIhJOu/view",
       "link_edital": "https://on-the-move.org/news/turba-festival-2027-call-south-american-performing-artists-argentina",
@@ -21117,8 +21424,8 @@
       "source_url": "https://on-the-move.org/news/turba-festival-2027-call-south-american-performing-artists-argentina",
       "fontes_secundarias": [],
       "captured_at": "2026-11-12T17:14:38Z",
-      "updated_at": "2026-11-18T08:16:17Z",
-      "prioridade": 55,
+      "updated_at": "2026-12-01T08:36:33Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -21129,7 +21436,15 @@
         "coleta:onthemove"
       ],
       "valores_coletados": {},
-      "historico": [],
+      "historico": [
+        {
+          "em": "2026-12-01T08:36:33Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
+        }
+      ],
       "aliases": [],
       "revisao_pendente": false
     },
