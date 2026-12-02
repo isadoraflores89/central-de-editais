@@ -2,7 +2,7 @@
   "schema": 2,
   "licenca": "CC-BY-4.0",
   "atribuicao": "Central de Editais — Flores Educação e Cultura e Ponto de Cultura Lab Garra. Dados sob CC-BY 4.0; cite também a fonte original de cada registro (campo source_url).",
-  "total": 256,
+  "total": 257,
   "editais": [
     {
       "id": "2-premio-pretas-potencias-instituto-feira-preta-5cb0d7",
@@ -2069,7 +2069,7 @@
       "source_url": "https://seer.ufrgs.br/index.php/horizontesantropologicos/announcement/view/2127",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-02T06:16:38Z",
+      "updated_at": "2026-12-02T08:14:14Z",
       "prioridade": 10,
       "curadoria": {
         "oculto": false,
@@ -2151,7 +2151,7 @@
       "source_url": "https://seer.ufrgs.br/index.php/horizontesantropologicos/announcement/view/2234",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-02T06:16:38Z",
+      "updated_at": "2026-12-02T08:14:14Z",
       "prioridade": 0,
       "curadoria": {
         "oculto": false,
@@ -2242,7 +2242,7 @@
       "source_url": "https://periodicos.ufba.br/index.php/pculturais/announcement/view/937",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-02T06:16:38Z",
+      "updated_at": "2026-12-02T08:14:14Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -2325,7 +2325,7 @@
       "source_url": "https://periodicos.ufba.br/index.php/pculturais/announcement/view/972",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-02T06:16:38Z",
+      "updated_at": "2026-12-02T08:14:14Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -2879,7 +2879,7 @@
       "source_url": "https://on-the-move.org/news/cultureandhealth-platformred-noses-international-artistic-exploration-lab-call-guides-online",
       "fontes_secundarias": [],
       "captured_at": "2026-12-02T06:17:00Z",
-      "updated_at": "2026-12-02T06:17:00Z",
+      "updated_at": "2026-12-02T08:14:34Z",
       "prioridade": 45,
       "curadoria": {
         "oculto": false,
@@ -3142,7 +3142,7 @@
       "source_url": "https://revistas.usp.br/extraprensa/pt_BR/announcement/view/2105",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-02T06:16:38Z",
+      "updated_at": "2026-12-02T08:14:14Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -3224,7 +3224,7 @@
       "source_url": "https://revistas.usp.br/extraprensa/pt_BR/announcement/view/2088",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-02T06:16:38Z",
+      "updated_at": "2026-12-02T08:14:14Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -3307,7 +3307,7 @@
       "source_url": "https://periodicos.ufba.br/index.php/contemporaneaposcom/announcement/view/995",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-02T06:16:38Z",
+      "updated_at": "2026-12-02T08:14:14Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -4131,7 +4131,7 @@
       "source_url": "https://on-the-move.org/news/espacio-mnwal-residency-palestinian-artists-living-palestine-chile",
       "fontes_secundarias": [],
       "captured_at": "2026-12-02T06:17:00Z",
-      "updated_at": "2026-12-02T06:17:00Z",
+      "updated_at": "2026-12-02T08:14:34Z",
       "prioridade": 55,
       "curadoria": {
         "oculto": false,
@@ -4295,7 +4295,7 @@
       "source_url": "https://on-the-move.org/news/european-commission-experts-new-european-bauhaus-prizes-2027",
       "fontes_secundarias": [],
       "captured_at": "2026-11-27T18:33:47Z",
-      "updated_at": "2026-12-02T06:17:00Z",
+      "updated_at": "2026-12-02T08:14:34Z",
       "prioridade": 65,
       "curadoria": {
         "oculto": false,
@@ -5597,7 +5597,7 @@
       "source_url": "https://on-the-move.org/news/george-town-festival-2027-international-open-call-malaysia",
       "fontes_secundarias": [],
       "captured_at": "2026-11-30T08:16:05Z",
-      "updated_at": "2026-12-02T06:17:00Z",
+      "updated_at": "2026-12-02T08:14:34Z",
       "prioridade": 55,
       "curadoria": {
         "oculto": false,
@@ -10986,8 +10986,8 @@
       "data_abertura": null,
       "status": "encerrado",
       "resumo": "Prosas | Entre para a conversa Menu {{'editais' | translate}} {{ 'esqueceu-senha.possui-perfil' | translate }}?",
-      "link_inscricao": "https://produtos.prosas.com.br/editais/edital?edital_id=19323",
-      "link_edital": "https://produtos.prosas.com.br/editais/edital?edital_id=19323",
+      "link_inscricao": "https://produtos.prosas.com.br/editais/edital?edital_id=19960",
+      "link_edital": "https://produtos.prosas.com.br/editais/edital?edital_id=19960",
       "observacoes": "Lido de LabEC — Oportunidades em 2026-11-19 pelo buscador. Sem prazo confirmado: confira na fonte e aprove com campos.data_limite.",
       "imagem": null,
       "imagem_verificada_em": "2026-11-19T20:52:39Z",
@@ -10995,7 +10995,7 @@
       "source_url": "https://produtos.prosas.com.br/editais/edital?edital_id=19865",
       "fontes_secundarias": [],
       "captured_at": "2026-11-19T20:35:47Z",
-      "updated_at": "2026-12-02T06:36:06Z",
+      "updated_at": "2026-12-02T08:31:32Z",
       "prioridade": 0,
       "curadoria": {
         "oculto": false,
@@ -11323,6 +11323,13 @@
           "campo": "link_inscricao",
           "antes": "https://produtos.prosas.com.br/editais/edital?edital_id=20066",
           "depois": "https://produtos.prosas.com.br/editais/edital?edital_id=19323",
+          "motivo": null
+        },
+        {
+          "em": "2026-12-02T08:31:32Z",
+          "campo": "link_inscricao",
+          "antes": "https://produtos.prosas.com.br/editais/edital?edital_id=19323",
+          "depois": "https://produtos.prosas.com.br/editais/edital?edital_id=19960",
           "motivo": null
         }
       ],
@@ -11890,6 +11897,85 @@
       "historico": [],
       "aliases": [],
       "revisao_pendente": true
+    },
+    {
+      "id": "https-www-cultura-gob-es-servicios-a-la-ciudadania-catalogo-1a0ee1",
+      "titulo": "Ayudas y subvenciones de Libro, lectura y letras",
+      "orgao": "Ministerio de Cultura — Ayudas y subvenciones",
+      "vertical": "open_call",
+      "idiomas": [
+        "en"
+      ],
+      "pais_organizador": "ES",
+      "elegivel_brasileiros": null,
+      "formato": null,
+      "taxa_inscricao": null,
+      "taxa_moeda": null,
+      "cobre": [],
+      "moeda": null,
+      "valor_original": null,
+      "valor_brl_estimado": null,
+      "cotacao_data": null,
+      "modalidade": null,
+      "formato_academico": null,
+      "periodico": null,
+      "evento": null,
+      "issn": null,
+      "qualis": null,
+      "indexadores": [],
+      "apc": null,
+      "apc_moeda": null,
+      "data_resumo": null,
+      "data_texto_completo": null,
+      "data_evento": null,
+      "tema_dossie": null,
+      "organizadores": [],
+      "link_normas": null,
+      "tipo_apoio": null,
+      "mecanismo": [],
+      "leis_estaduais": [],
+      "exige_projeto_aprovado": null,
+      "abrangencia": "internacional",
+      "ufs": [],
+      "cidades": [],
+      "areas": [],
+      "publico_prioritario": [],
+      "proponente": [],
+      "valor_por_projeto_min": null,
+      "valor_por_projeto_max": null,
+      "valor_total": null,
+      "valor_texto": null,
+      "prazo_texto": "Plazo de presentación de solicitudes: ABIERTA desde el 02/12/2026 hasta el 24/12/2026",
+      "data_limite": "2026-12-24",
+      "fluxo_continuo": false,
+      "data_abertura": null,
+      "status": "aberto",
+      "resumo": "Ayudas y subvenciones de Libro, lectura y letras | Ministerio de Cultura Ud está aquí: Inicio Servicios a la ciudadanía Catálogo de trámites y servicios Becas, ayudas y subvenciones Ayudas y subvenciones Ayudas y subvenciones de Libro, lectura y letras Cerrar Ayudas y subvenciones de Libro, lectura y letras Información de las últimas convocatorias de ayudas y subvenciones, que incluye, entre otros contenidos, el plazo de presentación, los requisitos, los modelos de solicitud y resolución.",
+      "link_inscricao": "https://www.cultura.gob.es/servicios-a-la-ciudadania/catalogo/becas-ayudas-y-subvenciones/ayudas-y-subvenciones/libro.html",
+      "link_edital": "https://www.cultura.gob.es/servicios-a-la-ciudadania/catalogo/becas-ayudas-y-subvenciones/ayudas-y-subvenciones/libro.html",
+      "observacoes": "Lido de Ministerio de Cultura — Ayudas y subvenciones em 2026-12-02 pelo buscador.",
+      "imagem": null,
+      "imagem_verificada_em": "2026-12-02T08:31:32Z",
+      "fonte": "ministerio-de-cultura-ayudas-y-subvenciones",
+      "source_url": "https://www.cultura.gob.es/servicios-a-la-ciudadania/catalogo/becas-ayudas-y-subvenciones/ayudas-y-subvenciones/libro.html",
+      "fontes_secundarias": [],
+      "captured_at": "2026-12-02T08:14:50Z",
+      "updated_at": "2026-12-02T08:14:50Z",
+      "prioridade": 20,
+      "curadoria": {
+        "oculto": false,
+        "destaque": false,
+        "tags": [],
+        "nota": null
+      },
+      "marcadores": [
+        "coleta:pagina",
+        "fonte:ministerio-de-cultura-ayudas-y-subvenciones"
+      ],
+      "valores_coletados": {},
+      "historico": [],
+      "aliases": [],
+      "revisao_pendente": false
     },
     {
       "id": "https-www-cultura-pr-gov-br-noticia-mupa-apresenta-d19472",
@@ -16920,7 +17006,7 @@
       "source_url": "https://on-the-move.org/news/koinono-residency-responding-traditional-dovecotes-greece",
       "fontes_secundarias": [],
       "captured_at": "2026-11-30T08:16:05Z",
-      "updated_at": "2026-12-02T06:17:00Z",
+      "updated_at": "2026-12-02T08:14:34Z",
       "prioridade": 55,
       "curadoria": {
         "oculto": false,
@@ -17006,7 +17092,7 @@
       "source_url": "https://on-the-move.org/news/kuopio-dance-festival-international-performance-proposals-2027-gala-finland",
       "fontes_secundarias": [],
       "captured_at": "2026-12-02T06:17:00Z",
-      "updated_at": "2026-12-02T06:17:00Z",
+      "updated_at": "2026-12-02T08:14:34Z",
       "prioridade": 55,
       "curadoria": {
         "oculto": false,
@@ -17642,7 +17728,7 @@
       "source_url": "https://on-the-move.org/news/maja-arte-contemporanea-photography-residency-2027-women-artists-italy",
       "fontes_secundarias": [],
       "captured_at": "2026-11-30T08:16:05Z",
-      "updated_at": "2026-12-02T06:17:00Z",
+      "updated_at": "2026-12-02T08:14:34Z",
       "prioridade": 20,
       "curadoria": {
         "oculto": false,
@@ -17839,7 +17925,7 @@
       "source_url": "https://on-the-move.org/news/mbzuai-site-specific-artwork-commission-2027-uae",
       "fontes_secundarias": [],
       "captured_at": "2026-11-27T18:33:47Z",
-      "updated_at": "2026-12-02T06:17:00Z",
+      "updated_at": "2026-12-02T08:14:34Z",
       "prioridade": 50,
       "curadoria": {
         "oculto": false,
@@ -18533,7 +18619,7 @@
       "source_url": "https://periodicos.unemat.br/recs/pt_BR/announcement/view/84",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-02T06:16:38Z",
+      "updated_at": "2026-12-02T08:14:14Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -18710,7 +18796,7 @@
       "source_url": "https://on-the-move.org/news/narva-art-residency-artistic-research-fellowship-2027-commoning-securities-green-practices-and",
       "fontes_secundarias": [],
       "captured_at": "2026-11-30T08:16:05Z",
-      "updated_at": "2026-12-02T06:17:00Z",
+      "updated_at": "2026-12-02T08:14:34Z",
       "prioridade": 55,
       "curadoria": {
         "oculto": false,
@@ -18788,7 +18874,7 @@
       "source_url": "https://on-the-move.org/about/our-news/new-chapter-shift-move-and-vector42-are-new-coordinators-shift-eco-certification-and",
       "fontes_secundarias": [],
       "captured_at": "2026-12-02T06:17:00Z",
-      "updated_at": "2026-12-02T06:17:00Z",
+      "updated_at": "2026-12-02T08:14:34Z",
       "prioridade": 20,
       "curadoria": {
         "oculto": false,
@@ -18954,7 +19040,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1033",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-02T06:16:38Z",
+      "updated_at": "2026-12-02T08:14:14Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -19051,7 +19137,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1066",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-02T06:16:38Z",
+      "updated_at": "2026-12-02T08:14:14Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -19680,7 +19766,7 @@
       "source_url": "https://periodicos.ufba.br/index.php/contemporaneaposcom/announcement/view/934",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-02T06:16:38Z",
+      "updated_at": "2026-12-02T08:14:14Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -19762,7 +19848,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1056",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-02T06:16:38Z",
+      "updated_at": "2026-12-02T08:14:14Z",
       "prioridade": 0,
       "curadoria": {
         "oculto": false,
@@ -19959,7 +20045,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1088",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-02T06:16:38Z",
+      "updated_at": "2026-12-02T08:14:14Z",
       "prioridade": 0,
       "curadoria": {
         "oculto": false,
@@ -21782,7 +21868,7 @@
       "source_url": "https://periodicos.ufba.br/index.php/contemporaneaposcom/announcement/view/1019",
       "fontes_secundarias": [],
       "captured_at": "2026-11-13T16:50:27Z",
-      "updated_at": "2026-12-02T06:16:38Z",
+      "updated_at": "2026-12-02T08:14:14Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
