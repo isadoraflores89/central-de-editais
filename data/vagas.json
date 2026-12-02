@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-01",
+ "atualizado_em": "2026-12-02",
  "fonte": "busca diária na web (agente Claude)",
  "licenca": "CC BY 4.0",
- "total": 35,
+ "total": 37,
  "itens": [
   {
    "titulo": "Credenciamento de pareceristas e habilitadores (PNAB e Profice)",
@@ -17,6 +17,34 @@
    "resumo": "Credenciamento em fluxo contínuo de pareceristas de qualquer estado para analisar projetos da PNAB e do Profice, pelo SIC.Cultura.",
    "link": "https://www.cultura.pr.gov.br/Noticia/Governo-do-Estado-lanca-edital-de-pareceristas-para-analise-de-editais-da-PNAB-e-do-Profice",
    "visto_em": "2026-11-30"
+  },
+  {
+   "titulo": "Credenciamento de Pareceristas (Edital nº 009/2026)",
+   "organizacao": "Prefeitura de Jaboatão dos Guararapes",
+   "cidade": "Jaboatão dos Guararapes",
+   "uf": "PE",
+   "remoto": false,
+   "area": "gestao_cultural",
+   "regime": "credenciamento",
+   "prazo": "",
+   "salario": "",
+   "resumo": "Credenciamento de pessoas físicas e MEIs para análise técnica e emissão de pareceres em editais culturais do município.",
+   "link": "https://viver.jaboatao.pe.gov.br/wp-content/uploads/2026/05/Edital_Pareceristas.pdf",
+   "visto_em": "2026-12-02"
+  },
+  {
+   "titulo": "Estágio em Produção de Exposições",
+   "organizacao": "Itaú Cultural",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "remoto": false,
+   "area": "producao",
+   "regime": "estagio",
+   "prazo": "",
+   "salario": "",
+   "resumo": "Estágio no Itaú Cultural apoiando a produção de exposições, dentro do programa de estágios da instituição.",
+   "link": "https://trabalhenacultura.substack.com/p/vaga-para-estagio-em-producao-de-69a",
+   "visto_em": "2026-12-02"
   },
   {
    "titulo": "Estágio em Mediação Cultural",
