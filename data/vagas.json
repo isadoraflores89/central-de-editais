@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-04",
+ "atualizado_em": "2026-12-05",
  "fonte": "busca diária na web (agente Claude)",
  "licenca": "CC BY 4.0",
- "total": 37,
+ "total": 39,
  "itens": [
   {
    "titulo": "Credenciamento de pareceristas e habilitadores (PNAB e Profice)",
@@ -17,6 +17,34 @@
    "resumo": "Credenciamento em fluxo contínuo de pareceristas de qualquer estado para analisar projetos da PNAB e do Profice, pelo SIC.Cultura.",
    "link": "https://www.cultura.pr.gov.br/Noticia/Governo-do-Estado-lanca-edital-de-pareceristas-para-analise-de-editais-da-PNAB-e-do-Profice",
    "visto_em": "2026-11-30"
+  },
+  {
+   "titulo": "Analista Cultural",
+   "organizacao": "Cartier Comunicação Corporativa (via agência Trabalha Brasil)",
+   "cidade": "Salvador",
+   "uf": "BA",
+   "remoto": true,
+   "area": "comunicacao",
+   "regime": "clt",
+   "prazo": "",
+   "salario": "R$ 1.900,00",
+   "resumo": "Vaga de analista cultural em regime home office para empresa de comunicação corporativa, anunciada em Salvador.",
+   "link": "https://br.linkedin.com/jobs/view/vaga-de-emprego-para-analista-cultural-na-empresa-cartier-comunicacao-corporativa-em-salvador-ba-at-trabalha-brasil-3530967701",
+   "visto_em": "2026-12-05"
+  },
+  {
+   "titulo": "Produtor Cultural",
+   "organizacao": "Grupo Girino",
+   "cidade": "Belo Horizonte",
+   "uf": "MG",
+   "remoto": false,
+   "area": "producao",
+   "regime": "clt",
+   "prazo": "",
+   "salario": "",
+   "resumo": "Produção de projetos culturais, educativos e audiovisuais para grupo de teatro de animação em Belo Horizonte.",
+   "link": "https://br.linkedin.com/jobs/view/produtor-cultural-at-grupo-girino-3582298187",
+   "visto_em": "2026-12-05"
   },
   {
    "titulo": "Credenciamento de Pareceristas (Edital nº 009/2026)",
