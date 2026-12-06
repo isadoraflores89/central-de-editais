@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-05",
+ "atualizado_em": "2026-12-06",
  "fonte": "busca diária na web (agente Claude)",
  "licenca": "CC BY 4.0",
- "total": 39,
+ "total": 41,
  "itens": [
   {
    "titulo": "Credenciamento de pareceristas e habilitadores (PNAB e Profice)",
@@ -481,34 +481,6 @@
    "visto_em": "2026-11-06"
   },
   {
-   "titulo": "Coordenador(a) Assistente de Cultura (CEU) — Zona Leste",
-   "organizacao": "Instituto Baccarelli",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "remoto": false,
-   "area": "educacao",
-   "regime": "clt",
-   "prazo": "",
-   "salario": "",
-   "resumo": "Coordenação assistente de atividades culturais em CEU da Zona Leste de São Paulo, pelo Instituto Baccarelli.",
-   "link": "https://www.idealist.org/pt/ong-emprego/ef7dbd1f527543af9114aa08ef1a988b-coordenador-assistente-de-cultura-sp-zona-leste-instituto-baccarelli-sao-paulo",
-   "visto_em": "2026-11-05"
-  },
-  {
-   "titulo": "Coordenador(a) Assistente de Cultura (CEU) — Zona Norte",
-   "organizacao": "Instituto Baccarelli",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "remoto": false,
-   "area": "educacao",
-   "regime": "clt",
-   "prazo": "",
-   "salario": "",
-   "resumo": "Coordenação assistente de atividades culturais em CEU da Zona Norte de São Paulo, pelo Instituto Baccarelli.",
-   "link": "https://www.idealist.org/pt/ong-emprego/286f47cd9dfd44dabd01f648b2b2bd91-coordenador-assistente-de-cultura-sp-zona-norte-instituto-baccarelli-sao-paulo",
-   "visto_em": "2026-11-05"
-  },
-  {
    "titulo": "Consultor(a) Individual — Perfil Centro Vivo / Ciências Humanas",
    "organizacao": "IPHAN (projeto 914BRZ4027, cooperação com a UNESCO)",
    "cidade": "Brasília",
@@ -549,6 +521,62 @@
    "resumo": "Credenciamento não exclusivo de especialistas técnicos, artísticos e criativos (artes cênicas, audiovisual, música, museus, artes visuais, entre outros) para convocação sob demanda pelo programa CultSP Pro.",
    "link": "https://www.cultsppro.org.br/wp-content/uploads/2026/05/Edital-03-2026_ESPECIALISTAS-TECNICOS-3.docx.pdf",
    "visto_em": "2026-11-30"
+  },
+  {
+   "titulo": "Gestor(a) de Projetos Sênior — Pacto pela Alfabetização",
+   "organizacao": "Instituto Raiar",
+   "cidade": "Belo Horizonte",
+   "uf": "MG",
+   "remoto": true,
+   "area": "gestao_cultural",
+   "regime": "clt",
+   "prazo": "",
+   "salario": "",
+   "resumo": "Instituto Raiar busca gestor(a) de projetos sênior para o programa Pacto pela Alfabetização, com atuação em municípios de todo o Brasil.",
+   "link": "https://www.idealist.org/pt/emprego/cb31a459507c483c96e2cfbfe33f6c3e-gestor-de-projetos-senior-instituto-raiar-belo-horizonte",
+   "visto_em": "2026-12-06"
+  },
+  {
+   "titulo": "Credenciamento de Pareceristas (Aperipê/FUNCAP)",
+   "organizacao": "Secretaria de Estado da Cultura de Sergipe",
+   "cidade": "",
+   "uf": "SE",
+   "remoto": true,
+   "area": "gestao_cultural",
+   "regime": "credenciamento",
+   "prazo": "",
+   "salario": "",
+   "resumo": "Chamamento público em fluxo contínuo para credenciar pessoas físicas e MEIs como pareceristas de avaliação técnica e de mérito cultural em Sergipe.",
+   "link": "https://www.se.gov.br/anexos/uploads/download/filename_novo/15641/6f9b65c85a99265cfc900fb4bd4f97db.pdf",
+   "visto_em": "2026-12-06"
+  },
+  {
+   "titulo": "Credenciamento de Pareceristas PNAB Ciclo 2 (Edital nº 003/2026)",
+   "organizacao": "Secretaria Municipal de Cultura, Patrimônio Cultural e Turismo de Capelinha (MG)",
+   "cidade": "Capelinha",
+   "uf": "MG",
+   "remoto": false,
+   "area": "gestao_cultural",
+   "regime": "credenciamento",
+   "prazo": "",
+   "salario": "até R$ 3.857,76 por parecerista",
+   "resumo": "Credenciamento de pareceristas para análise de propostas dos editais da Política Nacional Aldir Blanc (PNAB Ciclo 2) em Capelinha.",
+   "link": "https://pmcapelinha.mg.gov.br/wp-content/uploads/2026/08/EDITAL-PARECERISTA.pdf",
+   "visto_em": "2026-12-06"
+  },
+  {
+   "titulo": "Credenciamento de Pareceristas — Comissão de Análise e Seleção (Edital nº 002/2026)",
+   "organizacao": "Secretaria Municipal de Cultura e Lazer de Cotia (SP)",
+   "cidade": "Cotia",
+   "uf": "SP",
+   "remoto": false,
+   "area": "gestao_cultural",
+   "regime": "credenciamento",
+   "prazo": "",
+   "salario": "",
+   "resumo": "Credenciamento de pareceristas para compor a Comissão de Análise e Seleção dos editais da Política Nacional Aldir Blanc e da Política Nacional Cultura Viva em Cotia.",
+   "link": "https://cotia.sp.gov.br/wp-content/uploads/2026/06/edital-pareceristas-maio-2026-26-05-26.pdf",
+   "visto_em": "2026-12-06"
   }
  ]
 }
