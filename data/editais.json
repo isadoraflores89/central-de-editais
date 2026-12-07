@@ -986,7 +986,7 @@
       "data_limite": "2026-12-06",
       "fluxo_continuo": false,
       "data_abertura": "2026-11-23",
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "Asymmetry is calling for applications for their 2027 Asymmetry Curatorial Fellowship at SculptureCenter, New York, from 9 August 2027 – 9 August 2029.",
       "link_inscricao": "https://www.asymmetryart.org/fellowships/open-calls/2027-asymmetry-curatorial-fellowship-sculpturecenter-new-york",
       "link_edital": "https://on-the-move.org/news/asymmetry-2027-curatorial-fellowship-sculpturecenter-usa",
@@ -997,8 +997,8 @@
       "source_url": "https://on-the-move.org/news/asymmetry-2027-curatorial-fellowship-sculpturecenter-usa",
       "fontes_secundarias": [],
       "captured_at": "2026-11-23T08:26:18Z",
-      "updated_at": "2026-11-26T08:14:11Z",
-      "prioridade": 30,
+      "updated_at": "2026-12-07T08:30:32Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -1009,7 +1009,15 @@
         "coleta:onthemove"
       ],
       "valores_coletados": {},
-      "historico": [],
+      "historico": [
+        {
+          "em": "2026-12-07T08:30:32Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
+        }
+      ],
       "aliases": [],
       "revisao_pendente": false
     },
@@ -2093,7 +2101,7 @@
       "source_url": "https://seer.ufrgs.br/index.php/horizontesantropologicos/announcement/view/2127",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-06T17:32:09Z",
+      "updated_at": "2026-12-07T08:14:15Z",
       "prioridade": 10,
       "curadoria": {
         "oculto": false,
@@ -2175,7 +2183,7 @@
       "source_url": "https://seer.ufrgs.br/index.php/horizontesantropologicos/announcement/view/2234",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-06T17:32:09Z",
+      "updated_at": "2026-12-07T08:14:15Z",
       "prioridade": 0,
       "curadoria": {
         "oculto": false,
@@ -2266,7 +2274,7 @@
       "source_url": "https://periodicos.ufba.br/index.php/pculturais/announcement/view/937",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-06T17:32:09Z",
+      "updated_at": "2026-12-07T08:14:15Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -2349,7 +2357,7 @@
       "source_url": "https://periodicos.ufba.br/index.php/pculturais/announcement/view/972",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-06T17:32:09Z",
+      "updated_at": "2026-12-07T08:14:15Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -2903,7 +2911,7 @@
       "source_url": "https://on-the-move.org/news/cultureandhealth-platformred-noses-international-artistic-exploration-lab-call-guides-online",
       "fontes_secundarias": [],
       "captured_at": "2026-12-02T06:17:00Z",
-      "updated_at": "2026-12-06T17:32:28Z",
+      "updated_at": "2026-12-07T08:14:32Z",
       "prioridade": 0,
       "curadoria": {
         "oculto": false,
@@ -3182,7 +3190,7 @@
       "source_url": "https://revistas.usp.br/extraprensa/pt_BR/announcement/view/2105",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-06T17:32:09Z",
+      "updated_at": "2026-12-07T08:14:15Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -3264,7 +3272,7 @@
       "source_url": "https://revistas.usp.br/extraprensa/pt_BR/announcement/view/2088",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-06T17:32:09Z",
+      "updated_at": "2026-12-07T08:14:15Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -3347,7 +3355,7 @@
       "source_url": "https://periodicos.ufba.br/index.php/contemporaneaposcom/announcement/view/995",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-06T17:32:09Z",
+      "updated_at": "2026-12-07T08:14:15Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -4171,7 +4179,7 @@
       "source_url": "https://on-the-move.org/news/espacio-mnwal-residency-palestinian-artists-living-palestine-chile",
       "fontes_secundarias": [],
       "captured_at": "2026-12-02T06:17:00Z",
-      "updated_at": "2026-12-06T17:32:28Z",
+      "updated_at": "2026-12-07T08:14:32Z",
       "prioridade": 55,
       "curadoria": {
         "oculto": false,
@@ -4256,7 +4264,7 @@
       "source_url": "https://on-the-move.org/news/eunic-network-manager-job-belgium",
       "fontes_secundarias": [],
       "captured_at": "2026-12-03T08:15:03Z",
-      "updated_at": "2026-12-06T17:32:28Z",
+      "updated_at": "2026-12-07T08:14:32Z",
       "prioridade": 65,
       "curadoria": {
         "oculto": false,
@@ -4703,7 +4711,7 @@
       "source_url": "https://on-the-move.org/news/european-network-migrant-women-art-curator-job-remote-belgium",
       "fontes_secundarias": [],
       "captured_at": "2026-12-04T17:36:44Z",
-      "updated_at": "2026-12-06T17:32:28Z",
+      "updated_at": "2026-12-07T08:14:32Z",
       "prioridade": 35,
       "curadoria": {
         "oculto": false,
@@ -4779,7 +4787,7 @@
       "data_limite": "2026-12-06",
       "fluxo_continuo": false,
       "data_abertura": "2026-11-23",
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "The Fusion Residency II is a multidisciplinary programme dedicated to emerging and mid-career visual artists, fashion designers and musicians from Ghana, Togo and Côte d’Ivoire.",
       "link_inscricao": "https://tally.so/r/9N9yB5",
       "link_edital": "https://on-the-move.org/news/expertise-france-fusion-residency-ii-artists-ghana-togo-and-cote-divoire-ghana",
@@ -4790,8 +4798,8 @@
       "source_url": "https://on-the-move.org/news/expertise-france-fusion-residency-ii-artists-ghana-togo-and-cote-divoire-ghana",
       "fontes_secundarias": [],
       "captured_at": "2026-11-23T08:26:18Z",
-      "updated_at": "2026-11-25T18:53:40Z",
-      "prioridade": 25,
+      "updated_at": "2026-12-07T08:30:32Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -4802,7 +4810,15 @@
         "coleta:onthemove"
       ],
       "valores_coletados": {},
-      "historico": [],
+      "historico": [
+        {
+          "em": "2026-12-07T08:30:32Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
+        }
+      ],
       "aliases": [],
       "revisao_pendente": false
     },
@@ -5904,7 +5920,7 @@
       "source_url": "https://on-the-move.org/news/gibanica-biennial-contemporary-dance-dance-criticism-workshop-2027-slovenia",
       "fontes_secundarias": [],
       "captured_at": "2026-12-03T10:49:00Z",
-      "updated_at": "2026-12-06T17:32:28Z",
+      "updated_at": "2026-12-07T08:14:32Z",
       "prioridade": 60,
       "curadoria": {
         "oculto": false,
@@ -12741,8 +12757,8 @@
       "data_abertura": null,
       "status": "prorrogado",
       "resumo": "Prosas | Entre para a conversa Menu {{'editais' | translate}} {{ 'esqueceu-senha.possui-perfil' | translate }}?",
-      "link_inscricao": "https://produtos.prosas.com.br/editais/edital?edital_id=19355",
-      "link_edital": "https://produtos.prosas.com.br/editais/edital?edital_id=19355",
+      "link_inscricao": "https://produtos.prosas.com.br/editais/edital?edital_id=19661",
+      "link_edital": "https://produtos.prosas.com.br/editais/edital?edital_id=19661",
       "observacoes": "Lido de LabEC — Oportunidades em 2026-11-19 pelo buscador. Sem prazo confirmado: confira na fonte e aprove com campos.data_limite.",
       "imagem": "https://mapacultural.secult.ce.gov.br/assets/img/share-ca-3154003589-1789578174.png",
       "imagem_verificada_em": "2026-12-04T08:31:20Z",
@@ -12750,7 +12766,7 @@
       "source_url": "https://produtos.prosas.com.br/editais/edital?edital_id=19865",
       "fontes_secundarias": [],
       "captured_at": "2026-11-19T20:35:47Z",
-      "updated_at": "2026-12-06T17:47:54Z",
+      "updated_at": "2026-12-07T08:30:32Z",
       "prioridade": 35,
       "curadoria": {
         "oculto": false,
@@ -13253,6 +13269,13 @@
           "campo": "link_inscricao",
           "antes": "https://mapacultural.secult.ce.gov.br/oportunidade/8578",
           "depois": "https://produtos.prosas.com.br/editais/edital?edital_id=19355",
+          "motivo": null
+        },
+        {
+          "em": "2026-12-07T08:30:32Z",
+          "campo": "link_inscricao",
+          "antes": "https://produtos.prosas.com.br/editais/edital?edital_id=19355",
+          "depois": "https://produtos.prosas.com.br/editais/edital?edital_id=19661",
           "motivo": null
         }
       ],
@@ -15845,7 +15868,7 @@
       "fontes_secundarias": [],
       "captured_at": "2026-11-19T20:35:47Z",
       "updated_at": "2026-11-19T20:35:47Z",
-      "prioridade": 20,
+      "prioridade": 10,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -18745,7 +18768,7 @@
       "fontes_secundarias": [],
       "captured_at": "2026-12-03T08:15:20Z",
       "updated_at": "2026-12-03T08:15:20Z",
-      "prioridade": 0,
+      "prioridade": 20,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -20399,7 +20422,7 @@
       "source_url": "https://on-the-move.org/news/kuopio-dance-festival-international-performance-proposals-2027-gala-finland",
       "fontes_secundarias": [],
       "captured_at": "2026-12-02T06:17:00Z",
-      "updated_at": "2026-12-06T17:32:28Z",
+      "updated_at": "2026-12-07T08:14:32Z",
       "prioridade": 55,
       "curadoria": {
         "oculto": false,
@@ -21035,7 +21058,7 @@
       "source_url": "https://on-the-move.org/news/maja-arte-contemporanea-photography-residency-2027-women-artists-italy",
       "fontes_secundarias": [],
       "captured_at": "2026-11-30T08:16:05Z",
-      "updated_at": "2026-12-06T17:32:28Z",
+      "updated_at": "2026-12-07T08:14:32Z",
       "prioridade": 20,
       "curadoria": {
         "oculto": false,
@@ -21747,7 +21770,7 @@
       "data_limite": "2026-12-06",
       "fluxo_continuo": false,
       "data_abertura": "2026-11-23",
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "Mophradat is calling for applications from practitioners from the Arab world for the New Agents programme, which will take place online March–June 2027, with a one-week retreat in Athens in July 2027.",
       "link_inscricao": "https://mophradat.org/program/new-agents/",
       "link_edital": "https://on-the-move.org/news/mophradat-new-agents-programme-2027-practitioners-arab-world-remote-greece",
@@ -21758,8 +21781,8 @@
       "source_url": "https://on-the-move.org/news/mophradat-new-agents-programme-2027-practitioners-arab-world-remote-greece",
       "fontes_secundarias": [],
       "captured_at": "2026-11-23T08:26:18Z",
-      "updated_at": "2026-11-26T08:14:11Z",
-      "prioridade": 35,
+      "updated_at": "2026-12-07T08:30:32Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -21770,7 +21793,15 @@
         "coleta:onthemove"
       ],
       "valores_coletados": {},
-      "historico": [],
+      "historico": [
+        {
+          "em": "2026-12-07T08:30:32Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
+        }
+      ],
       "aliases": [],
       "revisao_pendente": false
     },
@@ -21926,7 +21957,7 @@
       "source_url": "https://periodicos.unemat.br/recs/pt_BR/announcement/view/84",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-06T17:32:09Z",
+      "updated_at": "2026-12-07T08:14:15Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -22181,7 +22212,7 @@
       "source_url": "https://on-the-move.org/about/our-news/new-chapter-shift-move-and-vector42-are-new-coordinators-shift-eco-certification-and",
       "fontes_secundarias": [],
       "captured_at": "2026-12-02T06:17:00Z",
-      "updated_at": "2026-12-06T17:32:28Z",
+      "updated_at": "2026-12-07T08:14:32Z",
       "prioridade": 20,
       "curadoria": {
         "oculto": false,
@@ -22347,7 +22378,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1033",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-06T17:32:09Z",
+      "updated_at": "2026-12-07T08:14:15Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -22444,7 +22475,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1066",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-06T17:32:09Z",
+      "updated_at": "2026-12-07T08:14:15Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -22896,7 +22927,7 @@
       "source_url": "https://on-the-move.org/news/professional-dance-education-prison-contexts-training-2027-italy",
       "fontes_secundarias": [],
       "captured_at": "2026-12-03T10:49:00Z",
-      "updated_at": "2026-12-06T17:32:28Z",
+      "updated_at": "2026-12-07T08:14:32Z",
       "prioridade": 35,
       "curadoria": {
         "oculto": false,
@@ -23159,7 +23190,7 @@
       "source_url": "https://periodicos.ufba.br/index.php/contemporaneaposcom/announcement/view/934",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-06T17:32:09Z",
+      "updated_at": "2026-12-07T08:14:15Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -23241,7 +23272,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1056",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-06T17:32:09Z",
+      "updated_at": "2026-12-07T08:14:15Z",
       "prioridade": 0,
       "curadoria": {
         "oculto": false,
@@ -23438,7 +23469,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1088",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-06T17:32:09Z",
+      "updated_at": "2026-12-07T08:14:15Z",
       "prioridade": 0,
       "curadoria": {
         "oculto": false,
@@ -25261,7 +25292,7 @@
       "source_url": "https://periodicos.ufba.br/index.php/contemporaneaposcom/announcement/view/1019",
       "fontes_secundarias": [],
       "captured_at": "2026-11-13T16:50:27Z",
-      "updated_at": "2026-12-06T17:32:09Z",
+      "updated_at": "2026-12-07T08:14:15Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -25722,7 +25753,7 @@
       "source_url": "https://on-the-move.org/news/veneto-residency-centre-artist-residency-performing-arts-2027-italy",
       "fontes_secundarias": [],
       "captured_at": "2026-12-03T08:15:03Z",
-      "updated_at": "2026-12-06T17:32:28Z",
+      "updated_at": "2026-12-07T08:14:32Z",
       "prioridade": 55,
       "curadoria": {
         "oculto": false,
@@ -25983,7 +26014,7 @@
       "data_limite": "2026-12-06",
       "fluxo_continuo": false,
       "data_abertura": "2026-11-11",
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "Women have played a crucial role in the fight against fascism, recognising it as a serious threat to world peace and actively contributing to the democratic transition.",
       "link_inscricao": "https://www.eccom.it/wonder-open-call-for-artists/",
       "link_edital": "https://on-the-move.org/news/wonder-women-resistance-movements-research-residencies-and-exhibition-2027-austria-germany",
@@ -25994,8 +26025,8 @@
       "source_url": "https://on-the-move.org/news/wonder-women-resistance-movements-research-residencies-and-exhibition-2027-austria-germany",
       "fontes_secundarias": [],
       "captured_at": "2026-11-11T16:45:44Z",
-      "updated_at": "2026-11-17T08:14:53Z",
-      "prioridade": 45,
+      "updated_at": "2026-12-07T08:30:32Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -26006,7 +26037,15 @@
         "coleta:onthemove"
       ],
       "valores_coletados": {},
-      "historico": [],
+      "historico": [
+        {
+          "em": "2026-12-07T08:30:32Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
+        }
+      ],
       "aliases": [],
       "revisao_pendente": false
     },
