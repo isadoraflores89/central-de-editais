@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-06",
+ "atualizado_em": "2026-12-07",
  "fonte": "busca diária na web (agente Claude)",
  "licenca": "CC BY 4.0",
- "total": 41,
+ "total": 39,
  "itens": [
   {
    "titulo": "Credenciamento de pareceristas e habilitadores (PNAB e Profice)",
@@ -394,91 +394,7 @@
    "salario": "",
    "resumo": "Credenciamento nacional de especialistas para pareceres técnicos e financeiros em processos do Fundo Nacional da Cultura, inscrições em andamento.",
    "link": "https://www.gov.br/cultura/pt-br/assuntos/editais/inscricoes-em-andamento/edital-de-credenciamento-de-pareceristas-tecnicos",
-   "visto_em": "2026-11-06"
-  },
-  {
-   "titulo": "Produtor(a) Cultural (Sistema FIEB)",
-   "organizacao": "Sistema FIEB",
-   "cidade": "Feira de Santana",
-   "uf": "BA",
-   "remoto": false,
-   "area": "producao",
-   "regime": "clt",
-   "prazo": "",
-   "salario": "",
-   "resumo": "Produção cultural no Sistema FIEB em Feira de Santana, com formação em produção cultural, gestão cultural, artes ou comunicação social.",
-   "link": "https://www.infojobs.com.br/vaga-de-produtor-cultural-em-bahia__11863932.aspx",
-   "visto_em": "2026-11-06"
-  },
-  {
-   "titulo": "Analista de Comunicação Júnior",
-   "organizacao": "Museu das Favelas (IDG)",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "remoto": false,
-   "area": "comunicacao",
-   "regime": "clt",
-   "prazo": "",
-   "salario": "",
-   "resumo": "Vaga júnior de comunicação para o Museu das Favelas, gerido pelo Instituto de Desenvolvimento e Gestão (IDG).",
-   "link": "https://www.idealist.org/pt/emprego/64e71cef98b34ccbb9ef010584356fd8-analista-de-comunicacao-junior-museu-das-favelas-instituto-de-desenvolvimento-e-gestao-idg-sao-paulo",
-   "visto_em": "2026-11-06"
-  },
-  {
-   "titulo": "Museólogo(a)",
-   "organizacao": "Vaga divulgada no portal BNE",
-   "cidade": "Salvador",
-   "uf": "BA",
-   "remoto": false,
-   "area": "museus",
-   "regime": "clt",
-   "prazo": "",
-   "salario": "",
-   "resumo": "Vaga para museólogo(a) em Salvador, divulgada no portal de empregos em arte e cultura BNE.",
-   "link": "https://www.bne.com.br/vaga-de-emprego-na-area-arte-e-cultura-em-salvador-ba/museologo/4829108",
-   "visto_em": "2026-11-06"
-  },
-  {
-   "titulo": "Bolsista de Gestão e Produção Cultural",
-   "organizacao": "Sesi Santa Catarina",
-   "cidade": "",
-   "uf": "SC",
-   "remoto": false,
-   "area": "gestao_cultural",
-   "regime": "bolsa",
-   "prazo": "",
-   "salario": "",
-   "resumo": "Bolsa do Sesi-SC para atuação em gestão e produção cultural.",
-   "link": "https://www.infojobs.com.br/vaga-de-sesi-bolsista-gestao-producao-cultural-em-santa-catarina__11699952.aspx",
-   "visto_em": "2026-11-06"
-  },
-  {
-   "titulo": "Seleção de Bolsista para Produção Cultural",
-   "organizacao": "Conservatório UFMG",
-   "cidade": "Belo Horizonte",
-   "uf": "MG",
-   "remoto": false,
-   "area": "producao",
-   "regime": "bolsa",
-   "prazo": "",
-   "salario": "",
-   "resumo": "Edital de seleção de bolsista para atuar na produção de atividades culturais do Conservatório UFMG.",
-   "link": "https://www.ufmg.br/conservatorio/paginas/EditalSelecaodeBolsista2026ProducaoNovo_assinado.pdf",
-   "visto_em": "2026-11-06"
-  },
-  {
-   "titulo": "Conecta Jovem — Curadores e Oficineiros",
-   "organizacao": "Secretaria de Cultura de Jundiaí",
-   "cidade": "Jundiaí",
-   "uf": "SP",
-   "remoto": false,
-   "area": "formacao",
-   "regime": "bolsa",
-   "prazo": "",
-   "salario": "",
-   "resumo": "Edital de formação e premiação para jovens curadores e oficineiros do município de Jundiaí.",
-   "link": "https://cultura.jundiai.sp.gov.br/wp-content/uploads/2026/08/Edital-Conecta-Jovem-Curadores-e-Oficineiros-2.pdf",
-   "visto_em": "2026-11-06"
+   "visto_em": "2026-12-07"
   },
   {
    "titulo": "Consultor(a) Individual — Perfil Centro Vivo / Ciências Humanas",
@@ -577,6 +493,62 @@
    "resumo": "Credenciamento de pareceristas para compor a Comissão de Análise e Seleção dos editais da Política Nacional Aldir Blanc e da Política Nacional Cultura Viva em Cotia.",
    "link": "https://cotia.sp.gov.br/wp-content/uploads/2026/06/edital-pareceristas-maio-2026-26-05-26.pdf",
    "visto_em": "2026-12-06"
+  },
+  {
+   "titulo": "Credenciamento de Pareceristas (Edital nº 01/2026, PNAB Ciclo 2)",
+   "organizacao": "Secretaria Municipal de Cultura de Saquarema",
+   "cidade": "Saquarema",
+   "uf": "RJ",
+   "remoto": false,
+   "area": "gestao_cultural",
+   "regime": "credenciamento",
+   "prazo": "",
+   "salario": "",
+   "resumo": "Credenciamento de pareceristas para avaliação de projetos culturais inscritos nos editais do PNAB Ciclo 2 em Saquarema.",
+   "link": "https://www.saquarema.rj.gov.br/wp-content/uploads/2026/04/EDITAL-01-CREDENCIAMENTO-PARECERISTAS-PNAB-CICLO-2-2.pdf",
+   "visto_em": "2026-12-07"
+  },
+  {
+   "titulo": "Coordenador(a) Assistente de Cultura (CEUs — Zona Norte e Zona Leste)",
+   "organizacao": "Instituto Baccarelli",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "remoto": false,
+   "area": "gestao_cultural",
+   "regime": "clt",
+   "prazo": "",
+   "salario": "",
+   "resumo": "Acompanhamento e viabilização das atividades culturais em CEUs geridos pelo Instituto Baccarelli em São Paulo, com vagas na zona norte e na zona leste.",
+   "link": "https://www.idealist.org/pt/ong-emprego/286f47cd9dfd44dabd01f648b2b2bd91-coordenador-assistente-de-cultura-sp-zona-norte-instituto-baccarelli-sao-paulo",
+   "visto_em": "2026-12-07"
+  },
+  {
+   "titulo": "Coordenador(a) Andragógico(a)",
+   "organizacao": "Instituto BR Cultural",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "remoto": false,
+   "area": "formacao",
+   "regime": "clt",
+   "prazo": "",
+   "salario": "",
+   "resumo": "Coordenação pedagógica de programas de formação de adultos no Instituto BR Cultural, em São Paulo.",
+   "link": "https://www.idealist.org/pt/ong-emprego/5ef472fa9a9743608d1e1b147dffd341-coordenadora-andragogicoa-instituto-br-cultural-sao-paulo",
+   "visto_em": "2026-12-07"
+  },
+  {
+   "titulo": "Processo Seletivo para Cadastro Reserva — Complexo Cultural Vila das Artes",
+   "organizacao": "Instituto Cultural Iracema",
+   "cidade": "Fortaleza",
+   "uf": "CE",
+   "remoto": false,
+   "area": "gestao_cultural",
+   "regime": "outro",
+   "prazo": "",
+   "salario": "",
+   "resumo": "Seleção para cadastro de reserva de profissionais para atuar no Complexo Cultural Vila das Artes, gerido pelo Instituto Cultural Iracema em Fortaleza.",
+   "link": "https://artvsm.substack.com/p/vagas-de-trabalho-masp-feevale-and",
+   "visto_em": "2026-12-07"
   }
  ]
 }
