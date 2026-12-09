@@ -1,9 +1,23 @@
 {
- "atualizado_em": "2026-12-08",
+ "atualizado_em": "2026-12-09",
  "fonte": "busca diária na web (agente Claude)",
  "licenca": "CC BY 4.0",
- "total": 39,
+ "total": 40,
  "itens": [
+  {
+   "titulo": "Curadoria Artística (2 vagas)",
+   "organizacao": "Instituto Inhotim",
+   "cidade": "Brumadinho",
+   "uf": "MG",
+   "remoto": false,
+   "area": "artes_visuais",
+   "regime": "clt",
+   "prazo": "",
+   "salario": "",
+   "resumo": "Inhotim, jardim botânico e museu de arte contemporânea, busca duas pessoas para compor a equipe de Curadoria Artística.",
+   "link": "https://artvsm.substack.com/p/vagas-de-trabalho-no-setor-cultural",
+   "visto_em": "2026-12-09"
+  },
   {
    "titulo": "Credenciamento de pareceristas e habilitadores (PNAB e Profice)",
    "organizacao": "Secretaria de Estado da Cultura do Paraná",
