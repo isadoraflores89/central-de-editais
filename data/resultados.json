@@ -1,9 +1,23 @@
 {
- "atualizado_em": "2026-12-09",
+ "atualizado_em": "2026-12-10",
  "fonte": "Central de Editais + busca diária (agente Claude)",
  "licenca": "CC BY 4.0",
- "total": 2,
+ "total": 3,
  "itens": [
+  {
+   "id": "https-www-fortaleza-ce-gov-br-noticias-prefeitura-divulga-aa8436",
+   "titulo": "Prefeitura divulga relação de inscrições deferidas e indeferidas para o Prêmio de Jornalismo 2026",
+   "orgao": "Secretaria Municipal da Cultura de Fortaleza",
+   "areas": [],
+   "ufs": [
+    "CE"
+   ],
+   "tipo": "habilitacao",
+   "data": "2026-11-23",
+   "resumo": "Prefeitura de Fortaleza divulgou a relação preliminar de inscrições deferidas e indeferidas para o Prêmio de Jornalismo 2026, com prazo de recurso até 26/11.",
+   "link": "https://www.fortaleza.ce.gov.br/noticias/prefeitura-divulga-relacao-de-inscricoes-deferidas-e-indeferidas-para-o-premio-de-jornalismo-2026",
+   "visto_em": "2026-12-10"
+  },
   {
    "id": "intercambio-cultural-circulacao-e-participacao-audiovisual-b93bd0",
    "titulo": "Intercâmbio Cultural — Circulação e Participação Audiovisual no Exterior (Edital MinC nº 1/2026)",

@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-09",
+ "atualizado_em": "2026-12-10",
  "fonte": "busca diária na web (agente Claude)",
  "licenca": "CC BY 4.0",
- "total": 40,
+ "total": 38,
  "itens": [
   {
    "titulo": "Curadoria Artística (2 vagas)",
@@ -243,20 +243,6 @@
    "visto_em": "2026-11-23"
   },
   {
-   "titulo": "Analista de Programação Pleno",
-   "organizacao": "Museu das Amazônias (IDG)",
-   "cidade": "Belém",
-   "uf": "PA",
-   "remoto": false,
-   "area": "museus",
-   "regime": "clt",
-   "prazo": "",
-   "salario": "",
-   "resumo": "Vaga para analista de programação pleno do Museu das Amazônias, responsável por atividades culturais e educacionais, gerido pelo IDG, em Belém.",
-   "link": "https://www.idealist.org/en/job/1e28a254105a4b30a9dbb621759d2954-analista-de-programacao-pleno-museu-das-amazonias-instituto-de-desenvolvimento-e-gestao-idg-belem",
-   "visto_em": "2026-11-19"
-  },
-  {
    "titulo": "Pessoa Coordenadora de Produção de Exposições",
    "organizacao": "Instituto Moreira Salles",
    "cidade": "São Paulo",
@@ -381,20 +367,6 @@
    "resumo": "Vaga de analista de comunicação pleno para o Museu das Amazônias, gerido pelo IDG, em Belém.",
    "link": "https://www.idealist.org/pt/emprego/74979f3ac94d4949966a1404a98f094e-analista-de-comunicacao-pleno-museu-das-amazonias-belem",
    "visto_em": "2026-11-09"
-  },
-  {
-   "titulo": "Bolsa de Pesquisa — Painel Dados de Fomento (Observatório da Economia Criativa da Bahia)",
-   "organizacao": "Itaú Cultural / Observatório da Economia Criativa da Bahia (OBEC-BA, UFBA)",
-   "cidade": "Salvador",
-   "uf": "BA",
-   "remoto": false,
-   "area": "economia_criativa",
-   "regime": "bolsa",
-   "prazo": "",
-   "salario": "",
-   "resumo": "Bolsa de pesquisa sobre dados de fomento cultural, restrita a quem está matriculado em pós-graduação lato sensu, mestrado ou doutorado na UFBA.",
-   "link": "https://artvsm.substack.com/p/vagas-de-trabalho-itau-cultural-bolsa",
-   "visto_em": "2026-11-06"
   },
   {
    "titulo": "Credenciamento de Pareceristas Técnicos (SEFIC/MinC, fluxo contínuo)",
