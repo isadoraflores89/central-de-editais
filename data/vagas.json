@@ -2,7 +2,7 @@
  "atualizado_em": "2026-12-10",
  "fonte": "busca diária na web (agente Claude)",
  "licenca": "CC BY 4.0",
- "total": 38,
+ "total": 39,
  "itens": [
   {
    "titulo": "Curadoria Artística (2 vagas)",
@@ -535,6 +535,20 @@
    "resumo": "Seleção para cadastro de reserva de profissionais para atuar no Complexo Cultural Vila das Artes, gerido pelo Instituto Cultural Iracema em Fortaleza.",
    "link": "https://artvsm.substack.com/p/vagas-de-trabalho-masp-feevale-and",
    "visto_em": "2026-12-07"
+  },
+  {
+   "titulo": "Edital de Credenciamento SECULTE nº 0007/2026 — Cadastro de Artistas e Profissionais da Cultura",
+   "organizacao": "Secretaria de Cultura e Turismo de Paulo Afonso (SECULTE)",
+   "cidade": "Paulo Afonso",
+   "uf": "BA",
+   "remoto": false,
+   "area": "outra",
+   "regime": "credenciamento",
+   "prazo": "",
+   "salario": "",
+   "resumo": "Credenciamento de pessoas físicas, MEIs e pessoas jurídicas da Bahia com atuação artística ou cultural comprovada para prestação de serviços em eventos e projetos da prefeitura de Paulo Afonso.",
+   "link": "https://form.jotform.com/261064482873058",
+   "visto_em": "2026-12-10"
   }
  ]
 }
