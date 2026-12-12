@@ -1,53 +1,38 @@
 {
- "atualizado_em": "2026-12-11",
+ "atualizado_em": "2026-12-12",
  "fonte": "PNCP — Portal Nacional de Contratações Públicas (busca pública)",
  "licenca": "dados públicos; curadoria CC BY 4.0",
- "total": 277,
+ "total": 331,
  "itens": [
   {
-   "id": "18188243000160-1-000143/2026",
-   "titulo": "Contratação de empresa especializada na prestação de serviços artísticos e recreativos para a realização de Parada Natalina e show artístico temático de Natal, integrantes da progr…",
-   "edital": "Aviso de Contratação Direta nº 173/2026",
-   "orgao": "MUNICIPIO DE CARMO DE MINAS",
-   "unidade": "Unidade Única",
-   "municipio": "Carmo de Minas",
+   "id": "23555170000138-1-000070/2026",
+   "titulo": "REGISTRO DE PREÇOS PARA A AQUISIÇÕES DE INSTRUMENTOS MUSICAIS, DESTINADOS A SUPRIR AS NECESSIDADES DAS BANDAS DE MÚSICA E FANFARRA, ATRAVÉS DA SECRETARIA DE EDUCAÇÃO, CULTURA, ESPO…",
+   "edital": "Edital nº 1911.03/2026",
+   "orgao": "MUNICIPIO DE ACARAPE",
+   "unidade": "MUNICIPIO DE ACARAPE",
+   "municipio": "Acarape",
+   "uf": "CE",
+   "esfera": "Municipal",
+   "modalidade": "Pregão - Eletrônico",
+   "publicado_em": "2026-11-30",
+   "prazo": "2026-12-13",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/23555170000138/2026/70"
+  },
+  {
+   "id": "17955386000198-1-000248/2026",
+   "titulo": "Contratação de empresa especializada em locação de trio elétrico, para atender às demandas da Secretaria Municipal de Cultura na realização do evento Carnaval 2027, no Município de…",
+   "edital": "Edital nº 0000140/2026",
+   "orgao": "MUNICIPIO DE CAMBUQUIRA",
+   "unidade": "PREFEITURA MUNICIPAL DE CAMBUQUIRA - MG",
+   "municipio": "Cambuquira",
    "uf": "MG",
    "esfera": "Municipal",
-   "modalidade": "Dispensa",
-   "publicado_em": "2026-12-08",
-   "prazo": "2026-12-11",
-   "valor": null,
-   "link": "https://pncp.gov.br/app/editais/18188243000160/2026/143"
-  },
-  {
-   "id": "01146604000103-1-000179/2026",
-   "titulo": "CONTRATAÇÃO DE LOCUTOR PARA PRESTAÇÃO DE SERVIÇOS DE LOCUÇÃO E APRESENTAÇÃO DE 34 EDIÇÕES DA FEIRA DA LUA DE ITAPURANGA, REALIZADA PELA ASSOCIAÇÃO GASTRONOMICA E ARTISTICA DE ITAPU…",
-   "edital": "Aviso de Contratação Direta nº 22860/2026",
-   "orgao": "MUNICIPIO DE ITAPURANGA",
-   "unidade": "PREFEITURA MUNICIPAL DE ITAPURANGA",
-   "municipio": "Itapuranga",
-   "uf": "GO",
-   "esfera": "Municipal",
-   "modalidade": "Dispensa",
-   "publicado_em": "2026-12-08",
-   "prazo": "2026-12-11",
-   "valor": null,
-   "link": "https://pncp.gov.br/app/editais/01146604000103/2026/179"
-  },
-  {
-   "id": "08032567000151-1-002007/2026",
-   "titulo": "Formação de Registro de Preços para contratação eventual de prestação de serviços de Locação, montagem, manutenção e desmontagem de Elementos de Infraestrutura, visando atender as…",
-   "edital": "Edital nº 3/2026",
-   "orgao": "FUNDACAO DO PATRIMONIO HISTORICO E ARTISTICO PERNAMBUCO",
-   "unidade": "EPE-FUNDACAO PATRIMONIO HISTORICO E ARTISTICO",
-   "municipio": "Recife",
-   "uf": "PE",
-   "esfera": "Estadual",
    "modalidade": "Pregão - Eletrônico",
-   "publicado_em": "2026-08-03",
+   "publicado_em": "2026-11-23",
    "prazo": "2026-12-14",
    "valor": null,
-   "link": "https://pncp.gov.br/app/editais/08032567000151/2026/2007"
+   "link": "https://pncp.gov.br/app/editais/17955386000198/2026/248"
   },
   {
    "id": "18094763000104-1-000081/2026",
@@ -138,6 +123,36 @@
    "prazo": "2026-12-14",
    "valor": null,
    "link": "https://pncp.gov.br/app/editais/67652750000119/2026/87"
+  },
+  {
+   "id": "10565000000192-1-000972/2026",
+   "titulo": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NO FORNECIMENTO DE ÁGUA MINERAL NATURAL, EM COPOS DE 200 ML, COM TAMPA DE ALUMÍNIO, ACONDICIONADOS EM CAIXAS COM 48 UNIDADES, PARA ATENDER AOS…",
+   "edital": "Aviso de Contratação Direta nº 3501.0335/2026",
+   "orgao": "MUNICIPIO DO RECIFE",
+   "unidade": "SECRETARIA DE TURISMO E LAZER",
+   "municipio": "Recife",
+   "uf": "PE",
+   "esfera": "Municipal",
+   "modalidade": "Dispensa",
+   "publicado_em": "2026-12-09",
+   "prazo": "2026-12-14",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/10565000000192/2026/972"
+  },
+  {
+   "id": "01801612000146-1-000938/2026",
+   "titulo": "CONSTITUI-SE COMO OBJETO A CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A PRESTAÇÃO DE SERVIÇOS DE CONFECÇÃO DE 55 (CINQUENTA E CINCO) CONJUNTOS DE UNIFORMES, COMPOSTOS POR CALÇA SOCI…",
+   "edital": "Aviso de Contratação Direta nº (20663) | 21537-0/2026",
+   "orgao": "MUNICIPIO DE PORANGATU",
+   "unidade": "MUNICIPIO DE PORANGATU",
+   "municipio": "Porangatu",
+   "uf": "GO",
+   "esfera": "Municipal",
+   "modalidade": "Dispensa",
+   "publicado_em": "2026-12-09",
+   "prazo": "2026-12-14",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/01801612000146/2026/938"
   },
   {
    "id": "18675983000121-1-000052/2026",
@@ -275,6 +290,36 @@
    "link": "https://pncp.gov.br/app/editais/12842829000110/2026/67"
   },
   {
+   "id": "29115474000160-1-000760/2026",
+   "titulo": "SELEÇÃO DE PROPOSTAS QUE TENHAM POR OBJETO A EXECUÇÃO DE ATIVIDADES CULTURAIS RELATIVAS AO CARNAVAL MACAÉ 2027 – DESFILE ESCOLAS DE SAMBA, A SER REALIZADO POR ORGANIZAÇÕES DA SOCIE…",
+   "edital": "Edital de Chamamento Público nº 762/2026",
+   "orgao": "MUNICIPIO DE MACAE",
+   "unidade": "PREFEITURA MUNICIPAL DE MACAE - RJ",
+   "municipio": "Macaé",
+   "uf": "RJ",
+   "esfera": "Municipal",
+   "modalidade": "Credenciamento",
+   "publicado_em": "2026-11-12",
+   "prazo": "2026-12-16",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/29115474000160/2026/760"
+  },
+  {
+   "id": "17744434000107-1-000205/2026",
+   "titulo": "[Portal de Compras Públicas] - Permissão de uso de espaço público para exploração comercial durante o Carnaval 2027, conforme condições, quantidades e exigências estabelecidas nest…",
+   "edital": "Edital nº 256/2026",
+   "orgao": "MUNICIPIO DE RIO POMBA",
+   "unidade": "Prefeitura Municipal de Rio Pomba",
+   "municipio": "Rio Pomba",
+   "uf": "MG",
+   "esfera": "Municipal",
+   "modalidade": "Leilão - Eletrônico",
+   "publicado_em": "2026-11-24",
+   "prazo": "2026-12-16",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/17744434000107/2026/205"
+  },
+  {
    "id": "18094797000107-1-000045/2026",
    "titulo": "Contratação de empresa especializada para prestação de serviços técnicos especializados na área de Patrimônio Cultural, visando ao assessoramento técnico do Município de Carandaí/M…",
    "edital": "Edital nº 00009026/2026",
@@ -305,6 +350,21 @@
    "link": "https://pncp.gov.br/app/editais/08903189000134/2026/29"
   },
   {
+   "id": "13795380000140-1-000096/2026",
+   "titulo": "Contratação de empresa para o fornecimento de instrumentos musicais - banda fanfarra, para atender às demandas da Educação Integral dos estudantes do Ensino Fundamental da Rede Mun…",
+   "edital": "Edital nº PE 029.2026/2026",
+   "orgao": "MUNICIPIO DE MUNDO NOVO",
+   "unidade": "Prefeitura Municipal de Mundo Novo",
+   "municipio": "Mundo Novo",
+   "uf": "BA",
+   "esfera": "Municipal",
+   "modalidade": "Pregão - Eletrônico",
+   "publicado_em": "2026-12-01",
+   "prazo": "2026-12-16",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/13795380000140/2026/96"
+  },
+  {
    "id": "95640132000194-1-000060/2026",
    "titulo": "Contratação de empresa especializada para Prestação de Serviços de Natureza Artístico-Cultural, destinados à realização de Aulas, Oficinas, Ensaios, apresentações e Preparações Art…",
    "edital": "Edital nº 044/2026",
@@ -318,21 +378,6 @@
    "prazo": "2026-12-16",
    "valor": null,
    "link": "https://pncp.gov.br/app/editais/95640132000194/2026/60"
-  },
-  {
-   "id": "13650403000128-1-000564/2026",
-   "titulo": "Contratação de empresa especializada em fornecimento de caixas de som tipo torre e microfones digitais sem fio (material permanente), a fim de atender às necessidades da Secretaria…",
-   "edital": "Aviso de Contratação Direta nº 2-DLE-123/2026",
-   "orgao": "MUNICIPIO DE TEIXEIRA DE FREITAS",
-   "unidade": "Prefeitura Municipal de Teixeira de Freitas",
-   "municipio": "Teixeira de Freitas",
-   "uf": "BA",
-   "esfera": "Municipal",
-   "modalidade": "Dispensa",
-   "publicado_em": "2026-12-10",
-   "prazo": "2026-12-16",
-   "valor": null,
-   "link": "https://pncp.gov.br/app/editais/13650403000128/2026/564"
   },
   {
    "id": "75741363000187-1-000073/2026",
@@ -395,6 +440,21 @@
    "link": "https://pncp.gov.br/app/editais/13864377000130/2026/1864"
   },
   {
+   "id": "21835111000198-1-000014/2026",
+   "titulo": "Contratação de empresa para prestar serviços de planejamento, produção e logística, para realização de julgamento dos concursos dos desfiles de Blocos Caricatos e Escolas de Samba…",
+   "edital": "Edital nº 7/2026",
+   "orgao": "EMPRESA MUNICIPAL DE TURISMO DE BELO HORIZONTE S/A",
+   "unidade": "CMG-EMPRESA MUNICI. DE TUR. DE BELO HORIZONTE",
+   "municipio": "Belo Horizonte",
+   "uf": "MG",
+   "esfera": "Não se aplica",
+   "modalidade": "Pregão - Eletrônico",
+   "publicado_em": "2026-11-25",
+   "prazo": "2026-12-17",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/21835111000198/2026/14"
+  },
+  {
    "id": "46444063000138-1-000360/2026",
    "titulo": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM PRODUÇÃO DE EVENTOS, VISANDO A REALIZAÇÃO DOS DESFILES DE BLOCOS E ESCOLAS DE SAMBA NO MUNICÍPIO DE SOCORRO/SÃO PAULO PARA O CARNAVAL DE 202…",
    "edital": "Edital nº PE 79/2026",
@@ -423,6 +483,21 @@
    "prazo": "2026-12-17",
    "valor": null,
    "link": "https://pncp.gov.br/app/editais/13937032000160/2026/3195"
+  },
+  {
+   "id": "18431312000620-1-000583/2026",
+   "titulo": "Contratação de empresa especializada para a prestação de serviços de produção, organização, coordenação e apoio técnico-operacional do Desfile das Escolas de Samba do Carnaval do M…",
+   "edital": "Edital nº 471/2026",
+   "orgao": "MUNICIPIO DE UBERLANDIA",
+   "unidade": "MMG-SECRETARIA MUN. DE ADMINIS. DE UBERLÂNDIA",
+   "municipio": "Uberlândia",
+   "uf": "MG",
+   "esfera": "Municipal",
+   "modalidade": "Pregão - Eletrônico",
+   "publicado_em": "2026-11-30",
+   "prazo": "2026-12-17",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/18431312000620/2026/583"
   },
   {
    "id": "46444063000138-1-000363/2026",
@@ -680,6 +755,21 @@
    "link": "https://pncp.gov.br/app/editais/88702089000189/2026/121"
   },
   {
+   "id": "46068425000133-1-000046/2027",
+   "titulo": "Contratação de empresa para execução de adequação dos ambientes de uso coletivo da Biblioteca da FEA",
+   "edital": "Aviso de Contratação Direta nº 547/2027",
+   "orgao": "UNIVERSIDADE ESTADUAL DE CAMPINAS",
+   "unidade": "ESP-UNIVERSIDADE ESTADUAL DE CAMPINAS",
+   "municipio": "Campinas",
+   "uf": "SP",
+   "esfera": "Estadual",
+   "modalidade": "Dispensa",
+   "publicado_em": "2026-12-10",
+   "prazo": "2026-12-22",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/46068425000133/2027/46"
+  },
+  {
    "id": "13927801001706-1-000038/2026",
    "titulo": "Serviço integrado de administração e operação de cartão refeição para trabalhadores ambulantes credenciados e seus acompanhantes no Carnaval de Salvador de 2027.",
    "edital": "Edital nº 33/2026",
@@ -725,6 +815,51 @@
    "link": "https://pncp.gov.br/app/editais/05487631000109/2026/157"
   },
   {
+   "id": "88594999000195-1-001923/2026",
+   "titulo": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A EXECUÇÃO DAS OFICINAS DE CONTRATURNO ESCOLAR DE BANDA MARCIAL E VIOLÃO NAS EMEFS VALENTIN TRAMONTINA, ATTILIO TOSIN E MADRE FELICIDADE",
+   "edital": "Edital nº 0124/2026",
+   "orgao": "MUNICIPIO DE GARIBALDI",
+   "unidade": "PREFEITURA MUNICIPAL DE GARIBALDI",
+   "municipio": "Garibaldi",
+   "uf": "RS",
+   "esfera": "Municipal",
+   "modalidade": "Pregão - Eletrônico",
+   "publicado_em": "2026-12-08",
+   "prazo": "2026-12-23",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/88594999000195/2026/1923"
+  },
+  {
+   "id": "82777319000192-1-000142/2026",
+   "titulo": "Contratação de empresa(s) especializada(s) para prestação continuada de acesso à internet e conectividade mediante links dedicados e banda larga por fibra óptica, internet fixa e m…",
+   "edital": "Edital nº PE 26/2026",
+   "orgao": "MUNICIPIO DE CAMPO BELO DO SUL",
+   "unidade": "MUNICÍPIO DE CAMPO BELO DO SUL",
+   "municipio": "Campo Belo do Sul",
+   "uf": "SC",
+   "esfera": "Municipal",
+   "modalidade": "Pregão - Eletrônico",
+   "publicado_em": "2026-12-09",
+   "prazo": "2026-12-23",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/82777319000192/2026/142"
+  },
+  {
+   "id": "83021865000161-1-000012/2026",
+   "titulo": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A PRESTAÇÃO DE SERVIÇOS DE TRANSFORMAÇÃO DE ÔNIBUS EM BIBLIOTECA MÓVEL PELA NECESSIDADE DE VIABILIZAR A EXECUÇÃO DO PROJETO LEITURA EM MOV…",
+   "edital": "Edital nº PE 65/2026",
+   "orgao": "MUNICIPIO DE QUILOMBO",
+   "unidade": "PREFEITURA MUNICIPAL DE QUILOMBO - SC",
+   "municipio": "Quilombo",
+   "uf": "SC",
+   "esfera": "Municipal",
+   "modalidade": "Pregão - Eletrônico",
+   "publicado_em": "2026-12-08",
+   "prazo": "2026-12-24",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/83021865000161/2026/12"
+  },
+  {
    "id": "42498733000148-1-002418/2026",
    "titulo": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS DE PLANEJAMENTO, ORGANIZAÇÃO, EXECUÇÃO, ACOMPANHAMENTO, FORNECIMENTO DE BENS E INSUMOS, INFRAESTRUTURA E APOIO LOGÍS…",
    "edital": "Edital nº 2180/2026",
@@ -738,21 +873,6 @@
    "prazo": "2026-12-28",
    "valor": null,
    "link": "https://pncp.gov.br/app/editais/42498733000148/2026/2418"
-  },
-  {
-   "id": "02321115000103-1-000078/2026",
-   "titulo": "PROCEDIMENTO ADMINISTRATIVO PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇO DE APOIO OPERACIONAL, CONTROLE DE PÚBLICO, ORGANIZAÇÃO DE ENTRADAS, ORIENTAÇÃO DE PART…",
-   "edital": "Edital nº (21178) | 10-0/2026",
-   "orgao": "MUNICIPIO DO CORREGO DO OURO",
-   "unidade": "PODER EXECUTIVO - CÓRREGO DO OURO",
-   "municipio": "Córrego do Ouro",
-   "uf": "GO",
-   "esfera": "Municipal",
-   "modalidade": "Pregão - Presencial",
-   "publicado_em": "2026-12-10",
-   "prazo": "2026-12-28",
-   "valor": null,
-   "link": "https://pncp.gov.br/app/editais/02321115000103/2026/78"
   },
   {
    "id": "92963560000160-1-001635/2026",
@@ -785,6 +905,36 @@
    "link": "https://pncp.gov.br/app/editais/10898596000142/2026/68"
   },
   {
+   "id": "17516113000147-1-000250/2026",
+   "titulo": "Equipamento de backup do tipo biblioteca robotizada de fitas (Tape Library)",
+   "edital": "Edital nº 142/2026",
+   "orgao": "ASSEMBLEIA LEGISLATIVA DO ESTADO DE MINAS GERAIS",
+   "unidade": "GERENCIA DE COMPRAS",
+   "municipio": "Belo Horizonte",
+   "uf": "MG",
+   "esfera": "Estadual",
+   "modalidade": "Pregão - Eletrônico",
+   "publicado_em": "2026-12-11",
+   "prazo": "2026-12-28",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/17516113000147/2026/250"
+  },
+  {
+   "id": "11097375000138-1-000046/2026",
+   "titulo": "Credenciamento de músicos, bandas e/ou grupos musicais, de renome local ou regional para apresentações musicais neste Município, pelo período de 01 (um) ano, conforme eventos previ…",
+   "edital": "Edital de Chamamento Público nº 1/2026",
+   "orgao": "MUNICIPIO DE MACHADOS",
+   "unidade": "PREFEITURA MUNICIPAL DE MACHADOS",
+   "municipio": "Machados",
+   "uf": "PE",
+   "esfera": "Municipal",
+   "modalidade": "Credenciamento",
+   "publicado_em": "2026-08-06",
+   "prazo": "2026-12-29",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/11097375000138/2026/46"
+  },
+  {
    "id": "26994558000123-1-000201/2026",
    "titulo": "Contratação de serviços contínuos de audiovisual/multimídia e designer gráfico, a serem executados com regime de dedicação exclusiva de mão de obra, a fim de atender as demandas da…",
    "edital": "Edital nº 15/2026",
@@ -798,6 +948,21 @@
    "prazo": "2026-12-29",
    "valor": null,
    "link": "https://pncp.gov.br/app/editais/26994558000123/2026/201"
+  },
+  {
+   "id": "01614862000177-1-000097/2026",
+   "titulo": "[LICITANET] - Contratação de Professor de Música para atendimento do serviço de convivência e fortalecimento de vínculos (SCFV) do CRAS da Secretaria de Políticas Sociais do Municí…",
+   "edital": "Edital nº 055/2026",
+   "orgao": "MUNICIPIO DE CORREGO FUNDO",
+   "unidade": "MUNICÍPIO DE CÓRREGO FUNDO/MG",
+   "municipio": "Córrego Fundo",
+   "uf": "MG",
+   "esfera": "Municipal",
+   "modalidade": "Pregão - Eletrônico",
+   "publicado_em": "2026-12-08",
+   "prazo": "2026-12-29",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/01614862000177/2026/97"
   },
   {
    "id": "18306662000150-1-000169/2026",
@@ -843,6 +1008,21 @@
    "prazo": "2026-12-29",
    "valor": null,
    "link": "https://pncp.gov.br/app/editais/00394494010441/2026/607"
+  },
+  {
+   "id": "87613048000153-1-000315/2026",
+   "titulo": "Solicita-se a aquisição dos seguintes itens, destinados à qualificação da infraestrutura técnica do Cine Apolo, do Centro Cultural Adelina Machado Dias, com o objetivo de aprimorar…",
+   "edital": "Edital nº 84/2026",
+   "orgao": "MUNICIPIO DE GIRUA",
+   "unidade": "MUNICIPIO DE GIRUA/RS",
+   "municipio": "Giruá",
+   "uf": "RS",
+   "esfera": "Municipal",
+   "modalidade": "Pregão - Eletrônico",
+   "publicado_em": "2026-12-11",
+   "prazo": "2026-12-29",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/87613048000153/2026/315"
   },
   {
    "id": "04628681000198-1-000110/2026",
@@ -903,6 +1083,21 @@
    "prazo": "2026-12-31",
    "valor": null,
    "link": "https://pncp.gov.br/app/editais/18431312001006/2025/155"
+  },
+  {
+   "id": "17754110000141-1-000040/2025",
+   "titulo": "CREDENCIAMENTO ELETRÔNICO TEM POR OBJETO O CREDENCIAMENTO DE BANDAS E ARTISTAS SEM RECONHECIMENTO NACIONAL OU CONSAGRAÇÃO DO PÚBLICO, EM ATENDIMENTO A SECRETARIA MUNICIPAL DE CULTU…",
+   "edital": "Edital de Chamamento Público nº 000013/2025",
+   "orgao": "MUNICIPIO DE SENADOR MODESTINO GONCALVES",
+   "unidade": "Unidade Única",
+   "municipio": "Senador Modestino Gonçalves",
+   "uf": "MG",
+   "esfera": "Municipal",
+   "modalidade": "Credenciamento",
+   "publicado_em": "2025-08-26",
+   "prazo": "2026-12-31",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/17754110000141/2025/40"
   },
   {
    "id": "10293074000117-1-000004/2026",
@@ -1160,6 +1355,36 @@
    "link": "https://pncp.gov.br/app/editais/83102251000104/2026/260"
   },
   {
+   "id": "83026781000110-1-000190/2026",
+   "titulo": "CHAMAMENTO DE INTERESSADOS PARA CREDENCIAMENTO, A FIM DE CONTRATAÇÃO DE OBJETO DE CREDENCIAMENTO DE ARTISTAS E MÚSICOS NAS CATEGORIAS CANTOR SOLO, DUPLA/TRIO MUSICAL, BANDA, DJS E…",
+   "edital": "Edital de Chamamento Público nº PRI 121/2026",
+   "orgao": "MUNICIPIO DE SAO JOSE DO CEDRO",
+   "unidade": "SECRETARIA DA EDUCAÇÃO",
+   "municipio": "São José do Cedro",
+   "uf": "SC",
+   "esfera": "Municipal",
+   "modalidade": "Credenciamento",
+   "publicado_em": "2026-07-23",
+   "prazo": "2026-12-31",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/83026781000110/2026/190"
+  },
+  {
+   "id": "17754110000141-1-000042/2026",
+   "titulo": "CREDENCIAMENTO, DE ARTISTAS, BANDAS, GRUPOS MUSICAIS E LOCUTOR PROFISSIONAL, PARA REALIZAÇÃO DE APRESENTAÇÕES MUSICAIS, ENTRETENIMENTO E SERVIÇOS DE LOCUÇÃO EM EVENTOS REALIZADOS N…",
+   "edital": "Edital de Chamamento Público nº 07/2026",
+   "orgao": "MUNICIPIO DE SENADOR MODESTINO GONCALVES",
+   "unidade": "Unidade Única",
+   "municipio": "Senador Modestino Gonçalves",
+   "uf": "MG",
+   "esfera": "Municipal",
+   "modalidade": "Credenciamento",
+   "publicado_em": "2026-08-05",
+   "prazo": "2026-12-31",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/17754110000141/2026/42"
+  },
+  {
    "id": "01618704000195-1-000135/2026",
    "titulo": "Credenciamento de músicos, cantores, bandas e/ou grupos musicais, de renome local ou regional para apresentações musicais neste Município, pelo período de 01 (um) ano, conforme eve…",
    "edital": "Edital de Chamamento Público nº 7/2026",
@@ -1173,6 +1398,21 @@
    "prazo": "2026-12-31",
    "valor": null,
    "link": "https://pncp.gov.br/app/editais/01618704000195/2026/135"
+  },
+  {
+   "id": "05105283000150-1-000097/2026",
+   "titulo": "[Portal de Compras Públicas] - CREDENCIAMENTO DE PESSOAS FÍSICAS E/OU JURÍDICAS PARA A PRESTAÇÃO DE SERVIÇOS ESPECIALIZADOS DE APOIO À REALIZAÇÃO DE EVENTOS INSTITUCIONAIS, EDUCACI…",
+   "edital": "Edital de Chamamento Público nº 7/2026",
+   "orgao": "MUNICIPIO DE CAMETA",
+   "unidade": "PREFEITURA MUNICIPAL DE CAMETÁ",
+   "municipio": "Cametá",
+   "uf": "PA",
+   "esfera": "Municipal",
+   "modalidade": "Credenciamento",
+   "publicado_em": "2026-08-18",
+   "prazo": "2026-12-31",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/05105283000150/2026/97"
   },
   {
    "id": "13702238000100-1-000030/2026",
@@ -1293,6 +1533,21 @@
    "prazo": "2027-01-02",
    "valor": null,
    "link": "https://pncp.gov.br/app/editais/14217327000124/2026/231"
+  },
+  {
+   "id": "09420282000150-1-000021/2026",
+   "titulo": "Seleção e premiação de trabalhos jornalísticos, culturais e artisticos que contribuam para a valorização do mercado imobiliário e a atuação dos corretores de imóveis com os temas…",
+   "edital": "Edital nº 18/2026",
+   "orgao": "CONSELHO REG DE CORRETORES DE IMOVEIS 15 REGIAO",
+   "unidade": "CRECI - CONSELHO REG. DOS CORRETORES DE IMÓVEIS - 15ª REGIÃO",
+   "municipio": "Fortaleza",
+   "uf": "CE",
+   "esfera": "Federal",
+   "modalidade": "Concurso",
+   "publicado_em": "2026-07-03",
+   "prazo": "2027-01-04",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/09420282000150/2026/21"
   },
   {
    "id": "07074697000194-1-000028/2026",
@@ -1520,6 +1775,21 @@
    "link": "https://pncp.gov.br/app/editais/83102848000159/2026/71"
   },
   {
+   "id": "35561471000153-1-000001/2026",
+   "titulo": "[Portal de Compras Públicas] - CREDENCIAMENTO DE PESSOA FÍSICA OU JURIDICA COM O OBJETIVO À CONTRATAÇÃO DE BANDAS MUSICAIS PARA COMPOR A PROGRAMAÇÃO OFICIAL DO CARNAVAL DE PARIPUEI…",
+   "edital": "Edital de Chamamento Público nº CREDENCIAMENTO 001/2026",
+   "orgao": "MUNICIPIO DE PARIPUEIRA",
+   "unidade": "MUNICIPIO DE PARIPUEIRA - AL",
+   "municipio": "Paripueira",
+   "uf": "AL",
+   "esfera": "Municipal",
+   "modalidade": "Credenciamento",
+   "publicado_em": "2026-01-22",
+   "prazo": "2027-01-22",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/35561471000153/2026/1"
+  },
+  {
    "id": "28741098000157-1-000155/2026",
    "titulo": "A finalidade deste Edital é a seleção de propostas de oficinas culturais com o objetivo de fomentar as mais diversas áreas culturais no município de Silva Jardim.",
    "edital": "Edital de Chamamento Público nº 02/2026",
@@ -1595,21 +1865,6 @@
    "link": "https://pncp.gov.br/app/editais/83102277000152/2026/662"
   },
   {
-   "id": "44705055000172-1-000003/2026",
-   "titulo": "CREDENCIAMENTO PARA CONTRATAÇÃO DE ARTISTAS, OFICINEIROS, INSTRUTORES, PROFESSORES, MESTRES DE SABERES, PROFISSIONAIS LIBERAIS, AGENTES CULTURAIS E TRABALHADORES DE CULTURA PARA EV…",
-   "edital": "Edital de Chamamento Público nº CRD 001/2026",
-   "orgao": "FUNDO MUNICIPAL DE CULTURA",
-   "unidade": "Fundo Municipal da Cultura - FMC",
-   "municipio": "Caçador",
-   "uf": "SC",
-   "esfera": "Municipal",
-   "modalidade": "Credenciamento",
-   "publicado_em": "2026-01-30",
-   "prazo": "2027-02-02",
-   "valor": null,
-   "link": "https://pncp.gov.br/app/editais/44705055000172/2026/3"
-  },
-  {
    "id": "77857183000190-1-000020/2026",
    "titulo": "Credenciamento de empresas especializadas no ramo compatível, interessadas na futura contratação para ministrar oficinas de Arte em cerâmica, Esporte Radicais, Esportes Coletivos…",
    "edital": "Edital de Chamamento Público nº PRI 3/2026",
@@ -1623,6 +1878,21 @@
    "prazo": "2027-02-03",
    "valor": null,
    "link": "https://pncp.gov.br/app/editais/77857183000190/2026/20"
+  },
+  {
+   "id": "08260663000157-1-000005/2026",
+   "titulo": "Prestação de serviço de fornecimento de link dedicado de internet banda larga, incluindo instalação, configuração, testes, operação assistida, suporte técnico, manutenção e desmont…",
+   "edital": "Edital de Chamamento Público nº 002/2026",
+   "orgao": "MUNICIPIO DE CAMARAGIBE",
+   "unidade": "PREFEITURA MUNICIPAL DE CAMARAGIBE",
+   "municipio": "Camaragibe",
+   "uf": "PE",
+   "esfera": "Municipal",
+   "modalidade": "Credenciamento",
+   "publicado_em": "2026-02-04",
+   "prazo": "2027-02-03",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/08260663000157/2026/5"
   },
   {
    "id": "12200150000128-1-000015/2026",
@@ -1670,6 +1940,21 @@
    "link": "https://pncp.gov.br/app/editais/67652750000119/2026/21"
   },
   {
+   "id": "46362927000172-1-000901/2026",
+   "titulo": "CREDENCIAMENTO de pessoas jurídicas representantes de grupos carnavalescos de rua, para realização de apresentações artísticas durante o Carnaval de Rua de Brotas.",
+   "edital": "Edital de Chamamento Público nº 14/2026",
+   "orgao": "MUNICIPIO DE BROTAS",
+   "unidade": "Prefeitura Municipal da Estância Turística de Brotas",
+   "municipio": "Brotas",
+   "uf": "SP",
+   "esfera": "Municipal",
+   "modalidade": "Credenciamento",
+   "publicado_em": "2026-11-19",
+   "prazo": "2027-02-09",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/46362927000172/2026/901"
+  },
+  {
    "id": "03107539000132-1-000025/2026",
    "titulo": "Credenciamento de artistas pessoa física ou jurídica, para prestação de serviços artísticos e culturais, a fim de atender a programação cultural do município de Porto Murtinho/MS.",
    "edital": "Edital de Chamamento Público nº CRE 8/2026",
@@ -1683,6 +1968,21 @@
    "prazo": "2027-02-10",
    "valor": null,
    "link": "https://pncp.gov.br/app/editais/03107539000132/2026/25"
+  },
+  {
+   "id": "13880257000127-1-000009/2026",
+   "titulo": "Contratação de artistas, grupos e bandas musicais, em diferentes estilos musicais a fim de atender aos eventos tradicionais e culturais deste Município de Xique-Xique/BA",
+   "edital": "Edital de Chamamento Público nº 004/2026",
+   "orgao": "MUNICIPIO DE XIQUE-XIQUE",
+   "unidade": "SECRETARIA MUNICIPAL DE EDUCAÇÃO E CULTURA - SMEC",
+   "municipio": "Xique-Xique",
+   "uf": "BA",
+   "esfera": "Municipal",
+   "modalidade": "Credenciamento",
+   "publicado_em": "2026-02-12",
+   "prazo": "2027-02-12",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/13880257000127/2026/9"
   },
   {
    "id": "05457283000119-1-000002/2027",
@@ -1728,21 +2028,6 @@
    "prazo": "2027-02-15",
    "valor": null,
    "link": "https://pncp.gov.br/app/editais/17498205000141/2026/51"
-  },
-  {
-   "id": "16625196000140-1-000030/2026",
-   "titulo": "Elaboração de projetos executivos Estrutural, de Drenagem, de Instalações Hidrossanitárias e de Instalações elétricas e execução de obra de restauração arquitetônica, de Instalaçõe…",
-   "edital": "Edital nº 27/2026",
-   "orgao": "INSTITUTO ESTADUAL DO PATRIMONIO HISTORICO E ARTISTICO DE MINAS GERAIS",
-   "unidade": "GLM/IEPHA",
-   "municipio": "Belo Horizonte",
-   "uf": "MG",
-   "esfera": "Estadual",
-   "modalidade": "Concorrência - Eletrônica",
-   "publicado_em": "2026-12-01",
-   "prazo": "2027-02-17",
-   "valor": null,
-   "link": "https://pncp.gov.br/app/editais/16625196000140/2026/30"
   },
   {
    "id": "88830609000139-1-000741/2026",
@@ -2150,6 +2435,21 @@
    "link": "https://pncp.gov.br/app/editais/46186375000199/2026/12"
   },
   {
+   "id": "39217831000155-1-000026/2026",
+   "titulo": "[Portal de Compras Públicas] - CREDENCIAMENTO DE ARTISTAS LOCAIS PARA PARTICIPAÇÃO NOS EVENTOS E FESTIVIDADES PREVISTOS NO CALENDÁRIO ANUAL DE EVENTOS DO MUNICÍPIO DE VARRE-SAI/RJ",
+   "edital": "Edital de Chamamento Público nº 004/2026",
+   "orgao": "MUNICIPIO DE VARRE-SAI",
+   "unidade": "PREFEITURA MUNICIPAL",
+   "municipio": "Varre-Sai",
+   "uf": "RJ",
+   "esfera": "Municipal",
+   "modalidade": "Credenciamento",
+   "publicado_em": "2026-04-06",
+   "prazo": "2027-04-16",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/39217831000155/2026/26"
+  },
+  {
    "id": "13915640000173-1-000001/2027",
    "titulo": "Seleção de Pessoa Jurídica e/ou Pessoa Física, através de Credenciamento para contratação de artistas, bandas e grupos municipais denominados artistas locais amadores, para apresen…",
    "edital": "Edital de Chamamento Público nº 003/2026/2027",
@@ -2270,6 +2570,21 @@
    "link": "https://pncp.gov.br/app/editais/08365900000144/2026/53"
   },
   {
+   "id": "13761713000110-1-000045/2026",
+   "titulo": "CREDENCIAMENTO E SELEÇÃO DE ARTISTAS, BANDAS E GRUPOS MUSICAIS, NOS VARIADOS ESTILOS PARA EVENTUAIS E FUTURAS CONTRATAÇÕES, EM APRESENTAÇÕES PÚBLICAS, DURANTE OS EVENTOS E PROJETOS…",
+   "edital": "Edital de Chamamento Público nº CRED006/2026",
+   "orgao": "MUNICIPIO DE PRADO",
+   "unidade": "UNIDADE DE TURISMO",
+   "municipio": "Prado",
+   "uf": "BA",
+   "esfera": "Municipal",
+   "modalidade": "Credenciamento",
+   "publicado_em": "2026-06-11",
+   "prazo": "2027-05-08",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/13761713000110/2026/45"
+  },
+  {
    "id": "16781346000104-1-000081/2026",
    "titulo": "[LICITANET] - CREDENCIAMENTO DE ARTISTAS E/OU BANDAS MUSICAIS PARA REALIZAÇÃO DE APRESENTAÇÕES MUSICAIS AO VIVO, VISANDO ATENDER À PROGRAMAÇÃO CULTURAL E INSTITUCIONAL DO MUNICÍPIO…",
    "edital": "Edital de Chamamento Público nº 04/2026",
@@ -2313,6 +2628,21 @@
    "prazo": "2027-05-13",
    "valor": null,
    "link": "https://pncp.gov.br/app/editais/14006977000120/2026/56"
+  },
+  {
+   "id": "14221741000107-1-000064/2026",
+   "titulo": "CREDENCIAMENTO DE ARTISTAS, BANDAS, GRUPOS MUSICAIS, GRUPOS DE DANÇA E FANFARRAS NOS VARIADOS ESTILOS PARA POSSÍVEIS E FUTURAS CONTRATAÇÕES, COM VISTAS A REALIZAREM APRESENTAÇÕES P…",
+   "edital": "Edital de Chamamento Público nº 010/2026",
+   "orgao": "MUNICIPIO DE CORRENTINA",
+   "unidade": "Prefeitura Municipal de Correntina",
+   "municipio": "Correntina",
+   "uf": "BA",
+   "esfera": "Municipal",
+   "modalidade": "Credenciamento",
+   "publicado_em": "2026-07-20",
+   "prazo": "2027-05-13",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/14221741000107/2026/64"
   },
   {
    "id": "18414607000183-1-000046/2025",
@@ -2360,21 +2690,6 @@
    "link": "https://pncp.gov.br/app/editais/07165511000102/2026/2"
   },
   {
-   "id": "12356879000198-1-000058/2025",
-   "titulo": "CREDENCIAMENTO DE CARÁTER PERMANENTE DAS ORGANIZAÇÕES DA SOCIEDADE CIVIL – OSC, na forma estabelecida neste Edital, com o objetivo de firmar possíveis e futuras parcerias técnicas…",
-   "edital": "Edital nº 001/2025/2025",
-   "orgao": "MUNICIPIO DE PALMEIRA DOS INDIOS",
-   "unidade": "Prefeitura Municipal de Palmeira dos Índios",
-   "municipio": "Palmeira dos Índios",
-   "uf": "AL",
-   "esfera": "Municipal",
-   "modalidade": "Credenciamento",
-   "publicado_em": "2025-05-20",
-   "prazo": "2027-05-20",
-   "valor": null,
-   "link": "https://pncp.gov.br/app/editais/12356879000198/2025/58"
-  },
-  {
    "id": "24179426000112-1-000052/2026",
    "titulo": "Constitui objeto do presente instrumento o CREDENCIAMENTO DE CANTORES, ARTISTAS SOLO E GRUPOS MUSICAIS PARA ATENDER AOS EVENTOS PROMOVIDOS OU APOIADOS PELO MUNICÍPIO DE LAMIM/MG, g…",
    "edital": "Edital de Chamamento Público nº 04/2026",
@@ -2388,6 +2703,21 @@
    "prazo": "2027-05-20",
    "valor": null,
    "link": "https://pncp.gov.br/app/editais/24179426000112/2026/52"
+  },
+  {
+   "id": "12200150000128-1-000082/2026",
+   "titulo": "CREDENCIAMENTO DE ARTISTAS, MÚSICOS E BANDAS PARA EVENTUAL CONTRATAÇÃO CONSIDERANDO A DISPONIBILIDADE DA ADMINISTRAÇÃO NAS FESTIVIDADES ANUAIS PROMOVIDAS PELO MUNICÍPIO DE PILAR-AL…",
+   "edital": "Edital de Chamamento Público nº 1/2026",
+   "orgao": "MUNICIPIO DE PILAR",
+   "unidade": "PREFEITURA MUNICIPAL DE PILAR - AL",
+   "municipio": "Pilar",
+   "uf": "AL",
+   "esfera": "Municipal",
+   "modalidade": "Credenciamento",
+   "publicado_em": "2026-09-28",
+   "prazo": "2027-05-20",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/12200150000128/2026/82"
   },
   {
    "id": "13786520000113-1-000023/2026",
@@ -2690,6 +3020,21 @@
    "link": "https://pncp.gov.br/app/editais/13701651000150/2026/42"
   },
   {
+   "id": "20716627000150-1-000071/2026",
+   "titulo": "CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA APRESENTAÇÃO DE SHOWS MUSICAIS(BANDAS, DUPLAS OU CANTORES) DE RENOME REGIONAL OU RENOME LOCAL (TECLADO E VOZ, FORRÓ, PISEIRO E DEMAIS), PAR…",
+   "edital": "Edital de Chamamento Público nº 50/2026",
+   "orgao": "MUNICIPIO DE GRAO MOGOL",
+   "unidade": "Prefeitura Municipal de Grão Mogol",
+   "municipio": "Grão Mogol",
+   "uf": "MG",
+   "esfera": "Municipal",
+   "modalidade": "Credenciamento",
+   "publicado_em": "2026-09-02",
+   "prazo": "2027-06-12",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/20716627000150/2026/71"
+  },
+  {
    "id": "38515573000120-1-000096/2026",
    "titulo": "Credenciamento de pessoas físicas e/ou jurídicas para prestação de serviços de facilitação de oficinas artísticas, esportivas e culturais, destinadas ao atendimento dos usuários vi…",
    "edital": "Edital de Chamamento Público nº 002/2026",
@@ -2733,6 +3078,21 @@
    "prazo": "2027-06-26",
    "valor": null,
    "link": "https://pncp.gov.br/app/editais/13646922000112/2026/16"
+  },
+  {
+   "id": "01612495000172-1-000159/2026",
+   "titulo": "CREDENCIAMENTO DE ARTISTAS LOCAIS, PARA FUTURA E EVENTUAL CONTRATAÇÃO DE APRESENTAÇÕES MUSICAIS DO GÊNERO FORRÓ, DESTINADAS À COMPOSIÇÃO DA PROGRAMAÇÃO ARTÍSTICA DA TRADICIONAL FES…",
+   "edital": "Edital de Chamamento Público nº 73/2026",
+   "orgao": "MUNICIPIO DE NINHEIRA",
+   "unidade": "Prefeitura Municipal  de Ninheira",
+   "municipio": "Ninheira",
+   "uf": "MG",
+   "esfera": "Municipal",
+   "modalidade": "Credenciamento",
+   "publicado_em": "2026-07-23",
+   "prazo": "2027-06-29",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/01612495000172/2026/159"
   },
   {
    "id": "18585570000156-1-000083/2026",
@@ -2780,6 +3140,21 @@
    "link": "https://pncp.gov.br/app/editais/76017466000161/2026/92"
   },
   {
+   "id": "08144800000198-1-000098/2026",
+   "titulo": "Credenciamento de bandas e artistas locais, destinado à seleção de profissionais para apresentações musicais em eventos promovidos pelo Município de Santo Antônio/RN.",
+   "edital": "Edital de Chamamento Público nº 4/2026",
+   "orgao": "MUNICIPIO DE SANTO ANTONIO",
+   "unidade": "Prefeitura",
+   "municipio": "Santo Antônio",
+   "uf": "RN",
+   "esfera": "Municipal",
+   "modalidade": "Credenciamento",
+   "publicado_em": "2026-09-14",
+   "prazo": "2027-07-07",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/08144800000198/2026/98"
+  },
+  {
    "id": "13810544000160-1-000088/2026",
    "titulo": "Constitui objeto do presente Chamamento Público o credenciamento de artistas locais e regionais, pessoas físicas e pessoas jurídicas, aptos à prestação de serviços artísticos e cul…",
    "edital": "Edital de Chamamento Público nº 008/2026",
@@ -2808,6 +3183,21 @@
    "prazo": "2027-07-12",
    "valor": null,
    "link": "https://pncp.gov.br/app/editais/13650403000128/2026/471"
+  },
+  {
+   "id": "01612477000190-1-000014/2026",
+   "titulo": "CONTRATAÇÃO DE SHOWS ARTÍSTICOS ( BANDAS E/OU ARTISTAS) PARA APRESENTAÇÕES MUSICAIS, EM DIFERENTES ESTILOS PARA ATENDER AOS EVENTOS PROMOVIDOS OU APOIADOS PELA MUNICIPALIDADE",
+   "edital": "Edital de Chamamento Público nº 40/2026",
+   "orgao": "MUNICIPIO DE IBIRACATU",
+   "unidade": "Prefeitura Municipal de Ibiracatu",
+   "municipio": "Ibiracatu",
+   "uf": "MG",
+   "esfera": "Municipal",
+   "modalidade": "Credenciamento",
+   "publicado_em": "2026-08-03",
+   "prazo": "2027-07-13",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/01612477000190/2026/14"
   },
   {
    "id": "22681423000157-1-000075/2026",
@@ -2840,6 +3230,21 @@
    "link": "https://pncp.gov.br/app/editais/07926117000140/2024/39"
   },
   {
+   "id": "01616420000160-1-000050/2026",
+   "titulo": "CREDENCIAMENTO DE PESSOA FÍSICA E JURÍDICA ESPECIALIZADA, COM VISTAS À PRESTAÇÃO DE SERVIÇOS DE SHOWS ARTÍSTICOS MUSICAIS",
+   "edital": "Edital de Chamamento Público nº 13/2026",
+   "orgao": "MUNICIPIO DE NOVORIZONTE",
+   "unidade": "MUNICIPIO DE NOVORIZONTE",
+   "municipio": "Novorizonte",
+   "uf": "MG",
+   "esfera": "Municipal",
+   "modalidade": "Credenciamento",
+   "publicado_em": "2026-07-15",
+   "prazo": "2027-07-15",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/01616420000160/2026/50"
+  },
+  {
    "id": "45318466000178-1-000201/2026",
    "titulo": "Credenciamento para fins de eventual e futura contratação de serviços artísticos de músicos, duplas, trios, bandas, DJs, corais, blocos musicais (inclusive carnavalescos), grupos e…",
    "edital": "Edital de Chamamento Público nº 00005/2026",
@@ -2868,6 +3273,21 @@
    "prazo": "2027-07-20",
    "valor": null,
    "link": "https://pncp.gov.br/app/editais/18338285000130/2026/74"
+  },
+  {
+   "id": "11294360000160-1-000037/2026",
+   "titulo": "CONTRATAÇÃO DE ARTISTAS, BANDAS E GRUPOS MUSICAIS ARTÍSTICOS LOCAIS E REGIONAIS (PESSOA FÍSICA OU JURÍDICA) PARA OS EVENTOS DO MUNICÍPIO DE AMARAJI – PE",
+   "edital": "Edital de Chamamento Público nº 001/2026",
+   "orgao": "MUNICIPIO DE AMARAJI",
+   "unidade": "PREFEITURA MUNICIPAL DE AMARAJI",
+   "municipio": "Amaraji",
+   "uf": "PE",
+   "esfera": "Municipal",
+   "modalidade": "Credenciamento",
+   "publicado_em": "2026-07-17",
+   "prazo": "2027-07-22",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/11294360000160/2026/37"
   },
   {
    "id": "01612568000126-1-000033/2026",
@@ -3065,6 +3485,36 @@
    "link": "https://pncp.gov.br/app/editais/17900473000148/2025/99"
   },
   {
+   "id": "29131075000193-1-000003/2027",
+   "titulo": "Credenciamento de interessados em prestar serviços de apresentações artísticas e culturais (artistas, grupos, coletivos e profissionais da cultura), para constituir um Banco Munici…",
+   "edital": "Edital de Chamamento Público nº 5/2027",
+   "orgao": "MUNICIPIO DE MARICA",
+   "unidade": "MRJ-PREFEITURA MUNICIPAL DE MARICA",
+   "municipio": "Maricá",
+   "uf": "RJ",
+   "esfera": "Municipal",
+   "modalidade": "Credenciamento",
+   "publicado_em": "2026-08-12",
+   "prazo": "2027-08-17",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/29131075000193/2027/3"
+  },
+  {
+   "id": "14263859000106-1-000021/2026",
+   "titulo": "O presente instrumento tem como objetivo o credenciamento de bandas e artistas locais e regionais para participação nos shows que integram os eventos promovidos pelo município. A i…",
+   "edital": "Edital de Chamamento Público nº 03/2026",
+   "orgao": "MUNICIPIO DE RIO DE CONTAS",
+   "unidade": "GABINETE DO EXECUTIVO",
+   "municipio": "Rio de Contas",
+   "uf": "BA",
+   "esfera": "Municipal",
+   "modalidade": "Credenciamento",
+   "publicado_em": "2026-08-19",
+   "prazo": "2027-08-18",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/14263859000106/2026/21"
+  },
+  {
    "id": "89363642000169-1-001161/2026",
    "titulo": "Chamamento publico visando o credenciamento de artistas bandas e grupos musicais locais constituidos como pessoas juridicas visando eventual contratacao de apresentacoes artisticas…",
    "edital": "Edital de Chamamento Público nº 7 | Processo 1108/2026",
@@ -3078,6 +3528,21 @@
    "prazo": "2027-08-20",
    "valor": null,
    "link": "https://pncp.gov.br/app/editais/89363642000169/2026/1161"
+  },
+  {
+   "id": "31723570000133-1-000104/2026",
+   "titulo": "[Portal de Compras Públicas] - CREDENCIAMENTO DE PESSOAS JURÍDICAS E FÍSICA, RESIDENTES OU SEDIADAS NO MUNICÍPIO DE VARGEM ALTA/ES, COM VISTAS A APRESENTAÇÕES MUSICAIS, PARA ATENDE…",
+   "edital": "Edital de Chamamento Público nº 000002/2026",
+   "orgao": "MUNICIPIO DE VARGEM ALTA",
+   "unidade": "Prefeitura Municipal de Vargem Alta",
+   "municipio": "Vargem Alta",
+   "uf": "ES",
+   "esfera": "Municipal",
+   "modalidade": "Credenciamento",
+   "publicado_em": "2026-08-20",
+   "prazo": "2027-08-20",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/31723570000133/2026/104"
   },
   {
    "id": "07926117000140-1-000044/2024",
@@ -3185,6 +3650,21 @@
    "link": "https://pncp.gov.br/app/editais/01612492000139/2025/5"
   },
   {
+   "id": "76970391000139-1-000025/2026",
+   "titulo": "CREDENCIAMENTO DE PESSOAS FÍSICAS PARA REALIZAÇÃO DE SHOWS MUSICAIS AO VIVO, destinados ao atendimento das necessidades da Secretaria Municipal de Educação, Cultura, Esporte e Laze…",
+   "edital": "Edital nº 13/2026",
+   "orgao": "MUNICIPIO DE PARANAPOEMA",
+   "unidade": "PREFEITURA MUNICIPAL DE PARANAPOEMA- PR",
+   "municipio": "Paranapoema",
+   "uf": "PR",
+   "esfera": "Municipal",
+   "modalidade": "Credenciamento",
+   "publicado_em": "2026-09-02",
+   "prazo": "2027-08-31",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/76970391000139/2026/25"
+  },
+  {
    "id": "16725392000196-1-000105/2026",
    "titulo": "Credenciamento para eventual contratação de pessoas físicas e/ou jurídicas, especializadas na prestação de serviços artísticos de bandas, cantores, DJs, grupos teatrais, shows infa…",
    "edital": "Edital de Chamamento Público nº 06/2026",
@@ -3245,6 +3725,21 @@
    "link": "https://pncp.gov.br/app/editais/01609942000134/2026/38"
   },
   {
+   "id": "46435921000188-1-000136/2026",
+   "titulo": "CREDENCIAMENTO ELETRÔNICO DE PESSOAS FÍSICAS E JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE APRESENTAÇÕES MUSICAIS REGIONAIS, VISANDO ATENDER ÀS DEMANDAS DOS EVENTOS CULTURAIS, TURÍSTIC…",
+   "edital": "Edital de Chamamento Público nº 04/2026",
+   "orgao": "MUNICIPIO DE DIVINOLANDIA",
+   "unidade": "PREFEITURA MUNICIPAL",
+   "municipio": "Divinolândia",
+   "uf": "SP",
+   "esfera": "Municipal",
+   "modalidade": "Credenciamento",
+   "publicado_em": "2026-08-25",
+   "prazo": "2027-09-10",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/46435921000188/2026/136"
+  },
+  {
    "id": "83102343000194-1-000220/2026",
    "titulo": "[Portal de Compras Públicas] - CREDENCIAMENTO DE ARTISTAS, GRUPOS ARTÍSTICOS, PROFISSIONAIS DA CULTURA, OFICINEIROS, RECREADORES, INTÉRPRETES DE LIBRAS E DEMAIS AGENTES CULTURAIS…",
    "edital": "Edital de Chamamento Público nº 11/2026",
@@ -3275,6 +3770,21 @@
    "link": "https://pncp.gov.br/app/editais/04894677000171/2026/37"
   },
   {
+   "id": "46435921000188-1-000159/2026",
+   "titulo": "CREDENCIAMENTO ELETRONICO DE PESSOAS FISICAS E JURIDICAS PARA PRESTACAO DE SERVICOS DE APRESENTACOES MUSICAIS REGIONAIS VISANDO ATENDER AS DEMANDAS DOS EVENTOS CULTURAIS TURISTICOS…",
+   "edital": "Edital de Chamamento Público nº 60 | Processo 132/2026",
+   "orgao": "MUNICIPIO DE DIVINOLANDIA",
+   "unidade": "PREFEITURA MUNICIPAL",
+   "municipio": "Divinolândia",
+   "uf": "SP",
+   "esfera": "Municipal",
+   "modalidade": "Credenciamento",
+   "publicado_em": "2026-10-08",
+   "prazo": "2027-09-10",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/46435921000188/2026/159"
+  },
+  {
    "id": "18301028000124-1-000136/2026",
    "titulo": "CREDENCIAMENTO DE EMPRESAS OU PROFISSIONAIS HABILITADOS PARA REALIZAÇÃO DE SHOWS ARTÍSTICOS (BANDAS, DUPLAS E/OU ARTISTAS, DJ, LOCUTOR DENTRE OUTROS), DESTINADOS A APRESENTAÇÕES MU…",
    "edital": "Edital de Chamamento Público nº 23/2026",
@@ -3303,6 +3813,21 @@
    "prazo": "2027-09-12",
    "valor": null,
    "link": "https://pncp.gov.br/app/editais/82939380000199/2025/239"
+  },
+  {
+   "id": "18316182000170-1-000072/2026",
+   "titulo": "Chamamento Público para Credenciamento de BANDAS, ARTISTAS MUSICAIS E DJ, não detentores de consagração critica a nível Estadual ou Nacional para apresentação nos diversos estilos…",
+   "edital": "Edital de Chamamento Público nº 002/2026",
+   "orgao": "MUNICIPIO DE BARRA LONGA",
+   "unidade": "Unidade Única",
+   "municipio": "Barra Longa",
+   "uf": "MG",
+   "esfera": "Municipal",
+   "modalidade": "Credenciamento",
+   "publicado_em": "2026-09-14",
+   "prazo": "2027-09-13",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/18316182000170/2026/72"
   },
   {
    "id": "89363642000169-1-001223/2026",
@@ -3365,6 +3890,21 @@
    "link": "https://pncp.gov.br/app/editais/08358053000190/2026/163"
   },
   {
+   "id": "11049848000121-1-000028/2026",
+   "titulo": "Credenciamento de pessoas físicas ou jurídicas para a realização de apresentações artísticas de artistas, grupos musicais e/ou grupos diversos interessados em compor a programação…",
+   "edital": "Edital de Chamamento Público nº 001/2026",
+   "orgao": "MUNICIPIO DE POMBOS",
+   "unidade": "PREFEITURA MUNICIPAL DE POMBOS",
+   "municipio": "Pombos",
+   "uf": "PE",
+   "esfera": "Municipal",
+   "modalidade": "Credenciamento",
+   "publicado_em": "2026-10-02",
+   "prazo": "2027-10-02",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/11049848000121/2026/28"
+  },
+  {
    "id": "18291351000164-1-000233/2025",
    "titulo": "CREDENCIAMENTO PARA CONTRATAÇÃO DE ARTISTAS E PROFISSIONAIS DE ARTE E CULTURA, DESTINADOS A COMPOR A PROGRAMAÇÃO DE EVENTOS CULTURAIS PROMOVIDOS PELA SECRETARIA MUNICIPAL DE CULTUR…",
    "edital": "Edital de Chamamento Público nº CRE 7/2025",
@@ -3393,6 +3933,21 @@
    "prazo": "2027-10-08",
    "valor": null,
    "link": "https://pncp.gov.br/app/editais/21763447000192/2026/116"
+  },
+  {
+   "id": "30753994000188-1-000078/2026",
+   "titulo": "CREDENCIAMENTO DE PESSOA JURÍDICA ESPECIALIZADA EM PRESTAÇÃO DE SERVIÇOS COMO INSTRUTORES DE BANDA ESCOLAR E INSTRUTORES DE OFICINAS DE FANFARRA, DESTINADOS AO ATENDIMENTO DA DEMAN…",
+   "edital": "Edital de Chamamento Público nº PRI 15/2026",
+   "orgao": "FUNDO MUNICIPAL DE EDUCACAO DE CAMBORIU",
+   "unidade": "SECRETARIA MUNICIPAL DE EDUCAÇÃO",
+   "municipio": "Camboriú",
+   "uf": "SC",
+   "esfera": "Municipal",
+   "modalidade": "Credenciamento",
+   "publicado_em": "2026-10-07",
+   "prazo": "2027-10-08",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/30753994000188/2026/78"
   },
   {
    "id": "18414607000183-1-000067/2026",
@@ -3425,6 +3980,36 @@
    "link": "https://pncp.gov.br/app/editais/01614977000161/2026/43"
   },
   {
+   "id": "23515687000101-1-000189/2026",
+   "titulo": "CREDENCIAMENTO DE ARTISTAS MUSICAIS LOCAIS E REGIONAIS, BANDAS, GRUPOS MUSICAIS E DJS, DOS MAIS VARIADOS GÊNEROS MUSICAIS, PARA EVENTUAL CONTRATAÇÃO VISANDO À REALIZAÇÃO DE APRESEN…",
+   "edital": "Edital de Chamamento Público nº 177/2026",
+   "orgao": "MUNICIPIO DE PIRANGA",
+   "unidade": "PREFEITURA MUNICIPAL DE PIRANGA - MG",
+   "municipio": "Piranga",
+   "uf": "MG",
+   "esfera": "Municipal",
+   "modalidade": "Credenciamento",
+   "publicado_em": "2026-09-25",
+   "prazo": "2027-10-13",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/23515687000101/2026/189"
+  },
+  {
+   "id": "17947581000176-1-000231/2026",
+   "titulo": "Credenciamento para contratação de shows artísticos para apresentações musicais, em diferentes estilos para atender aos programas pertencentes à Secretaria Municipal de Desenvolvim…",
+   "edital": "Edital de Chamamento Público nº PRI 34/2026",
+   "orgao": "MUNICIPIO DE MURIAE",
+   "unidade": "ADMINISTRATIVO",
+   "municipio": "Muriaé",
+   "uf": "MG",
+   "esfera": "Municipal",
+   "modalidade": "Credenciamento",
+   "publicado_em": "2026-10-07",
+   "prazo": "2027-10-13",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/17947581000176/2026/231"
+  },
+  {
    "id": "18134056000102-1-000078/2026",
    "titulo": "[Portal de Compras Públicas] - CREDENCIAMENTO DE ARTISTAS E PROFISSIONAIS NAS CATEGORIAS DE CANTOR SOLO, DUPLA, TRIO, BANDA, DJ E LOCUTOR, PARA ATENDER AOS DIVERSOS EVENTOS E ATIVI…",
    "edital": "Edital de Chamamento Público nº 05/2026",
@@ -3455,6 +4040,36 @@
    "link": "https://pncp.gov.br/app/editais/46522983000127/2026/375"
   },
   {
+   "id": "01740489000109-1-001339/2026",
+   "titulo": "CREDENCIAMENTO DE PESSOAS FÍSICAS OU JURÍDICAS, DESTINADO À CONTRATAÇÃO DE ARTISTAS LOCAIS E REGIONAIS PARA SHOWS DE PEQUENO PORTE, DE ACORDO COM AS NECESSIDADES DA SECRETARIA DE C…",
+   "edital": "Edital de Chamamento Público nº (8453) | 1597-0/2026",
+   "orgao": "MUNICIPIO DE SITIO D'ABADIA",
+   "unidade": "MUNICIPIO DE SITIO DABADIA",
+   "municipio": "Sítio d'Abadia",
+   "uf": "GO",
+   "esfera": "Municipal",
+   "modalidade": "Credenciamento",
+   "publicado_em": "2026-10-15",
+   "prazo": "2027-10-14",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/01740489000109/2026/1339"
+  },
+  {
+   "id": "01612505000170-1-000064/2026",
+   "titulo": "CREDENCIAMENTO DE PESSOAS FÍSICAS OU JURÍDICAS PARA REALIZAÇÃO DE SHOWS MUSICAIS POR BANDAS, DUPLAS, ARTISTAS SOLO E DJS, DESTINADOS AO FOMENTO DAS ATIVIDADES CULTURAIS, LAZER E EN…",
+   "edital": "Edital de Chamamento Público nº 19/2026",
+   "orgao": "MUNICIPIO DE VERDELANDIA",
+   "unidade": "Unidade Única",
+   "municipio": "Verdelândia",
+   "uf": "MG",
+   "esfera": "Municipal",
+   "modalidade": "Credenciamento",
+   "publicado_em": "2026-10-16",
+   "prazo": "2027-10-17",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/01612505000170/2026/64"
+  },
+  {
    "id": "01612505000170-1-000078/2026",
    "titulo": "CREDENCIAMENTO DE PESSOAS FÍSICAS OU JURÍDICAS PARA REALIZAÇÃO DE SHOWS MUSICAIS POR BANDAS, DUPLAS, ARTISTAS SOLO E DJS, DESTINADOS AO FOMENTO DAS ATIVIDADES CULTURAIS, LAZER E EN…",
    "edital": "Edital de Chamamento Público nº 82/2026",
@@ -3483,6 +4098,81 @@
    "prazo": "2027-10-19",
    "valor": null,
    "link": "https://pncp.gov.br/app/editais/02246138000109/2026/25"
+  },
+  {
+   "id": "82947979000174-1-000266/2026",
+   "titulo": "CREDENCIAMENTO de artistas e bandas da terra, para apresentação de shows que atendam ao Calendário Municipal de Eventos de 2026/2027",
+   "edital": "Edital de Chamamento Público nº PRI 42/2026",
+   "orgao": "MUNICIPIO DE FRAIBURGO",
+   "unidade": "SEC. DE ADMINISTRAÇÃO, PLANEJAMENTO",
+   "municipio": "Fraiburgo",
+   "uf": "SC",
+   "esfera": "Municipal",
+   "modalidade": "Credenciamento",
+   "publicado_em": "2026-11-03",
+   "prazo": "2027-10-20",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/82947979000174/2026/266"
+  },
+  {
+   "id": "13827035000140-1-000164/2026",
+   "titulo": "Credenciamento de pessoas físicas e jurídicas para a prestação remunerada de apresentações musicais ao vivo, nas categorias solo/dupla, trio, grupo de 4 a 7 integrantes e banda com…",
+   "edital": "Edital nº 004/2026",
+   "orgao": "MUNICIPIO DE MUTUIPE",
+   "unidade": "MUTUIPE",
+   "municipio": "Mutuípe",
+   "uf": "BA",
+   "esfera": "Municipal",
+   "modalidade": "Credenciamento",
+   "publicado_em": "2026-10-21",
+   "prazo": "2027-10-22",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/13827035000140/2026/164"
+  },
+  {
+   "id": "80912108000190-1-000126/2026",
+   "titulo": "[Portal de Compras Públicas] - CREDENCIAMENTO DE ARTISTAS, MÚSICOS E PROFISSIONAIS DO SETOR MUSICAL, NAS CATEGORIAS CANTOR(A) SOLO, DUPLA/TRIO MUSICAL, BANDA/GRUPO E DJ LOCAIS E RE…",
+   "edital": "Edital de Chamamento Público nº 60/2026",
+   "orgao": "MUNICIPIO DE BELMONTE",
+   "unidade": "MUNICÍPIO DE BELMONTE",
+   "municipio": "Belmonte",
+   "uf": "SC",
+   "esfera": "Municipal",
+   "modalidade": "Credenciamento",
+   "publicado_em": "2026-10-23",
+   "prazo": "2027-10-22",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/80912108000190/2026/126"
+  },
+  {
+   "id": "45122942000180-1-001073/2026",
+   "titulo": "CREDENCIAMENTO PARA CONTRATACAO DE SHOWS ARTISTICOS PARA APRESENTACOES MUSICAIS EM DIFERENTES ESTILOS PARA ATENDER A EVENTOS CULTURAIS DO MUNICIPIO DE PINDORAMA SP",
+   "edital": "Edital de Chamamento Público nº 3 | Processo 2773/2026",
+   "orgao": "MUNICIPIO DE PINDORAMA",
+   "unidade": "PREFEITURA MUNICIPAL",
+   "municipio": "Pindorama",
+   "uf": "SP",
+   "esfera": "Municipal",
+   "modalidade": "Credenciamento",
+   "publicado_em": "2026-10-07",
+   "prazo": "2027-10-26",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/45122942000180/2026/1073"
+  },
+  {
+   "id": "16444804000110-1-000085/2026",
+   "titulo": "Credenciamento de artistas locais interessados em prestar serviços artísticos (músicos, grupos e bandas musicais locais), em eventos culturais promovidos ou apoiados pela gestão mu…",
+   "edital": "Edital de Chamamento Público nº 005/2026",
+   "orgao": "MUNICIPIO DE SOBRADINHO",
+   "unidade": "Prefeitura Municipal de Sobradinho",
+   "municipio": "Sobradinho",
+   "uf": "BA",
+   "esfera": "Municipal",
+   "modalidade": "Credenciamento",
+   "publicado_em": "2026-11-24",
+   "prazo": "2027-10-27",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/16444804000110/2026/85"
   },
   {
    "id": "46522983000127-1-000402/2026",
@@ -3543,6 +4233,21 @@
    "prazo": "2027-11-16",
    "valor": null,
    "link": "https://pncp.gov.br/app/editais/19767892000189/2026/2"
+  },
+  {
+   "id": "22980999000115-1-000215/2026",
+   "titulo": "Contratação de pessoas físicas ou jurídicas para prestação dos serviços artístico-musicais de artistas solos/voz e violão, DJ’s, locutor/animador/apresentador/cerimonialista e band…",
+   "edital": "Edital de Chamamento Público nº 10/2026",
+   "orgao": "MUNICIPIO DE PARAUAPEBAS",
+   "unidade": "PREFEITURA MUNICIPAL DE PARAUAPEBAS - PA",
+   "municipio": "Parauapebas",
+   "uf": "PA",
+   "esfera": "Municipal",
+   "modalidade": "Credenciamento",
+   "publicado_em": "2026-11-12",
+   "prazo": "2027-11-16",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/22980999000115/2026/215"
   },
   {
    "id": "05853163000130-1-000019/2027",
@@ -3663,6 +4368,21 @@
    "prazo": "2027-11-30",
    "valor": null,
    "link": "https://pncp.gov.br/app/editais/13673314000105/2026/191"
+  },
+  {
+   "id": "18008920000111-1-000050/2026",
+   "titulo": "Credenciamento de artistas e músicos para possível prestação de serviços em eventos apoiados ou promovidos pela prefeitura municipal de São Tomé das Letras.",
+   "edital": "Edital de Chamamento Público nº 005/2026",
+   "orgao": "MUNICIPIO DE SAO TOME DAS LETRAS",
+   "unidade": "Unidade Única",
+   "municipio": "São Tomé das Letras",
+   "uf": "MG",
+   "esfera": "Municipal",
+   "modalidade": "Credenciamento",
+   "publicado_em": "2026-12-02",
+   "prazo": "2027-12-07",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/18008920000111/2026/50"
   },
   {
    "id": "46362927000172-1-000914/2026",
@@ -3815,6 +4535,21 @@
    "link": "https://pncp.gov.br/app/editais/88577416000118/2025/242"
   },
   {
+   "id": "13676788000100-1-000127/2026",
+   "titulo": "Chamamento Público nº 012/2026 para fins de Credenciamento de Pessoas Físicas e/ou Jurídicas qualificadas como bandas, artistas em diferentes estilos musicais e grupos de manifesta…",
+   "edital": "Edital de Chamamento Público nº 012/2026",
+   "orgao": "MUNICIPIO DE CACULE",
+   "unidade": "MUNICIPIO DE CACULE",
+   "municipio": "Caculé",
+   "uf": "BA",
+   "esfera": "Municipal",
+   "modalidade": "Credenciamento",
+   "publicado_em": "2026-12-02",
+   "prazo": "2027-12-31",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/13676788000100/2026/127"
+  },
+  {
    "id": "18567354000188-1-000062/2026",
    "titulo": "SOLICITA-SE ABERTURA DE CREDENCIAMENTO PARA CONTRATAÇÃO DE PROFISSIONAIS E/OU EMPRESAS ESPECIALIZADAS NA PRESTAÇÃO DE SERVIÇOS DE APRESENTAÇÃO ARTÍSTICA (DJ) E LOCUÇÃO PROFISSIONAL…",
    "edital": "Edital de Chamamento Público nº 69/2026",
@@ -3918,6 +4653,36 @@
    "prazo": "2028-12-29",
    "valor": null,
    "link": "https://pncp.gov.br/app/editais/01834835000100/2025/3"
+  },
+  {
+   "id": "18116137000171-1-000157/2025",
+   "titulo": "Constitui objeto deste o Credenciamento de Contratação de Artistas Locais e regionais para atender o Calendário de Eventos da Prefeitura Municipal de Cordisburgo conforme as especi…",
+   "edital": "Edital de Chamamento Público nº 06/2025",
+   "orgao": "MUNICIPIO DE CORDISBURGO",
+   "unidade": "Unidade Única",
+   "municipio": "Cordisburgo",
+   "uf": "MG",
+   "esfera": "Municipal",
+   "modalidade": "Credenciamento",
+   "publicado_em": "2025-08-11",
+   "prazo": "2028-12-31",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/18116137000171/2025/157"
+  },
+  {
+   "id": "14100747000126-1-000152/2026",
+   "titulo": "Credenciamento de pessoas físicas e jurídicas para realização de apresentações musicais (bandas, duplas, e artistas individuais), em diferentes estilos, conforme definição do edita…",
+   "edital": "Edital de Chamamento Público nº 005/2026",
+   "orgao": "MUNICIPIO DE RIACHAO DAS NEVES",
+   "unidade": "Prefeitura Municipal de Riachão das Neves",
+   "municipio": "Riachão das Neves",
+   "uf": "BA",
+   "esfera": "Municipal",
+   "modalidade": "Credenciamento",
+   "publicado_em": "2026-08-05",
+   "prazo": "2028-12-31",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/14100747000126/2026/152"
   },
   {
    "id": "22934889000117-1-000251/2024",
@@ -4070,6 +4835,21 @@
    "link": "https://pncp.gov.br/app/editais/44733608000109/2025/819"
   },
   {
+   "id": "87612834000136-1-000171/2025",
+   "titulo": "CREDENCIAMENTO DE EMPRESAS E/OU ARTISTAS PARA FUTURAS E EVENTUAIS CONTRATAÇÕES DE APRESENTAÇÕES ARTÍSTICAS E SHOWS DE PEQUENO E MÉDIO PORTE, DESTINADOS A ATENDER ÀS NECESSIDADES DE…",
+   "edital": "Edital de Chamamento Público nº CPC 5/2025",
+   "orgao": "MUNICIPIO DE HORIZONTINA",
+   "unidade": "SMA -  Departamento Administrativo",
+   "municipio": "Horizontina",
+   "uf": "RS",
+   "esfera": "Municipal",
+   "modalidade": "Credenciamento",
+   "publicado_em": "2025-10-21",
+   "prazo": "2030-11-21",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/87612834000136/2025/171"
+  },
+  {
    "id": "45735552000186-1-000005/2030",
    "titulo": "EDITAL DE CREDENCIAMENTO DE ORGANIZAÇÃO DE SOCIEDADE CIVIL (OSC´S) PARA PRESTAÇÃO DE SERVIÇOS EM ATENDIMENTO À DEMANDA DESTA SECRETARIA DE CULTURA NO MUNICÍPIO DE ARTUR NOGUEIRA QU…",
    "edital": "Edital de Chamamento Público nº CREDENCIAMENTO 007/2025/2030",
@@ -4158,6 +4938,36 @@
    "prazo": "2031-08-25",
    "valor": null,
    "link": "https://pncp.gov.br/app/editais/76170240000104/2026/237"
+  },
+  {
+   "id": "46410866000171-1-000922/2026",
+   "titulo": "CH005/2026 - Chamamento Público, por meio de PROCEDIMENTO AUXILIAR de licitação, objetivando o CREDENCIAMENTO de Pessoa(s) Jurídica(s) interessadas na prestação de serviços de exec…",
+   "edital": "Edital de Chamamento Público nº PL-252/2026",
+   "orgao": "MUNICIPIO DE JAGUARIUNA",
+   "unidade": "SECRETARIA DE TURISMO E CULTURA",
+   "municipio": "Jaguariúna",
+   "uf": "SP",
+   "esfera": "Municipal",
+   "modalidade": "Credenciamento",
+   "publicado_em": "2026-10-20",
+   "prazo": "2036-10-20",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/46410866000171/2026/922"
+  },
+  {
+   "id": "12984303000175-1-000016/2026",
+   "titulo": "Credenciamento de artistas, grupos musicais e manifestações artísticas correlatas para eventos do Programa Cidade do Idoso - Secretaria Municipal de Assistência e Desenvolvimento S…",
+   "edital": "Edital de Chamamento Público nº PRI 13/2026",
+   "orgao": "FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL DE RIO DO SUL - FMAS",
+   "unidade": "Fundo Municipal de Assistência Social",
+   "municipio": "Rio do Sul",
+   "uf": "SC",
+   "esfera": "Municipal",
+   "modalidade": "Credenciamento",
+   "publicado_em": "2026-07-31",
+   "prazo": "2056-08-03",
+   "valor": null,
+   "link": "https://pncp.gov.br/app/editais/12984303000175/2026/16"
   }
  ]
 }
