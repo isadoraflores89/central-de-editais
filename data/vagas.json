@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-12",
+ "atualizado_em": "2026-12-13",
  "fonte": "busca diária na web (agente Claude)",
  "licenca": "CC BY 4.0",
- "total": 44,
+ "total": 45,
  "itens": [
   {
    "titulo": "Credenciamento de pareceristas e habilitadores (PNAB e Profice)",
@@ -31,6 +31,20 @@
    "resumo": "Credenciamento nacional de especialistas para pareceres técnicos e financeiros em processos do Fundo Nacional da Cultura, inscrições em andamento.",
    "link": "https://www.gov.br/cultura/pt-br/assuntos/editais/inscricoes-em-andamento/edital-de-credenciamento-de-pareceristas-tecnicos",
    "visto_em": "2026-12-11"
+  },
+  {
+   "titulo": "Produtor Cultural (Programa Cultura do Sesc)",
+   "organizacao": "Sesc Alagoas",
+   "cidade": "Maceió",
+   "uf": "AL",
+   "remoto": false,
+   "area": "producao",
+   "regime": "clt",
+   "prazo": "",
+   "salario": "R$ 5.684,07",
+   "resumo": "Processo seletivo do Sesc/AL (Comunicado nº 019/2026) para produtor cultural com experiência consistente em produção cultural, focado na organização do Programa Cultura do Sesc em Maceió.",
+   "link": "https://www.sescalagoas.com.br/admin/wp-content/uploads/2026/05/COMUNICADO-N°-019-2026.pdf",
+   "visto_em": "2026-12-13"
   },
   {
    "titulo": "Analista em Cultura",
