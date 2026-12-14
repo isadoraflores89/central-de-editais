@@ -2,7 +2,7 @@
   "schema": 2,
   "licenca": "CC-BY-4.0",
   "atribuicao": "Central de Editais — Flores Educação e Cultura e Ponto de Cultura Lab Garra. Dados sob CC-BY 4.0; cite também a fonte original de cada registro (campo source_url).",
-  "total": 363,
+  "total": 365,
   "editais": [
     {
       "id": "2-premio-pretas-potencias-instituto-feira-preta-5cb0d7",
@@ -172,7 +172,7 @@
       "link_edital": "https://on-the-move.org/news/2200-2027-residency-emerging-artists-switzerland",
       "observacoes": null,
       "imagem": "https://on-the-move.org/sites/default/files/news/2026-10/2200-fu-7-m00cffda0-1600.jpeg",
-      "imagem_verificada_em": "2026-11-30T08:23:00Z",
+      "imagem_verificada_em": "2026-12-14T08:28:00Z",
       "fonte": "onthemove",
       "source_url": "https://on-the-move.org/news/2200-2027-residency-emerging-artists-switzerland",
       "fontes_secundarias": [],
@@ -814,7 +814,7 @@
       "source_url": "https://on-the-move.org/news/arab-arts-focus-2027-call-arab-performances-egypt",
       "fontes_secundarias": [],
       "captured_at": "2026-12-10T08:16:28Z",
-      "updated_at": "2026-12-14T00:18:20Z",
+      "updated_at": "2026-12-14T08:13:26Z",
       "prioridade": 55,
       "curadoria": {
         "oculto": false,
@@ -1348,7 +1348,7 @@
       "link_edital": null,
       "observacoes": null,
       "imagem": "https://cdn.bb.com.br/wp-content/uploads/2025/09/Shutterstock_2643868651.png",
-      "imagem_verificada_em": "2026-11-30T08:23:00Z",
+      "imagem_verificada_em": "2026-12-14T08:28:00Z",
       "fonte": "curadoria inicial (planilha 24/09/2026)",
       "source_url": "https://www.bb.com.br/site/patrocinios/",
       "fontes_secundarias": [
@@ -1626,7 +1626,7 @@
       "link_edital": null,
       "observacoes": null,
       "imagem": "https://produtos.prosas.com.br/assets/images/bip/og-image.jpeg",
-      "imagem_verificada_em": "2026-11-30T08:23:00Z",
+      "imagem_verificada_em": "2026-12-14T08:28:00Z",
       "fonte": "curadoria inicial (planilha 24/09/2026)",
       "source_url": "https://bip.prosas.com.br/",
       "fontes_secundarias": [
@@ -1818,7 +1818,7 @@
       "link_edital": null,
       "observacoes": "Página não pôde ser lida automaticamente; conferir critérios e leis aceitas diretamente no portal. | Recebe propostas culturais, esportivas e institucionais, incluindo (mas não só) projetos incentivados.",
       "imagem": null,
-      "imagem_verificada_em": "2026-11-30T08:23:00Z",
+      "imagem_verificada_em": "2026-12-14T08:28:00Z",
       "fonte": "curadoria inicial (planilha 24/09/2026)",
       "source_url": "https://www.caixa.gov.br/patrocinios/Paginas/default.aspx",
       "fontes_secundarias": [
@@ -1903,7 +1903,7 @@
       "link_edital": null,
       "observacoes": null,
       "imagem": "https://s3.sa-east-1.amazonaws.com/prosas-prod-files-public/oportunidades/logos/000/017/727/show/perfil_oportunidade_6105d6cc76af400325e94d588ce511be5bfdbb73b437dc51eca43917d7a43e3d.png?1786731874",
-      "imagem_verificada_em": "2026-11-30T08:23:00Z",
+      "imagem_verificada_em": "2026-12-14T08:28:00Z",
       "fonte": "curadoria inicial (planilha 24/09/2026)",
       "source_url": "https://prosas.com.br/editais/17727",
       "fontes_secundarias": [
@@ -2371,7 +2371,7 @@
       "source_url": "https://seer.ufrgs.br/index.php/horizontesantropologicos/announcement/view/2127",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-14T00:17:59Z",
+      "updated_at": "2026-12-14T08:13:06Z",
       "prioridade": 10,
       "curadoria": {
         "oculto": false,
@@ -2453,7 +2453,7 @@
       "source_url": "https://seer.ufrgs.br/index.php/horizontesantropologicos/announcement/view/2234",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-14T00:17:59Z",
+      "updated_at": "2026-12-14T08:13:06Z",
       "prioridade": 0,
       "curadoria": {
         "oculto": false,
@@ -2544,7 +2544,7 @@
       "source_url": "https://periodicos.ufba.br/index.php/pculturais/announcement/view/937",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-14T00:17:59Z",
+      "updated_at": "2026-12-14T08:13:06Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -2627,7 +2627,7 @@
       "source_url": "https://periodicos.ufba.br/index.php/pculturais/announcement/view/972",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-14T00:17:59Z",
+      "updated_at": "2026-12-14T08:13:06Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -3188,7 +3188,7 @@
       "source_url": "https://on-the-move.org/news/cultureandhealth-platform-european-call-projects-culture-and-health-2026-2027-remote",
       "fontes_secundarias": [],
       "captured_at": "2026-12-12T01:59:11Z",
-      "updated_at": "2026-12-14T00:18:20Z",
+      "updated_at": "2026-12-14T08:13:26Z",
       "prioridade": 35,
       "curadoria": {
         "oculto": false,
@@ -3553,7 +3553,7 @@
       "source_url": "https://revistas.usp.br/extraprensa/pt_BR/announcement/view/2105",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-14T00:17:59Z",
+      "updated_at": "2026-12-14T08:13:06Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -3635,7 +3635,7 @@
       "source_url": "https://revistas.usp.br/extraprensa/pt_BR/announcement/view/2088",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-14T00:17:59Z",
+      "updated_at": "2026-12-14T08:13:06Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -3718,7 +3718,7 @@
       "source_url": "https://periodicos.ufba.br/index.php/contemporaneaposcom/announcement/view/995",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-14T00:17:59Z",
+      "updated_at": "2026-12-14T08:13:06Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -3798,7 +3798,7 @@
       "link_edital": null,
       "observacoes": "Login necessário.",
       "imagem": "https://s3.sa-east-1.amazonaws.com/prosas-prod-files-public/oportunidades/logos/000/017/521/show/perfil_oportunidade_6105d6cc76af400325e94d588ce511be5bfdbb73b437dc51eca43917d7a43e3d.png?1773231584",
-      "imagem_verificada_em": "2026-11-30T08:23:00Z",
+      "imagem_verificada_em": "2026-12-14T08:28:00Z",
       "fonte": "curadoria inicial (planilha 24/09/2026)",
       "source_url": "https://prosas.com.br/editais/17521-edital-0012026-de-cadastro-de-projetos-do-programa-de-incentivo-ao-esporte-pie",
       "fontes_secundarias": [
@@ -3980,7 +3980,7 @@
       "link_edital": null,
       "observacoes": null,
       "imagem": "https://www.gov.br/cultura/logo.png",
-      "imagem_verificada_em": "2026-11-30T08:23:00Z",
+      "imagem_verificada_em": "2026-12-14T08:28:00Z",
       "fonte": "curadoria inicial (planilha 24/09/2026)",
       "source_url": "https://www.gov.br/cultura/pt-br/assuntos/editais/inscricoes-abertas/edital-biblioteca-comunitaria-e-cultura-viva1/edital-biblioteca-comunitaria-e-cultura-viva",
       "fontes_secundarias": [
@@ -4265,7 +4265,7 @@
       "source_url": "https://on-the-move.org/news/eit-culture-creativity-resilience-roadmaps-funding-pilot-projects-communities",
       "fontes_secundarias": [],
       "captured_at": "2026-12-11T08:20:50Z",
-      "updated_at": "2026-12-14T00:18:20Z",
+      "updated_at": "2026-12-14T08:13:26Z",
       "prioridade": 35,
       "curadoria": {
         "oculto": false,
@@ -4716,7 +4716,7 @@
       "source_url": "https://on-the-move.org/news/eunic-european-spaces-culture-worldwide-international-cultural-relations-projects",
       "fontes_secundarias": [],
       "captured_at": "2026-12-11T08:20:50Z",
-      "updated_at": "2026-12-14T00:18:20Z",
+      "updated_at": "2026-12-14T08:13:26Z",
       "prioridade": 40,
       "curadoria": {
         "oculto": false,
@@ -5426,7 +5426,7 @@
       "link_edital": null,
       "observacoes": "Projeto aprovado no Fazcultura habilita candidatura ao Ambev Brasilidades 2026 (leis estaduais).",
       "imagem": null,
-      "imagem_verificada_em": "2026-11-30T08:23:00Z",
+      "imagem_verificada_em": "2026-12-14T08:28:00Z",
       "fonte": "curadoria inicial (planilha 24/09/2026)",
       "source_url": "https://siic.cultura.ba.gov.br/clique_fomento/inscricoes/index",
       "fontes_secundarias": [
@@ -5898,7 +5898,7 @@
       "link_edital": null,
       "observacoes": null,
       "imagem": "https://s3.sa-east-1.amazonaws.com/prosas-prod-files-public/oportunidades/logos/000/018/788/show/perfil_oportunidade_6105d6cc76af400325e94d588ce511be5bfdbb73b437dc51eca43917d7a43e3d.png?1788207093",
-      "imagem_verificada_em": "2026-11-30T08:23:00Z",
+      "imagem_verificada_em": "2026-12-14T08:28:00Z",
       "fonte": "curadoria inicial (planilha 24/09/2026)",
       "source_url": "https://prosas.com.br/editais/18788",
       "fontes_secundarias": [
@@ -5985,7 +5985,7 @@
       "link_edital": null,
       "observacoes": "Localizar pelo nome na Central de Editais da Prosas.",
       "imagem": null,
-      "imagem_verificada_em": "2026-11-30T08:23:00Z",
+      "imagem_verificada_em": "2026-12-14T08:28:00Z",
       "fonte": "curadoria inicial (planilha 24/09/2026)",
       "source_url": "https://prosas.com.br/editais?status=abertos",
       "fontes_secundarias": [
@@ -6077,7 +6077,7 @@
       "link_edital": null,
       "observacoes": null,
       "imagem": "https://s3.sa-east-1.amazonaws.com/prosas-prod-files-public/oportunidades/logos/000/016/505/show/perfil_oportunidade_6105d6cc76af400325e94d588ce511be5bfdbb73b437dc51eca43917d7a43e3d.png?1760132678",
-      "imagem_verificada_em": "2026-11-30T08:23:00Z",
+      "imagem_verificada_em": "2026-12-14T08:28:00Z",
       "fonte": "curadoria inicial (planilha 24/09/2026)",
       "source_url": "https://prosas.com.br/editais/16505",
       "fontes_secundarias": [
@@ -6164,7 +6164,7 @@
       "link_edital": null,
       "observacoes": "Localizar pelo nome na Central de Editais da Prosas.",
       "imagem": null,
-      "imagem_verificada_em": "2026-11-30T08:23:00Z",
+      "imagem_verificada_em": "2026-12-14T08:28:00Z",
       "fonte": "curadoria inicial (planilha 24/09/2026)",
       "source_url": "https://prosas.com.br/editais?status=abertos",
       "fontes_secundarias": [
@@ -6461,7 +6461,7 @@
       "link_edital": "https://on-the-move.org/news/george-town-festival-2027-international-open-call-malaysia",
       "observacoes": null,
       "imagem": "https://on-the-move.org/sites/default/files/news/2026-11/Georgetown2027.jpg",
-      "imagem_verificada_em": "2026-11-30T08:23:00Z",
+      "imagem_verificada_em": "2026-12-14T08:28:00Z",
       "fonte": "onthemove",
       "source_url": "https://on-the-move.org/news/george-town-festival-2027-international-open-call-malaysia",
       "fontes_secundarias": [],
@@ -6627,7 +6627,7 @@
       "link_edital": null,
       "observacoes": null,
       "imagem": null,
-      "imagem_verificada_em": "2026-11-30T08:23:00Z",
+      "imagem_verificada_em": "2026-12-14T08:28:00Z",
       "fonte": "curadoria inicial (planilha 24/09/2026)",
       "source_url": "https://google.incentiv.me/",
       "fontes_secundarias": [
@@ -6830,6 +6830,92 @@
       "revisao_pendente": true
     },
     {
+      "id": "harvard-university-loeb-fellowship-graduate-school-design-373763",
+      "titulo": "Harvard University: Loeb Fellowship at the Graduate School of Design 2027–2028 (USA)",
+      "orgao": null,
+      "vertical": "open_call",
+      "idiomas": [
+        "en"
+      ],
+      "pais_organizador": "US",
+      "elegivel_brasileiros": true,
+      "formato": "bolsa_mobilidade",
+      "taxa_inscricao": null,
+      "taxa_moeda": null,
+      "cobre": [
+        "passagem",
+        "hospedagem",
+        "honorario"
+      ],
+      "moeda": null,
+      "valor_original": null,
+      "valor_brl_estimado": null,
+      "cotacao_data": null,
+      "modalidade": null,
+      "formato_academico": null,
+      "periodico": null,
+      "evento": null,
+      "issn": null,
+      "qualis": null,
+      "indexadores": [],
+      "apc": null,
+      "apc_moeda": null,
+      "data_resumo": null,
+      "data_texto_completo": null,
+      "data_evento": null,
+      "tema_dossie": null,
+      "organizadores": [],
+      "link_normas": null,
+      "tipo_apoio": null,
+      "mecanismo": [],
+      "leis_estaduais": [],
+      "exige_projeto_aprovado": null,
+      "abrangencia": null,
+      "ufs": [],
+      "cidades": [
+        "United States of America"
+      ],
+      "areas": [
+        "artes_visuais"
+      ],
+      "publico_prioritario": [],
+      "proponente": [],
+      "valor_por_projeto_min": null,
+      "valor_por_projeto_max": null,
+      "valor_total": null,
+      "valor_texto": null,
+      "prazo_texto": null,
+      "data_limite": "2027-01-05",
+      "fluxo_continuo": false,
+      "data_abertura": "2026-12-14",
+      "status": "aberto",
+      "resumo": "The Loeb Fellowship, at the Harvard Graduate School of Design, is calling for nomination for civic leaders, journalists, architects, technologists, urban planners and designers, activists, landscape architects, policy makers, and public artists, for their 2027–2028 Fellowship.",
+      "link_inscricao": "https://loebfellowship.gsd.harvard.edu/about/",
+      "link_edital": "https://on-the-move.org/news/harvard-university-loeb-fellowship-graduate-school-design-2027-2028-usa",
+      "observacoes": null,
+      "imagem": "https://on-the-move.org/sites/default/files/news/2026-12/Loeb-ayutthayakayak-1920.jpeg",
+      "imagem_verificada_em": "2026-12-14T08:28:00Z",
+      "fonte": "onthemove",
+      "source_url": "https://on-the-move.org/news/harvard-university-loeb-fellowship-graduate-school-design-2027-2028-usa",
+      "fontes_secundarias": [],
+      "captured_at": "2026-12-14T08:13:26Z",
+      "updated_at": "2026-12-14T08:13:26Z",
+      "prioridade": 65,
+      "curadoria": {
+        "oculto": false,
+        "destaque": false,
+        "tags": [],
+        "nota": null
+      },
+      "marcadores": [
+        "coleta:onthemove"
+      ],
+      "valores_coletados": {},
+      "historico": [],
+      "aliases": [],
+      "revisao_pendente": false
+    },
+    {
       "id": "havan-patrocinios-19277e",
       "titulo": "Havan — Patrocínios",
       "orgao": "Havan",
@@ -6894,7 +6980,7 @@
       "link_edital": null,
       "observacoes": null,
       "imagem": null,
-      "imagem_verificada_em": "2026-11-30T08:23:00Z",
+      "imagem_verificada_em": "2026-12-14T08:28:00Z",
       "fonte": "curadoria inicial (planilha 24/09/2026)",
       "source_url": "https://www.havan.com.br/patrocinios",
       "fontes_secundarias": [
@@ -10202,7 +10288,7 @@
       "fontes_secundarias": [],
       "captured_at": "2026-12-06T08:14:44Z",
       "updated_at": "2026-12-06T08:14:44Z",
-      "prioridade": 25,
+      "prioridade": 45,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -19225,7 +19311,7 @@
       "fontes_secundarias": [],
       "captured_at": "2026-12-04T08:13:53Z",
       "updated_at": "2026-12-04T08:13:53Z",
-      "prioridade": 30,
+      "prioridade": 20,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -19306,7 +19392,7 @@
       "fontes_secundarias": [],
       "captured_at": "2026-12-04T08:13:53Z",
       "updated_at": "2026-12-04T08:13:53Z",
-      "prioridade": 30,
+      "prioridade": 20,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -19387,7 +19473,7 @@
       "fontes_secundarias": [],
       "captured_at": "2026-12-04T08:13:53Z",
       "updated_at": "2026-12-04T08:13:53Z",
-      "prioridade": 30,
+      "prioridade": 20,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -19468,7 +19554,7 @@
       "fontes_secundarias": [],
       "captured_at": "2026-12-04T17:37:02Z",
       "updated_at": "2026-12-04T17:37:02Z",
-      "prioridade": 30,
+      "prioridade": 20,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -19549,7 +19635,7 @@
       "fontes_secundarias": [],
       "captured_at": "2026-12-04T08:13:53Z",
       "updated_at": "2026-12-04T08:13:53Z",
-      "prioridade": 30,
+      "prioridade": 20,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -19630,7 +19716,7 @@
       "fontes_secundarias": [],
       "captured_at": "2026-12-04T08:13:53Z",
       "updated_at": "2026-12-04T08:13:53Z",
-      "prioridade": 30,
+      "prioridade": 20,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -19711,7 +19797,7 @@
       "fontes_secundarias": [],
       "captured_at": "2026-12-04T08:13:53Z",
       "updated_at": "2026-12-04T08:13:53Z",
-      "prioridade": 30,
+      "prioridade": 20,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -20190,7 +20276,7 @@
       "data_limite": "2026-12-13",
       "fluxo_continuo": false,
       "data_abertura": null,
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "Fundação Cultural do Pará abre inscrições gratuitas para oficinas do Auto de Natal em Belém --> Fundação Cultural do Estado do Pará Ir para o conteúdo 1 Ir para o menu 2 Ir para a busca 3 Ir para o rodapé 4 Acessibilidade Alto Contraste Mapa do Site JORNALISTAS TRANSPARÊNCIA OUVIDORIA --> Cadastre-se para receber notícias da Fundação Cultural do Estado do Pará × Jornalista: Email: Telefone / whatsapp: Veículo: TV Rádio Impresso Internet Enviaremos uma mensagem pedindo que confirme seu e-mail ENVIAR LIMPAR FECHAR Cadastro do Boletim Eletrônico × Nome: Email: Cancelar Cadastrar Notícia --> Notí…",
       "link_inscricao": "https://www.fcp.pa.gov.br/noticia/2753/fundacao-cultural-do-para-abre-inscricoes-gratuitas-para-oficinas-do-auto-de-natal-em-belem",
       "link_edital": "https://www.fcp.pa.gov.br/noticia/2753/fundacao-cultural-do-para-abre-inscricoes-gratuitas-para-oficinas-do-auto-de-natal-em-belem",
@@ -20201,8 +20287,8 @@
       "source_url": "https://www.fcp.pa.gov.br/noticia/2753/fundacao-cultural-do-para-abre-inscricoes-gratuitas-para-oficinas-do-auto-de-natal-em-belem",
       "fontes_secundarias": [],
       "captured_at": "2026-11-19T20:35:47Z",
-      "updated_at": "2026-11-19T20:35:47Z",
-      "prioridade": 10,
+      "updated_at": "2026-12-14T08:27:59Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -20214,7 +20300,15 @@
         "fonte:fundacao-cultural-do-para-secult-pa"
       ],
       "valores_coletados": {},
-      "historico": [],
+      "historico": [
+        {
+          "em": "2026-12-14T08:27:59Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
+        }
+      ],
       "aliases": [],
       "revisao_pendente": false
     },
@@ -24738,7 +24832,7 @@
       "link_edital": null,
       "observacoes": null,
       "imagem": "https://s3.sa-east-1.amazonaws.com/prosas-prod-files-public/oportunidades/logos/000/017/421/show/perfil_oportunidade_6105d6cc76af400325e94d588ce511be5bfdbb73b437dc51eca43917d7a43e3d.png?1779829917",
-      "imagem_verificada_em": "2026-11-30T08:23:00Z",
+      "imagem_verificada_em": "2026-12-14T08:28:00Z",
       "fonte": "curadoria inicial (planilha 24/09/2026)",
       "source_url": "https://prosas.com.br/editais/17421",
       "fontes_secundarias": [
@@ -25020,8 +25114,8 @@
       "link_inscricao": "https://prosas.com.br/patrocinadores/92",
       "link_edital": null,
       "observacoes": "A chamada 'SIM para Cuidar do Futuro 2026' (leis federais, 13 estados, R$ 12 milhões) encerrou em 31/08/2026: https://prosas.com.br/editais/15802",
-      "imagem": "https://prosas-prod-files.s3.sa-east-1.amazonaws.com/incentivadores/avatar_capas/000/000/092/show/perfil_capa_incentivador_6105d6cc76af400325e94d588ce511be5bfdbb73b437dc51eca43917d7a43e3d.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAUS3M5UKOOGXP27N7%2F20261130%2Fsa-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261130T082339Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=9ac9cc88fc19249f117ac74066337f39b2eb5ddb291029b0d08d97735ea805c6",
-      "imagem_verificada_em": "2026-11-30T08:23:00Z",
+      "imagem": "https://prosas-prod-files.s3.sa-east-1.amazonaws.com/incentivadores/avatar_capas/000/000/092/show/perfil_capa_incentivador_6105d6cc76af400325e94d588ce511be5bfdbb73b437dc51eca43917d7a43e3d.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAUS3M5UKOOGXP27N7%2F20261214%2Fsa-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261214T082841Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=65b275af080bdc5c0af3eef6a5dde3383660efce214b841778e78c4ea53cc1b1",
+      "imagem_verificada_em": "2026-12-14T08:28:00Z",
       "fonte": "curadoria inicial (planilha 24/09/2026)",
       "source_url": "https://prosas.com.br/patrocinadores/92",
       "fontes_secundarias": [
@@ -25115,7 +25209,7 @@
       "link_edital": null,
       "observacoes": null,
       "imagem": "https://s3.sa-east-1.amazonaws.com/prosas-prod-files-public/oportunidades/logos/000/015/444/show/perfil_oportunidade_6105d6cc76af400325e94d588ce511be5bfdbb73b437dc51eca43917d7a43e3d.png?1738345757",
-      "imagem_verificada_em": "2026-11-30T08:23:00Z",
+      "imagem_verificada_em": "2026-12-14T08:28:00Z",
       "fonte": "curadoria inicial (planilha 24/09/2026)",
       "source_url": "https://prosas.com.br/editais/15444-instituto-john-deere-banco-de-projetos-2025",
       "fontes_secundarias": [
@@ -25202,7 +25296,7 @@
       "link_edital": null,
       "observacoes": null,
       "imagem": "https://www.neoenergia.com/documents/1542418/1588597/Inscreva+seu+projeto+-+Cr%C3%A9dito+para+Escola+de+Not%C3%ADcias_Pedro+Paquino+%C2%A9+2023.jpg/def937da-16ef-6b31-bab4-b20735bd11b1?version=1.0&t=1695330205857&imagePreview=1",
-      "imagem_verificada_em": "2026-11-30T08:23:00Z",
+      "imagem_verificada_em": "2026-12-14T08:28:00Z",
       "fonte": "curadoria inicial (planilha 24/09/2026)",
       "source_url": "https://www.neoenergia.com/ca/web/instituto-neoenergia/inscreva-seu-projeto",
       "fontes_secundarias": [
@@ -25477,7 +25571,7 @@
       "link_edital": "https://on-the-move.org/news/koinono-residency-responding-traditional-dovecotes-greece",
       "observacoes": null,
       "imagem": "https://on-the-move.org/sites/default/files/news/2026-11/Greece-residency.jpg",
-      "imagem_verificada_em": "2026-11-30T08:23:00Z",
+      "imagem_verificada_em": "2026-12-14T08:28:00Z",
       "fonte": "onthemove",
       "source_url": "https://on-the-move.org/news/koinono-residency-responding-traditional-dovecotes-greece",
       "fontes_secundarias": [],
@@ -25729,7 +25823,7 @@
       "link_edital": "https://www.gov.br/esporte/pt-br/acoes-e-programas/lei-de-incentivo-ao-esporte",
       "observacoes": "Página oficial: https://www.gov.br/esporte/pt-br/acoes-e-programas/lei-de-incentivo-ao-esporte",
       "imagem": null,
-      "imagem_verificada_em": "2026-11-30T08:23:00Z",
+      "imagem_verificada_em": "2026-12-14T08:28:00Z",
       "fonte": "curadoria inicial (planilha 24/09/2026)",
       "source_url": "https://www.gov.br/esporte/pt-br/acoes-e-programas/lei-de-incentivo-ao-esporte",
       "fontes_secundarias": [
@@ -26283,7 +26377,7 @@
       "link_edital": "https://on-the-move.org/news/maja-arte-contemporanea-photography-residency-2027-women-artists-italy",
       "observacoes": null,
       "imagem": "https://on-the-move.org/sites/default/files/news/2026-11/Maja-residenza_2025.jpg",
-      "imagem_verificada_em": "2026-11-30T08:23:00Z",
+      "imagem_verificada_em": "2026-12-14T08:28:00Z",
       "fonte": "onthemove",
       "source_url": "https://on-the-move.org/news/maja-arte-contemporanea-photography-residency-2027-women-artists-italy",
       "fontes_secundarias": [],
@@ -27109,7 +27203,7 @@
       "link_edital": "https://on-the-move.org/news/mophradat-residency-buda-premiere-next-festival-2027-belgium",
       "observacoes": null,
       "imagem": "https://on-the-move.org/sites/default/files/news/2026-10/Mophradat.png",
-      "imagem_verificada_em": "2026-11-30T08:23:00Z",
+      "imagem_verificada_em": "2026-12-14T08:28:00Z",
       "fonte": "onthemove",
       "source_url": "https://on-the-move.org/news/mophradat-residency-buda-premiere-next-festival-2027-belgium",
       "fontes_secundarias": [],
@@ -27195,7 +27289,7 @@
       "source_url": "https://periodicos.unemat.br/recs/pt_BR/announcement/view/84",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-14T00:17:59Z",
+      "updated_at": "2026-12-14T08:13:06Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -27271,7 +27365,7 @@
       "link_edital": null,
       "observacoes": null,
       "imagem": "https://lh5.googleusercontent.com/zTRSNrM4FBsjfmPBMuVoxTP-8RSq1C_n8huBKM8O72n7wSRhZiRUyi6sb1G0yVX8UqTWM2uf7r4IZuk=w1200-h630-p",
-      "imagem_verificada_em": "2026-11-30T08:23:00Z",
+      "imagem_verificada_em": "2026-12-14T08:28:00Z",
       "fonte": "curadoria inicial (planilha 24/09/2026)",
       "source_url": "https://docs.google.com/forms/d/e/1FAIpQLSfcrwVk_8k7IwabrbmkDxK7-ongpnfLKXywdxI9GYwiZ01H1g/viewform",
       "fontes_secundarias": [
@@ -27367,7 +27461,7 @@
       "link_edital": "https://on-the-move.org/news/narva-art-residency-artistic-research-fellowship-2027-commoning-securities-green-practices-and",
       "observacoes": null,
       "imagem": "https://on-the-move.org/sites/default/files/news/2026-11/NART-fellowship-2027opencall_hor_3-scaled-1000x1000.jpg",
-      "imagem_verificada_em": "2026-11-30T08:23:00Z",
+      "imagem_verificada_em": "2026-12-14T08:28:00Z",
       "fonte": "onthemove",
       "source_url": "https://on-the-move.org/news/narva-art-residency-artistic-research-fellowship-2027-commoning-securities-green-practices-and",
       "fontes_secundarias": [],
@@ -27616,7 +27710,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1033",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-14T00:17:59Z",
+      "updated_at": "2026-12-14T08:13:06Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -27713,7 +27807,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1066",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-14T00:17:59Z",
+      "updated_at": "2026-12-14T08:13:06Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -27888,7 +27982,7 @@
       "link_edital": null,
       "observacoes": null,
       "imagem": "https://www.claro.com.br/files/104379/200x200/1829b73c0f/logo-claro-200x200.jpg",
-      "imagem_verificada_em": "2026-11-30T08:23:00Z",
+      "imagem_verificada_em": "2026-12-14T08:28:00Z",
       "fonte": "curadoria inicial (planilha 24/09/2026)",
       "source_url": "https://www.claro.com.br/institucional/patrocinios",
       "fontes_secundarias": [
@@ -27978,7 +28072,7 @@
       "link_edital": "https://www.lojasrennersa.com.br/patrocinios-e-projetos/",
       "observacoes": "Página institucional: https://www.lojasrennersa.com.br/patrocinios-e-projetos/ | Rouanet em todo o país; ICMS em SP, RJ, PB, PI, PE, PR e RS; FIC Montevidéu (Uruguai).",
       "imagem": null,
-      "imagem_verificada_em": "2026-11-30T08:23:00Z",
+      "imagem_verificada_em": "2026-12-14T08:28:00Z",
       "fonte": "curadoria inicial (planilha 24/09/2026)",
       "source_url": "https://www.lojasrennersa.com.br/patrocinios-e-projetos/",
       "fontes_secundarias": [
@@ -28065,7 +28159,7 @@
       "link_edital": null,
       "observacoes": "Chamada 2026 no Prosas: https://prosas.com.br/editais/17327",
       "imagem": "https://cbmm.com/-/media/CBMM/Imagens-REDESIGN/Patrocinios-instucional/CBMM-RespSocial-image-Topo.png",
-      "imagem_verificada_em": "2026-11-30T08:23:00Z",
+      "imagem_verificada_em": "2026-12-14T08:28:00Z",
       "fonte": "curadoria inicial (planilha 24/09/2026)",
       "source_url": "https://cbmm.com/pt/sustentabilidade/patrocinios-institucionais",
       "fontes_secundarias": [
@@ -28152,7 +28246,7 @@
       "link_edital": null,
       "observacoes": "A Seleção Cultural Petrobras 2026 (R$ 270 milhões, 11 modalidades) encerrou em 31/07/2026 — acompanhar próxima edição em petrobras.com.br/cultural/selecoes-publicas-culturais",
       "imagem": null,
-      "imagem_verificada_em": "2026-11-30T08:23:00Z",
+      "imagem_verificada_em": "2026-12-14T08:28:00Z",
       "fonte": "curadoria inicial (planilha 24/09/2026)",
       "source_url": "https://gestaodepatrocinios.petrobras.com.br/pt",
       "fontes_secundarias": [
@@ -28244,7 +28338,7 @@
       "source_url": "https://on-the-move.org/news/prince-claus-seed-awards-emerging-artists-and-cultural-practitioners-2027",
       "fontes_secundarias": [],
       "captured_at": "2026-12-12T01:59:11Z",
-      "updated_at": "2026-12-14T00:18:20Z",
+      "updated_at": "2026-12-14T08:13:26Z",
       "prioridade": 40,
       "curadoria": {
         "oculto": false,
@@ -28498,7 +28592,7 @@
       "link_edital": null,
       "observacoes": "Prosas: https://prosas.com.br/editais/17663 (Centro de Teatro), /17664 (CTA-RJ), /17665 (MG), /17666 (SP), /17667 (Livraria)",
       "imagem": "https://www.gov.br/funarte/logo.png",
-      "imagem_verificada_em": "2026-11-30T08:23:00Z",
+      "imagem_verificada_em": "2026-12-14T08:28:00Z",
       "fonte": "curadoria inicial (planilha 24/09/2026)",
       "source_url": "https://www.gov.br/funarte/pt-br/editais-1/2026/programa-funarte-aberta",
       "fontes_secundarias": [
@@ -28675,7 +28769,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1056",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-14T00:17:59Z",
+      "updated_at": "2026-12-14T08:13:06Z",
       "prioridade": 0,
       "curadoria": {
         "oculto": false,
@@ -28872,7 +28966,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1088",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-14T00:17:59Z",
+      "updated_at": "2026-12-14T08:13:06Z",
       "prioridade": 0,
       "curadoria": {
         "oculto": false,
@@ -28976,7 +29070,7 @@
       "source_url": "https://on-the-move.org/news/ren-air-2027-digital-residency-online",
       "fontes_secundarias": [],
       "captured_at": "2026-12-10T08:16:28Z",
-      "updated_at": "2026-12-14T00:18:20Z",
+      "updated_at": "2026-12-14T08:13:26Z",
       "prioridade": 40,
       "curadoria": {
         "oculto": false,
@@ -29620,7 +29714,7 @@
       "link_edital": null,
       "observacoes": "Localizar pelo nome na Central de Editais da Prosas.",
       "imagem": null,
-      "imagem_verificada_em": "2026-11-30T08:23:00Z",
+      "imagem_verificada_em": "2026-12-14T08:28:00Z",
       "fonte": "curadoria inicial (planilha 24/09/2026)",
       "source_url": "https://prosas.com.br/editais?status=abertos",
       "fontes_secundarias": [
@@ -29886,7 +29980,7 @@
       "link_edital": null,
       "observacoes": null,
       "imagem": null,
-      "imagem_verificada_em": "2026-11-30T08:23:00Z",
+      "imagem_verificada_em": "2026-12-14T08:28:00Z",
       "fonte": "curadoria inicial (planilha 24/09/2026)",
       "source_url": "https://www.santander.com.br/institucional-santander/cultura/projetos-e-patrocinios",
       "fontes_secundarias": [
@@ -30099,7 +30193,7 @@
       "source_url": "https://on-the-move.org/news/segni-dinfanzia-associazione-artistica-e-culturale-foresteen-academy-2027-italy",
       "fontes_secundarias": [],
       "captured_at": "2026-12-10T08:16:28Z",
-      "updated_at": "2026-12-14T00:18:20Z",
+      "updated_at": "2026-12-14T08:13:26Z",
       "prioridade": 15,
       "curadoria": {
         "oculto": false,
@@ -30958,7 +31052,7 @@
       "source_url": "https://periodicos.ufba.br/index.php/contemporaneaposcom/announcement/view/1019",
       "fontes_secundarias": [],
       "captured_at": "2026-11-13T16:50:27Z",
-      "updated_at": "2026-12-14T00:17:59Z",
+      "updated_at": "2026-12-14T08:13:06Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -30973,6 +31067,93 @@
       "historico": [],
       "aliases": [],
       "revisao_pendente": true
+    },
+    {
+      "id": "teja-2027-emergency-residencies-programme-visual-artists-e61ff1",
+      "titulo": "TEJA: 2027 Emergency Residencies Programme for Visual Artists and Cultural Practitioners living in Palestine (Spain)",
+      "orgao": null,
+      "vertical": "open_call",
+      "idiomas": [
+        "en"
+      ],
+      "pais_organizador": "ES",
+      "elegivel_brasileiros": null,
+      "formato": "residencia",
+      "taxa_inscricao": null,
+      "taxa_moeda": null,
+      "cobre": [
+        "passagem",
+        "hospedagem",
+        "honorario"
+      ],
+      "moeda": null,
+      "valor_original": null,
+      "valor_brl_estimado": null,
+      "cotacao_data": null,
+      "modalidade": null,
+      "formato_academico": null,
+      "periodico": null,
+      "evento": null,
+      "issn": null,
+      "qualis": null,
+      "indexadores": [],
+      "apc": null,
+      "apc_moeda": null,
+      "data_resumo": null,
+      "data_texto_completo": null,
+      "data_evento": null,
+      "tema_dossie": null,
+      "organizadores": [],
+      "link_normas": null,
+      "tipo_apoio": null,
+      "mecanismo": [],
+      "leis_estaduais": [],
+      "exige_projeto_aprovado": null,
+      "abrangencia": null,
+      "ufs": [],
+      "cidades": [
+        "Spain"
+      ],
+      "areas": [
+        "multi",
+        "artes_visuais"
+      ],
+      "publico_prioritario": [],
+      "proponente": [],
+      "valor_por_projeto_min": null,
+      "valor_por_projeto_max": null,
+      "valor_total": null,
+      "valor_texto": null,
+      "prazo_texto": null,
+      "data_limite": "2027-01-10",
+      "fluxo_continuo": false,
+      "data_abertura": "2026-12-14",
+      "status": "aberto",
+      "resumo": "In response to the immense disruptions faced by the Palestinian artistic and cultural scene, now under siege in an unacceptable and inhuman assault on their identity and existence, marked by suspended activities, deteriorating security, and economic strain, TEJA will expand its residency programme in 2027, following the success of past Palestinian artist residencies.",
+      "link_inscricao": "https://redteja.org/en/open-calls/",
+      "link_edital": "https://on-the-move.org/news/teja-2027-emergency-residencies-programme-visual-artists-and-cultural-practitioners-living",
+      "observacoes": null,
+      "imagem": "https://on-the-move.org/sites/default/files/news/2026-12/TEJA-2027.jpeg",
+      "imagem_verificada_em": "2026-12-14T08:28:00Z",
+      "fonte": "onthemove",
+      "source_url": "https://on-the-move.org/news/teja-2027-emergency-residencies-programme-visual-artists-and-cultural-practitioners-living",
+      "fontes_secundarias": [],
+      "captured_at": "2026-12-14T08:13:26Z",
+      "updated_at": "2026-12-14T08:13:26Z",
+      "prioridade": 45,
+      "curadoria": {
+        "oculto": false,
+        "destaque": false,
+        "tags": [],
+        "nota": null
+      },
+      "marcadores": [
+        "coleta:onthemove"
+      ],
+      "valores_coletados": {},
+      "historico": [],
+      "aliases": [],
+      "revisao_pendente": false
     },
     {
       "id": "theatertreffen-2027-international-forum-theatre-3f5565",
@@ -31308,7 +31489,7 @@
       "link_edital": null,
       "observacoes": "Localizar pelo nome na Central de Editais da Prosas.",
       "imagem": null,
-      "imagem_verificada_em": "2026-11-30T08:23:00Z",
+      "imagem_verificada_em": "2026-12-14T08:28:00Z",
       "fonte": "curadoria inicial (planilha 24/09/2026)",
       "source_url": "https://prosas.com.br/editais?status=abertos",
       "fontes_secundarias": [
@@ -31678,8 +31859,8 @@
       "source_url": "https://on-the-move.org/news/villa-karo-peer-mentoring-music-and-visual-art-benin",
       "fontes_secundarias": [],
       "captured_at": "2026-12-11T08:20:50Z",
-      "updated_at": "2026-12-14T00:18:20Z",
-      "prioridade": 60,
+      "updated_at": "2026-12-14T08:13:26Z",
+      "prioridade": 50,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -31847,7 +32028,7 @@
       "link_edital": null,
       "observacoes": null,
       "imagem": null,
-      "imagem_verificada_em": "2026-11-30T08:23:00Z",
+      "imagem_verificada_em": "2026-12-14T08:28:00Z",
       "fonte": "curadoria inicial (planilha 24/09/2026)",
       "source_url": "https://vivo.com.br/a-vivo/a-empresa/patrocinios/cultura",
       "fontes_secundarias": [
