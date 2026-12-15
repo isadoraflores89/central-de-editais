@@ -2,7 +2,7 @@
   "schema": 2,
   "licenca": "CC-BY-4.0",
   "atribuicao": "Central de Editais — Flores Educação e Cultura e Ponto de Cultura Lab Garra. Dados sob CC-BY 4.0; cite também a fonte original de cada registro (campo source_url).",
-  "total": 365,
+  "total": 368,
   "editais": [
     {
       "id": "2-premio-pretas-potencias-instituto-feira-preta-5cb0d7",
@@ -513,7 +513,7 @@
       "data_limite": "2026-12-14",
       "fluxo_continuo": false,
       "data_abertura": "2026-11-23",
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "The Humboldt Residency Programme offers participants the opportunity to intensively cooperate on the annual topic ‘Oceanic Horizons: The Future of our Blue Planet’ and collaboratively generate and communicate tangible new impulses with a broad audience.",
       "link_inscricao": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-residency-programme/humboldt-residency-programme-call-for-applications",
       "link_edital": "https://on-the-move.org/news/alexander-von-humboldt-foundation-humboldt-residency-programme-2027-germany",
@@ -524,8 +524,8 @@
       "source_url": "https://on-the-move.org/news/alexander-von-humboldt-foundation-humboldt-residency-programme-2027-germany",
       "fontes_secundarias": [],
       "captured_at": "2026-11-23T08:26:18Z",
-      "updated_at": "2026-11-26T08:14:11Z",
-      "prioridade": 45,
+      "updated_at": "2026-12-15T06:06:24Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -536,7 +536,15 @@
         "coleta:onthemove"
       ],
       "valores_coletados": {},
-      "historico": [],
+      "historico": [
+        {
+          "em": "2026-12-15T06:06:24Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
+        }
+      ],
       "aliases": [],
       "revisao_pendente": false
     },
@@ -814,7 +822,7 @@
       "source_url": "https://on-the-move.org/news/arab-arts-focus-2027-call-arab-performances-egypt",
       "fontes_secundarias": [],
       "captured_at": "2026-12-10T08:16:28Z",
-      "updated_at": "2026-12-14T08:13:26Z",
+      "updated_at": "2026-12-15T05:50:55Z",
       "prioridade": 55,
       "curadoria": {
         "oculto": false,
@@ -2371,7 +2379,7 @@
       "source_url": "https://seer.ufrgs.br/index.php/horizontesantropologicos/announcement/view/2127",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-14T08:13:06Z",
+      "updated_at": "2026-12-15T05:50:15Z",
       "prioridade": 10,
       "curadoria": {
         "oculto": false,
@@ -2453,7 +2461,7 @@
       "source_url": "https://seer.ufrgs.br/index.php/horizontesantropologicos/announcement/view/2234",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-14T08:13:06Z",
+      "updated_at": "2026-12-15T05:50:15Z",
       "prioridade": 0,
       "curadoria": {
         "oculto": false,
@@ -2544,7 +2552,7 @@
       "source_url": "https://periodicos.ufba.br/index.php/pculturais/announcement/view/937",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-14T08:13:06Z",
+      "updated_at": "2026-12-15T05:50:15Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -2627,7 +2635,7 @@
       "source_url": "https://periodicos.ufba.br/index.php/pculturais/announcement/view/972",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-14T08:13:06Z",
+      "updated_at": "2026-12-15T05:50:15Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -3188,7 +3196,7 @@
       "source_url": "https://on-the-move.org/news/cultureandhealth-platform-european-call-projects-culture-and-health-2026-2027-remote",
       "fontes_secundarias": [],
       "captured_at": "2026-12-12T01:59:11Z",
-      "updated_at": "2026-12-14T08:13:26Z",
+      "updated_at": "2026-12-15T05:50:55Z",
       "prioridade": 35,
       "curadoria": {
         "oculto": false,
@@ -3553,7 +3561,7 @@
       "source_url": "https://revistas.usp.br/extraprensa/pt_BR/announcement/view/2105",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-14T08:13:06Z",
+      "updated_at": "2026-12-15T05:50:15Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -3635,7 +3643,7 @@
       "source_url": "https://revistas.usp.br/extraprensa/pt_BR/announcement/view/2088",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-14T08:13:06Z",
+      "updated_at": "2026-12-15T05:50:15Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -3718,7 +3726,7 @@
       "source_url": "https://periodicos.ufba.br/index.php/contemporaneaposcom/announcement/view/995",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-14T08:13:06Z",
+      "updated_at": "2026-12-15T05:50:15Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -4265,7 +4273,7 @@
       "source_url": "https://on-the-move.org/news/eit-culture-creativity-resilience-roadmaps-funding-pilot-projects-communities",
       "fontes_secundarias": [],
       "captured_at": "2026-12-11T08:20:50Z",
-      "updated_at": "2026-12-14T08:13:26Z",
+      "updated_at": "2026-12-15T05:50:55Z",
       "prioridade": 35,
       "curadoria": {
         "oculto": false,
@@ -4716,7 +4724,7 @@
       "source_url": "https://on-the-move.org/news/eunic-european-spaces-culture-worldwide-international-cultural-relations-projects",
       "fontes_secundarias": [],
       "captured_at": "2026-12-11T08:20:50Z",
-      "updated_at": "2026-12-14T08:13:26Z",
+      "updated_at": "2026-12-15T05:50:55Z",
       "prioridade": 40,
       "curadoria": {
         "oculto": false,
@@ -4966,7 +4974,7 @@
       "fontes_secundarias": [],
       "captured_at": "2026-11-27T18:33:47Z",
       "updated_at": "2026-12-02T08:14:34Z",
-      "prioridade": 65,
+      "prioridade": 55,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -6899,7 +6907,7 @@
       "source_url": "https://on-the-move.org/news/harvard-university-loeb-fellowship-graduate-school-design-2027-2028-usa",
       "fontes_secundarias": [],
       "captured_at": "2026-12-14T08:13:26Z",
-      "updated_at": "2026-12-14T08:13:26Z",
+      "updated_at": "2026-12-15T05:50:55Z",
       "prioridade": 65,
       "curadoria": {
         "oculto": false,
@@ -15037,7 +15045,7 @@
       "data_limite": "2026-12-14",
       "fluxo_continuo": false,
       "data_abertura": null,
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "Talents Buenos Aires 2027: formação para jovens cineastas sul-americanos · Radar de Editais Radar de Editais Editais Abertos Um mapa dos editais culturais no Brasil e no mundo.",
       "link_inscricao": "https://portaldaproducaocultural.com.br/editais/a7f1f027-c79f-42e6-9b6a-9252db13a26b",
       "link_edital": "https://portaldaproducaocultural.com.br/editais/a7f1f027-c79f-42e6-9b6a-9252db13a26b",
@@ -15048,8 +15056,8 @@
       "source_url": "https://portaldaproducaocultural.com.br/editais/3e329e1e-138c-426e-9c32-2ea7df5ec7d1",
       "fontes_secundarias": [],
       "captured_at": "2026-12-12T01:59:27Z",
-      "updated_at": "2026-12-12T08:31:28Z",
-      "prioridade": 35,
+      "updated_at": "2026-12-15T06:06:24Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -15068,6 +15076,13 @@
           "antes": "https://portaldaproducaocultural.com.br/editais/45c1795a-cc37-4fca-ae3c-075646d5b56a",
           "depois": "https://portaldaproducaocultural.com.br/editais/a7f1f027-c79f-42e6-9b6a-9252db13a26b",
           "motivo": null
+        },
+        {
+          "em": "2026-12-15T06:06:24Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
         }
       ],
       "aliases": [],
@@ -15124,7 +15139,7 @@
       "data_limite": "2026-12-14",
       "fluxo_continuo": false,
       "data_abertura": null,
-      "status": "prorrogado",
+      "status": "encerrado",
       "resumo": "DAAD Artists-in-Berlin 2028: residência em literatura, música e cinema · Radar de Editais Radar de Editais Editais Abertos Um mapa dos editais culturais no Brasil e no mundo.",
       "link_inscricao": "https://portaldaproducaocultural.com.br/editais/c55f12eb-9200-4304-96b9-8af00a6f27c0",
       "link_edital": "https://portaldaproducaocultural.com.br/editais/c55f12eb-9200-4304-96b9-8af00a6f27c0",
@@ -15135,8 +15150,8 @@
       "source_url": "https://portaldaproducaocultural.com.br/editais/76048896-16f4-4ba6-902f-a3919ae07b4e",
       "fontes_secundarias": [],
       "captured_at": "2026-11-21T08:14:25Z",
-      "updated_at": "2026-12-12T08:31:28Z",
-      "prioridade": 35,
+      "updated_at": "2026-12-15T06:06:24Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -15274,6 +15289,13 @@
           "antes": "encerrado",
           "depois": "prorrogado",
           "motivo": null
+        },
+        {
+          "em": "2026-12-15T06:06:24Z",
+          "campo": "status",
+          "antes": "prorrogado",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
         }
       ],
       "aliases": [],
@@ -15504,7 +15526,7 @@
       "data_limite": "2026-12-14",
       "fluxo_continuo": false,
       "data_abertura": null,
-      "status": "prorrogado",
+      "status": "encerrado",
       "resumo": "Prêmio Literário da Academia Pernambucana de Letras 2026 (3 categorias) · Radar de Editais Radar de Editais Editais Abertos Um mapa dos editais culturais no Brasil e no mundo.",
       "link_inscricao": "https://portaldaproducaocultural.com.br/editais/4e907668-0565-4d37-8907-6e37cfc8a0df",
       "link_edital": "https://portaldaproducaocultural.com.br/editais/4e907668-0565-4d37-8907-6e37cfc8a0df",
@@ -15515,8 +15537,8 @@
       "source_url": "https://portaldaproducaocultural.com.br/editais/d9aa7bd5-0340-4085-b8d9-54c1340314ab",
       "fontes_secundarias": [],
       "captured_at": "2026-11-28T08:14:37Z",
-      "updated_at": "2026-12-12T02:19:17Z",
-      "prioridade": 35,
+      "updated_at": "2026-12-15T06:06:24Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -15563,6 +15585,13 @@
           "antes": "encerrado",
           "depois": "prorrogado",
           "motivo": null
+        },
+        {
+          "em": "2026-12-15T06:06:24Z",
+          "campo": "status",
+          "antes": "prorrogado",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
         }
       ],
       "aliases": [],
@@ -15619,7 +15648,7 @@
       "data_limite": "2026-12-14",
       "fluxo_continuo": false,
       "data_abertura": null,
-      "status": "prorrogado",
+      "status": "encerrado",
       "resumo": "World Future Policy Award 2027 – Educação para o Desenvolvimento Sustentável · Radar de Editais Radar de Editais Editais Abertos Um mapa dos editais culturais no Brasil e no mundo.",
       "link_inscricao": "https://portaldaproducaocultural.com.br/editais/1bb6bc97-acb6-40db-ab8d-5f3639eff950",
       "link_edital": "https://portaldaproducaocultural.com.br/editais/1bb6bc97-acb6-40db-ab8d-5f3639eff950",
@@ -15630,8 +15659,8 @@
       "source_url": "https://portaldaproducaocultural.com.br/editais/ffa5e9ec-b366-4411-b5ef-400a94d45632",
       "fontes_secundarias": [],
       "captured_at": "2026-11-28T17:15:43Z",
-      "updated_at": "2026-12-12T08:31:28Z",
-      "prioridade": 35,
+      "updated_at": "2026-12-15T06:06:24Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -15720,6 +15749,13 @@
           "antes": "https://portaldaproducaocultural.com.br/editais/669a2250-bc43-4f84-aaa8-407d8f3890e0",
           "depois": "https://portaldaproducaocultural.com.br/editais/1bb6bc97-acb6-40db-ab8d-5f3639eff950",
           "motivo": null
+        },
+        {
+          "em": "2026-12-15T06:06:24Z",
+          "campo": "status",
+          "antes": "prorrogado",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
         }
       ],
       "aliases": [],
@@ -16182,14 +16218,14 @@
       "valor_por_projeto_max": null,
       "valor_total": null,
       "valor_texto": null,
-      "prazo_texto": "INSCRIÇÕES ABERTAS DE 03 DE NOVEMBRO DE 2026 A 18 DE DEZEMBRO DE 2026 A Fundação Nacional",
+      "prazo_texto": "até 18 de dezembro de 2026",
       "data_limite": "2026-12-18",
       "fluxo_continuo": false,
       "data_abertura": null,
       "status": "prorrogado",
       "resumo": "Prosas | Entre para a conversa Menu {{'editais' | translate}} {{ 'esqueceu-senha.possui-perfil' | translate }}?",
-      "link_inscricao": "https://produtos.prosas.com.br/editais/edital?edital_id=20334",
-      "link_edital": "https://produtos.prosas.com.br/editais/edital?edital_id=20334",
+      "link_inscricao": "https://produtos.prosas.com.br/editais/edital?edital_id=19794",
+      "link_edital": "https://produtos.prosas.com.br/editais/edital?edital_id=19794",
       "observacoes": "Lido de LabEC — Oportunidades em 2026-11-19 pelo buscador. Sem prazo confirmado: confira na fonte e aprove com campos.data_limite.",
       "imagem": "https://mapacultural.secult.ce.gov.br/assets/img/share-ca-3154003589-1789578174.png",
       "imagem_verificada_em": "2026-12-04T08:31:20Z",
@@ -16197,7 +16233,7 @@
       "source_url": "https://produtos.prosas.com.br/editais/edital?edital_id=19865",
       "fontes_secundarias": [],
       "captured_at": "2026-11-19T20:35:47Z",
-      "updated_at": "2026-12-14T00:34:19Z",
+      "updated_at": "2026-12-15T06:06:24Z",
       "prioridade": 35,
       "curadoria": {
         "oculto": false,
@@ -16854,6 +16890,20 @@
           "campo": "link_inscricao",
           "antes": "https://produtos.prosas.com.br/editais/edital?edital_id=19358",
           "depois": "https://produtos.prosas.com.br/editais/edital?edital_id=20334",
+          "motivo": null
+        },
+        {
+          "em": "2026-12-15T06:06:24Z",
+          "campo": "prazo_texto",
+          "antes": "INSCRIÇÕES ABERTAS DE 03 DE NOVEMBRO DE 2026 A 18 DE DEZEMBRO DE 2026 A Fundação Nacional",
+          "depois": "até 18 de dezembro de 2026",
+          "motivo": null
+        },
+        {
+          "em": "2026-12-15T06:06:24Z",
+          "campo": "link_inscricao",
+          "antes": "https://produtos.prosas.com.br/editais/edital?edital_id=20334",
+          "depois": "https://produtos.prosas.com.br/editais/edital?edital_id=19794",
           "motivo": null
         }
       ],
@@ -21364,6 +21414,86 @@
       "marcadores": [
         "coleta:pagina",
         "fonte:secretaria-municipal-da-cultura-de-fortaleza",
+        "aguardando_aprovacao"
+      ],
+      "valores_coletados": {},
+      "historico": [],
+      "aliases": [],
+      "revisao_pendente": true
+    },
+    {
+      "id": "https-www-fundacioncarolina-es-cierra-la-viii-convocatoria-dc0627",
+      "titulo": "Cierra la VIII convocatoria de los Premios Universidad, Conocimiento y Agenda 2030",
+      "orgao": "Fundación Carolina",
+      "vertical": "open_call",
+      "idiomas": [
+        "en"
+      ],
+      "pais_organizador": null,
+      "elegivel_brasileiros": null,
+      "formato": null,
+      "taxa_inscricao": null,
+      "taxa_moeda": null,
+      "cobre": [],
+      "moeda": null,
+      "valor_original": null,
+      "valor_brl_estimado": null,
+      "cotacao_data": null,
+      "modalidade": null,
+      "formato_academico": null,
+      "periodico": null,
+      "evento": null,
+      "issn": null,
+      "qualis": null,
+      "indexadores": [],
+      "apc": null,
+      "apc_moeda": null,
+      "data_resumo": null,
+      "data_texto_completo": null,
+      "data_evento": null,
+      "tema_dossie": null,
+      "organizadores": [],
+      "link_normas": null,
+      "tipo_apoio": null,
+      "mecanismo": [],
+      "leis_estaduais": [],
+      "exige_projeto_aprovado": null,
+      "abrangencia": "internacional",
+      "ufs": [],
+      "cidades": [],
+      "areas": [],
+      "publico_prioritario": [],
+      "proponente": [],
+      "valor_por_projeto_min": null,
+      "valor_por_projeto_max": null,
+      "valor_total": null,
+      "valor_texto": null,
+      "prazo_texto": null,
+      "data_limite": null,
+      "fluxo_continuo": false,
+      "data_abertura": null,
+      "status": "indefinido",
+      "resumo": "Cierra la VIII convocatoria de los Premios Universidad, Conocimiento y Agenda 2030 - Fundación Carolina Noticias Cierra la VIII convocatoria de los Premios Universidad, Conocimiento y Agenda 2030 Cierra la VIII convocatoria de los Premios Universidad, Conocimiento y Agenda 2030 11 diciembre, 2026 Artículo en categoría/s: Noticias Resumen Ayer, 10 de diciembre, se cerró el plazo de recepción de trabajos para la VIII edición de los Premios “Universidad, Conocimiento y Agenda 2030” del curso académico 2025-2026, dirigidos a Trabajos de Fin de Grado (TFG) y Trabajos de Fin de Máster (TFM), convoc…",
+      "link_inscricao": "https://www.fundacioncarolina.es/cierra-la-viii-convocatoria-de-los-premios-universidad-conocimiento-y-agenda-2030",
+      "link_edital": "https://www.fundacioncarolina.es/cierra-la-viii-convocatoria-de-los-premios-universidad-conocimiento-y-agenda-2030",
+      "observacoes": "Lido de Fundación Carolina em 2026-12-15 pelo buscador. Sem prazo confirmado: confira na fonte e aprove com campos.data_limite.",
+      "imagem": null,
+      "imagem_verificada_em": null,
+      "fonte": "fundacion-carolina",
+      "source_url": "https://www.fundacioncarolina.es/cierra-la-viii-convocatoria-de-los-premios-universidad-conocimiento-y-agenda-2030",
+      "fontes_secundarias": [],
+      "captured_at": "2026-12-15T05:51:12Z",
+      "updated_at": "2026-12-15T05:51:12Z",
+      "prioridade": 0,
+      "curadoria": {
+        "oculto": false,
+        "destaque": false,
+        "tags": [],
+        "nota": null
+      },
+      "marcadores": [
+        "coleta:pagina",
+        "fonte:fundacion-carolina",
         "aguardando_aprovacao"
       ],
       "valores_coletados": {},
@@ -27289,7 +27419,7 @@
       "source_url": "https://periodicos.unemat.br/recs/pt_BR/announcement/view/84",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-14T08:13:06Z",
+      "updated_at": "2026-12-15T05:50:15Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -27710,7 +27840,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1033",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-14T08:13:06Z",
+      "updated_at": "2026-12-15T05:50:15Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -27807,7 +27937,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1066",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-14T08:13:06Z",
+      "updated_at": "2026-12-15T05:50:15Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -28338,7 +28468,7 @@
       "source_url": "https://on-the-move.org/news/prince-claus-seed-awards-emerging-artists-and-cultural-practitioners-2027",
       "fontes_secundarias": [],
       "captured_at": "2026-12-12T01:59:11Z",
-      "updated_at": "2026-12-14T08:13:26Z",
+      "updated_at": "2026-12-15T05:50:55Z",
       "prioridade": 40,
       "curadoria": {
         "oculto": false,
@@ -28769,7 +28899,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1056",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-14T08:13:06Z",
+      "updated_at": "2026-12-15T05:50:15Z",
       "prioridade": 0,
       "curadoria": {
         "oculto": false,
@@ -28966,7 +29096,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1088",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-14T08:13:06Z",
+      "updated_at": "2026-12-15T05:50:15Z",
       "prioridade": 0,
       "curadoria": {
         "oculto": false,
@@ -29072,6 +29202,92 @@
       "captured_at": "2026-12-10T08:16:28Z",
       "updated_at": "2026-12-14T08:13:26Z",
       "prioridade": 40,
+      "curadoria": {
+        "oculto": false,
+        "destaque": false,
+        "tags": [],
+        "nota": null
+      },
+      "marcadores": [
+        "coleta:onthemove"
+      ],
+      "valores_coletados": {},
+      "historico": [],
+      "aliases": [],
+      "revisao_pendente": false
+    },
+    {
+      "id": "rencontres-audiovisuelles-video-mapping-awards-2027-france-1289cd",
+      "titulo": "Rencontres Audiovisuelles: Video Mapping Awards 2027 (France)",
+      "orgao": null,
+      "vertical": "open_call",
+      "idiomas": [
+        "en"
+      ],
+      "pais_organizador": "FR",
+      "elegivel_brasileiros": true,
+      "formato": "bolsa_mobilidade",
+      "taxa_inscricao": null,
+      "taxa_moeda": null,
+      "cobre": [
+        "passagem",
+        "hospedagem"
+      ],
+      "moeda": null,
+      "valor_original": null,
+      "valor_brl_estimado": null,
+      "cotacao_data": null,
+      "modalidade": null,
+      "formato_academico": null,
+      "periodico": null,
+      "evento": null,
+      "issn": null,
+      "qualis": null,
+      "indexadores": [],
+      "apc": null,
+      "apc_moeda": null,
+      "data_resumo": null,
+      "data_texto_completo": null,
+      "data_evento": null,
+      "tema_dossie": null,
+      "organizadores": [],
+      "link_normas": null,
+      "tipo_apoio": null,
+      "mecanismo": [],
+      "leis_estaduais": [],
+      "exige_projeto_aprovado": null,
+      "abrangencia": null,
+      "ufs": [],
+      "cidades": [
+        "France"
+      ],
+      "areas": [
+        "multi",
+        "artes_visuais"
+      ],
+      "publico_prioritario": [],
+      "proponente": [],
+      "valor_por_projeto_min": null,
+      "valor_por_projeto_max": null,
+      "valor_total": null,
+      "valor_texto": null,
+      "prazo_texto": null,
+      "data_limite": "2027-01-04",
+      "fluxo_continuo": false,
+      "data_abertura": "2026-12-15",
+      "status": "aberto",
+      "resumo": "The Video Mapping Awards open call invites creators of audiovisual video mapping works to submit to a competition taking place as part of the Video Mapping Festival #10.",
+      "link_inscricao": "https://videomappingfestival.com/en/video-mapping-festival-2027-call-for-entries/",
+      "link_edital": "https://on-the-move.org/news/rencontres-audiovisuelles-video-mapping-awards-2027-france",
+      "observacoes": null,
+      "imagem": "https://on-the-move.org/sites/default/files/news/2026-12/VMF27_Call_global_900-500.jpeg",
+      "imagem_verificada_em": "2026-12-15T06:06:25Z",
+      "fonte": "onthemove",
+      "source_url": "https://on-the-move.org/news/rencontres-audiovisuelles-video-mapping-awards-2027-france",
+      "fontes_secundarias": [],
+      "captured_at": "2026-12-15T05:50:55Z",
+      "updated_at": "2026-12-15T05:50:55Z",
+      "prioridade": 55,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -29437,7 +29653,7 @@
       "data_limite": "2026-12-14",
       "fluxo_continuo": false,
       "data_abertura": "2026-11-19",
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "Royal Academy Schools, London, are calling for applications for their three-year postgraduate programme in contemporary fine art, starting in October 2027.",
       "link_inscricao": "https://www.royalacademy.org.uk/page/the-ra-schools",
       "link_edital": "https://on-the-move.org/news/royal-academy-schools-postgraduate-programme-2027-2029-uk",
@@ -29448,8 +29664,8 @@
       "source_url": "https://on-the-move.org/news/royal-academy-schools-postgraduate-programme-2027-2029-uk",
       "fontes_secundarias": [],
       "captured_at": "2026-11-19T13:46:07Z",
-      "updated_at": "2026-11-23T20:41:31Z",
-      "prioridade": 70,
+      "updated_at": "2026-12-15T06:06:24Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -29460,7 +29676,15 @@
         "coleta:onthemove"
       ],
       "valores_coletados": {},
-      "historico": [],
+      "historico": [
+        {
+          "em": "2026-12-15T06:06:24Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
+        }
+      ],
       "aliases": [],
       "revisao_pendente": false
     },
@@ -30793,6 +31017,88 @@
       "revisao_pendente": false
     },
     {
+      "id": "st-regis-veniceartelier-pop-installation-during-venice-3f6911",
+      "titulo": "St. Regis Venice/Artelier: Pop-up Installation during the Venice Architecture Biennale 2027 (Italy)",
+      "orgao": null,
+      "vertical": "open_call",
+      "idiomas": [
+        "en"
+      ],
+      "pais_organizador": "IT",
+      "elegivel_brasileiros": true,
+      "formato": "festival",
+      "taxa_inscricao": null,
+      "taxa_moeda": null,
+      "cobre": [
+        "hospedagem"
+      ],
+      "moeda": null,
+      "valor_original": null,
+      "valor_brl_estimado": null,
+      "cotacao_data": null,
+      "modalidade": null,
+      "formato_academico": null,
+      "periodico": null,
+      "evento": null,
+      "issn": null,
+      "qualis": null,
+      "indexadores": [],
+      "apc": null,
+      "apc_moeda": null,
+      "data_resumo": null,
+      "data_texto_completo": null,
+      "data_evento": null,
+      "tema_dossie": null,
+      "organizadores": [],
+      "link_normas": null,
+      "tipo_apoio": null,
+      "mecanismo": [],
+      "leis_estaduais": [],
+      "exige_projeto_aprovado": null,
+      "abrangencia": null,
+      "ufs": [],
+      "cidades": [
+        "Italy"
+      ],
+      "areas": [],
+      "publico_prioritario": [],
+      "proponente": [],
+      "valor_por_projeto_min": null,
+      "valor_por_projeto_max": null,
+      "valor_total": null,
+      "valor_texto": null,
+      "prazo_texto": null,
+      "data_limite": "2027-01-05",
+      "fluxo_continuo": false,
+      "data_abertura": "2026-12-15",
+      "status": "aberto",
+      "resumo": "The St. Regis Venice and Artelier art consultancy invite architects, architectural studios, design studios and artists working with architecture to apply for a temporary pop-up installation at the St.",
+      "link_inscricao": "https://www.artelier.com/st-regis-open-call",
+      "link_edital": "https://on-the-move.org/news/st-regis-veniceartelier-pop-installation-during-venice-architecture-biennale-2027-italy",
+      "observacoes": null,
+      "imagem": "https://on-the-move.org/sites/default/files/news/2026-12/Artelier-venice.jpg",
+      "imagem_verificada_em": "2026-12-15T06:06:25Z",
+      "fonte": "onthemove",
+      "source_url": "https://on-the-move.org/news/st-regis-veniceartelier-pop-installation-during-venice-architecture-biennale-2027-italy",
+      "fontes_secundarias": [],
+      "captured_at": "2026-12-15T05:50:55Z",
+      "updated_at": "2026-12-15T05:50:55Z",
+      "prioridade": 55,
+      "curadoria": {
+        "oculto": false,
+        "destaque": false,
+        "tags": [],
+        "nota": null
+      },
+      "marcadores": [
+        "coleta:onthemove"
+      ],
+      "valores_coletados": {},
+      "historico": [],
+      "aliases": [],
+      "revisao_pendente": false
+    },
+    {
       "id": "stockholm-fringe-festival-2027-outdoor-performances-sweden-16772b",
       "titulo": "Stockholm Fringe Festival 2027 Outdoor Performances (Sweden)",
       "orgao": null,
@@ -31052,7 +31358,7 @@
       "source_url": "https://periodicos.ufba.br/index.php/contemporaneaposcom/announcement/view/1019",
       "fontes_secundarias": [],
       "captured_at": "2026-11-13T16:50:27Z",
-      "updated_at": "2026-12-14T08:13:06Z",
+      "updated_at": "2026-12-15T05:50:15Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -31139,7 +31445,7 @@
       "source_url": "https://on-the-move.org/news/teja-2027-emergency-residencies-programme-visual-artists-and-cultural-practitioners-living",
       "fontes_secundarias": [],
       "captured_at": "2026-12-14T08:13:26Z",
-      "updated_at": "2026-12-14T08:13:26Z",
+      "updated_at": "2026-12-15T05:50:55Z",
       "prioridade": 45,
       "curadoria": {
         "oculto": false,
@@ -31859,7 +32165,7 @@
       "source_url": "https://on-the-move.org/news/villa-karo-peer-mentoring-music-and-visual-art-benin",
       "fontes_secundarias": [],
       "captured_at": "2026-12-11T08:20:50Z",
-      "updated_at": "2026-12-14T08:13:26Z",
+      "updated_at": "2026-12-15T05:50:55Z",
       "prioridade": 50,
       "curadoria": {
         "oculto": false,
