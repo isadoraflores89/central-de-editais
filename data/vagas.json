@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-14",
+ "atualizado_em": "2026-12-15",
  "fonte": "busca diária na web (agente Claude)",
  "licenca": "CC BY 4.0",
- "total": 45,
+ "total": 47,
  "itens": [
   {
    "titulo": "Credenciamento de pareceristas e habilitadores (PNAB e Profice)",
@@ -633,6 +633,34 @@
    "resumo": "Criação de narrativas e campanhas de comunicação em formato híbrido no Instituto Alana, em vaga afirmativa para pessoas pretas.",
    "link": "https://www.idealist.org/pt/emprego/4dc1e6f8cd8c46cda3c209e86f7c1d46-especialista-em-narrativas-vaga-afirmativa-para-pessoas-pretas-instituto-alana-sao-paulo",
    "visto_em": "2026-11-17"
+  },
+  {
+   "titulo": "Analista de Programação Pleno",
+   "organizacao": "Museu das Amazônias (Instituto de Desenvolvimento e Gestão — IDG)",
+   "cidade": "Belém",
+   "uf": "PA",
+   "remoto": false,
+   "area": "museus",
+   "regime": "clt",
+   "prazo": "",
+   "salario": "",
+   "resumo": "Pesquisa de artistas, temas e palestrantes para a programação do Museu das Amazônias e avaliação de propostas de produtores e parceiros culturais.",
+   "link": "https://www.idealist.org/pt/emprego/1e28a254105a4b30a9dbb621759d2954-analista-de-programacao-pleno-museu-das-amazonias-instituto-de-desenvolvimento-e-gestao-idg-belem",
+   "visto_em": "2026-12-15"
+  },
+  {
+   "titulo": "Pessoa Coordenadora de Operações I",
+   "organizacao": "Museu das Amazônias (Instituto de Desenvolvimento e Gestão — IDG)",
+   "cidade": "Belém",
+   "uf": "PA",
+   "remoto": false,
+   "area": "museus",
+   "regime": "clt",
+   "prazo": "",
+   "salario": "",
+   "resumo": "Coordenação das operações do Museu das Amazônias em Belém, incluindo atendimento ao público, segurança e manutenção do espaço cultural.",
+   "link": "https://www.idealist.org/pt/emprego/67138134ee004a63b36de7ca87235d5c-pessoa-coordenadora-de-operacoes-l-museu-das-amazonias-instituto-de-desenvolvimento-e-gestao-idg-belem",
+   "visto_em": "2026-12-15"
   }
  ]
 }
