@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-15",
+ "atualizado_em": "2026-12-16",
  "fonte": "busca diária na web (agente Claude)",
  "licenca": "CC BY 4.0",
- "total": 47,
+ "total": 48,
  "itens": [
   {
    "titulo": "Credenciamento de pareceristas e habilitadores (PNAB e Profice)",
@@ -661,6 +661,20 @@
    "resumo": "Coordenação das operações do Museu das Amazônias em Belém, incluindo atendimento ao público, segurança e manutenção do espaço cultural.",
    "link": "https://www.idealist.org/pt/emprego/67138134ee004a63b36de7ca87235d5c-pessoa-coordenadora-de-operacoes-l-museu-das-amazonias-instituto-de-desenvolvimento-e-gestao-idg-belem",
    "visto_em": "2026-12-15"
+  },
+  {
+   "titulo": "Bolsa de Pesquisa — Painel de Dados de Fomento (Observatório da Economia Criativa da Bahia)",
+   "organizacao": "Itaú Cultural / Observatório da Economia Criativa da Bahia",
+   "cidade": "Salvador",
+   "uf": "BA",
+   "remoto": false,
+   "area": "economia_criativa",
+   "regime": "bolsa",
+   "prazo": "",
+   "salario": "",
+   "resumo": "Bolsa de pesquisa para compor o Painel de Dados de Fomento do Observatório da Economia Criativa da Bahia, aberta a estudantes de especialização, mestrado ou doutorado da UFBA.",
+   "link": "https://artvsm.substack.com/p/vagas-de-trabalho-itau-cultural-bolsa",
+   "visto_em": "2026-12-16"
   }
  ]
 }
