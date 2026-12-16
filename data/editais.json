@@ -2,7 +2,7 @@
   "schema": 2,
   "licenca": "CC-BY-4.0",
   "atribuicao": "Central de Editais — Flores Educação e Cultura e Ponto de Cultura Lab Garra. Dados sob CC-BY 4.0; cite também a fonte original de cada registro (campo source_url).",
-  "total": 368,
+  "total": 369,
   "editais": [
     {
       "id": "2-premio-pretas-potencias-instituto-feira-preta-5cb0d7",
@@ -1182,7 +1182,7 @@
       "data_limite": "2026-12-15",
       "fluxo_continuo": false,
       "data_abertura": "2026-11-09",
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "Associazione Manifestazioni Ascona is calling for applications from street artists for the Festival Artisti di Strada Ascona, 14–16 May 2027.",
       "link_inscricao": "https://form.jotform.com/242621680189359",
       "link_edital": "https://on-the-move.org/news/associazione-manifestazioni-ascona-festival-artisti-di-strada-ascona-2027-street-artists",
@@ -1193,8 +1193,8 @@
       "source_url": "https://on-the-move.org/news/associazione-manifestazioni-ascona-festival-artisti-di-strada-ascona-2027-street-artists",
       "fontes_secundarias": [],
       "captured_at": "2026-11-09T19:18:41Z",
-      "updated_at": "2026-11-15T15:57:39Z",
-      "prioridade": 35,
+      "updated_at": "2026-12-16T04:50:55Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -1205,7 +1205,15 @@
         "coleta:onthemove"
       ],
       "valores_coletados": {},
-      "historico": [],
+      "historico": [
+        {
+          "em": "2026-12-16T04:50:55Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
+        }
+      ],
       "aliases": [],
       "revisao_pendente": false
     },
@@ -3561,7 +3569,7 @@
       "source_url": "https://revistas.usp.br/extraprensa/pt_BR/announcement/view/2105",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-15T08:14:08Z",
+      "updated_at": "2026-12-16T03:59:42Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -3643,7 +3651,7 @@
       "source_url": "https://revistas.usp.br/extraprensa/pt_BR/announcement/view/2088",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-15T08:14:08Z",
+      "updated_at": "2026-12-16T03:59:42Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -5245,7 +5253,7 @@
       "data_limite": "2026-12-15",
       "fluxo_continuo": false,
       "data_abertura": "2026-12-04",
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "European Network of Migrant Women (ENoMW) is looking for a freelance Art Curator for the project NAWAL to shape the artistic vision of the project and lead the final NAWAL Art Exhibition in Brussels in spring 2028.",
       "link_inscricao": "https://www.migrantwomennetwork.org/2026/11/nawal-open-call-art-curator/",
       "link_edital": "https://on-the-move.org/news/european-network-migrant-women-art-curator-job-remote-belgium",
@@ -5256,8 +5264,8 @@
       "source_url": "https://on-the-move.org/news/european-network-migrant-women-art-curator-job-remote-belgium",
       "fontes_secundarias": [],
       "captured_at": "2026-12-04T17:36:44Z",
-      "updated_at": "2026-12-09T23:50:59Z",
-      "prioridade": 25,
+      "updated_at": "2026-12-16T04:50:55Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -5268,7 +5276,15 @@
         "coleta:onthemove"
       ],
       "valores_coletados": {},
-      "historico": [],
+      "historico": [
+        {
+          "em": "2026-12-16T04:50:55Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
+        }
+      ],
       "aliases": [],
       "revisao_pendente": false
     },
@@ -10920,7 +10936,7 @@
       "data_limite": "2026-12-15",
       "fluxo_continuo": false,
       "data_abertura": null,
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "Editais abertos para projetos sociais em 2026 · Capitaai Editais abertos para projetos sociais em 2026 Há 69 editais abertos para projetos sociais no Brasil, somando mais de R$ 39,1 mi em recursos.",
       "link_inscricao": "https://capitaai.com.br/editais-abertos/assistencia-social",
       "link_edital": "https://capitaai.com.br/editais-abertos/assistencia-social",
@@ -10931,8 +10947,8 @@
       "source_url": "https://capitaai.com.br/editais-abertos/assistencia-social",
       "fontes_secundarias": [],
       "captured_at": "2026-12-13T08:13:38Z",
-      "updated_at": "2026-12-13T08:13:38Z",
-      "prioridade": 35,
+      "updated_at": "2026-12-16T04:50:55Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -10944,7 +10960,15 @@
         "fonte:capitaai"
       ],
       "valores_coletados": {},
-      "historico": [],
+      "historico": [
+        {
+          "em": "2026-12-16T04:50:55Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
+        }
+      ],
       "aliases": [],
       "revisao_pendente": false
     },
@@ -10999,7 +11023,7 @@
       "data_limite": "2026-12-15",
       "fluxo_continuo": false,
       "data_abertura": null,
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "Editais abertos para projetos de pesquisa em 2026 · Capitaai Editais abertos para projetos de pesquisa em 2026 Há 78 editais abertos para projetos de pesquisa no Brasil, somando mais de R$ 571,6 mi em recursos.",
       "link_inscricao": "https://capitaai.com.br/editais-abertos/ciencia",
       "link_edital": "https://capitaai.com.br/editais-abertos/ciencia",
@@ -11010,8 +11034,8 @@
       "source_url": "https://capitaai.com.br/editais-abertos/ciencia",
       "fontes_secundarias": [],
       "captured_at": "2026-12-13T08:13:38Z",
-      "updated_at": "2026-12-13T08:13:38Z",
-      "prioridade": 35,
+      "updated_at": "2026-12-16T04:50:55Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -11023,7 +11047,15 @@
         "fonte:capitaai"
       ],
       "valores_coletados": {},
-      "historico": [],
+      "historico": [
+        {
+          "em": "2026-12-16T04:50:55Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
+        }
+      ],
       "aliases": [],
       "revisao_pendente": false
     },
@@ -13511,7 +13543,7 @@
       "data_limite": "2026-12-15",
       "fluxo_continuo": false,
       "data_abertura": null,
-      "status": "prorrogado",
+      "status": "encerrado",
       "resumo": "Call for films & projects – News – Visions du Réel En De Fr Accessibility A - A + Nyon Time 00:00 Call for films & projects News Programme Sections Sections Films Programme 2026 Guest of Honour Special Guest Focus Ateliers Thematic pathways Juries Awards VdR–Industry Overview VdR–Industry Call for projects VdR–Pitching VdR–Work in Progress VdR–Rough Cut Lab Prix RTS de soutien à la création documentaire Industry Archives Public & activities About About – Public & cultural outreach Walk and Talks Writing workshops and Cine-fanzine Tandems Écouter le silence VdR Next Gen (12-26 years) Reflex co…",
       "link_inscricao": "https://www.visionsdureel.ch/en/call-for-entries",
       "link_edital": "https://www.visionsdureel.ch/en/call-for-entries",
@@ -13522,8 +13554,8 @@
       "source_url": "https://obidos.net.br/index.php/noticias/9017-obidos-abertas-inscricoes-para-edital-complementar-da-lei-aldir-blanc-com-investimento-de-mais-de-r-68-mil",
       "fontes_secundarias": [],
       "captured_at": "2026-11-21T08:14:25Z",
-      "updated_at": "2026-12-12T08:31:28Z",
-      "prioridade": 35,
+      "updated_at": "2026-12-16T04:50:55Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -13668,6 +13700,13 @@
           "antes": "encerrado",
           "depois": "prorrogado",
           "motivo": null
+        },
+        {
+          "em": "2026-12-16T04:50:55Z",
+          "campo": "status",
+          "antes": "prorrogado",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
         }
       ],
       "aliases": [],
@@ -16234,7 +16273,7 @@
       "fontes_secundarias": [],
       "captured_at": "2026-11-19T20:35:47Z",
       "updated_at": "2026-12-15T08:34:20Z",
-      "prioridade": 45,
+      "prioridade": 35,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -17983,7 +18022,7 @@
       "fontes_secundarias": [],
       "captured_at": "2026-12-09T08:17:50Z",
       "updated_at": "2026-12-09T08:17:50Z",
-      "prioridade": 20,
+      "prioridade": 10,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -18723,7 +18762,7 @@
       "fontes_secundarias": [],
       "captured_at": "2026-12-04T08:13:53Z",
       "updated_at": "2026-12-04T08:13:53Z",
-      "prioridade": 0,
+      "prioridade": 20,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -19050,7 +19089,88 @@
       "fontes_secundarias": [],
       "captured_at": "2026-12-04T08:13:53Z",
       "updated_at": "2026-12-04T08:13:53Z",
-      "prioridade": 0,
+      "prioridade": 20,
+      "curadoria": {
+        "oculto": false,
+        "destaque": false,
+        "tags": [],
+        "nota": null
+      },
+      "marcadores": [
+        "coleta:pagina",
+        "fonte:fundacao-catarinense-de-cultura"
+      ],
+      "valores_coletados": {},
+      "historico": [],
+      "aliases": [],
+      "revisao_pendente": false
+    },
+    {
+      "id": "https-www-cultura-sc-gov-br-noticias-26718-comunicado-b2f852",
+      "titulo": "Comunicado: apresentação do Certificado de Regularidade do FGTS é dispensada na inscrição do PIC 2026",
+      "orgao": "Fundação Catarinense de Cultura",
+      "vertical": "fomento",
+      "idiomas": [
+        "pt"
+      ],
+      "pais_organizador": "BR",
+      "elegivel_brasileiros": null,
+      "formato": null,
+      "taxa_inscricao": null,
+      "taxa_moeda": null,
+      "cobre": [],
+      "moeda": null,
+      "valor_original": null,
+      "valor_brl_estimado": null,
+      "cotacao_data": null,
+      "modalidade": null,
+      "formato_academico": null,
+      "periodico": null,
+      "evento": null,
+      "issn": null,
+      "qualis": null,
+      "indexadores": [],
+      "apc": null,
+      "apc_moeda": null,
+      "data_resumo": null,
+      "data_texto_completo": null,
+      "data_evento": null,
+      "tema_dossie": null,
+      "organizadores": [],
+      "link_normas": null,
+      "tipo_apoio": null,
+      "mecanismo": [],
+      "leis_estaduais": [],
+      "exige_projeto_aprovado": null,
+      "abrangencia": "estadual",
+      "ufs": [
+        "SC"
+      ],
+      "cidades": [],
+      "areas": [],
+      "publico_prioritario": [],
+      "proponente": [],
+      "valor_por_projeto_min": null,
+      "valor_por_projeto_max": null,
+      "valor_total": null,
+      "valor_texto": null,
+      "prazo_texto": "prazo de inscrições, que se encerra em 17 de dezembro de 2026",
+      "data_limite": "2026-12-17",
+      "fluxo_continuo": false,
+      "data_abertura": null,
+      "status": "aberto",
+      "resumo": "FCC - Fundação Catarinense de Cultura - Comunicado: apresentação do Certificado de Regularidade do FGTS é dispensada na inscrição do PIC 2026 Pesquisar...",
+      "link_inscricao": "https://www.cultura.sc.gov.br/noticias/26718-comunicado-apresentacao-do-certificado-de-regularidade-do-fgts-e-dispensada-na-inscricao-do-pic-2026",
+      "link_edital": "https://www.cultura.sc.gov.br/noticias/26718-comunicado-apresentacao-do-certificado-de-regularidade-do-fgts-e-dispensada-na-inscricao-do-pic-2026",
+      "observacoes": "Lido de Fundação Catarinense de Cultura em 2026-12-16 pelo buscador.",
+      "imagem": null,
+      "imagem_verificada_em": "2026-12-16T04:50:56Z",
+      "fonte": "fundacao-catarinense-de-cultura",
+      "source_url": "https://www.cultura.sc.gov.br/noticias/26718-comunicado-apresentacao-do-certificado-de-regularidade-do-fgts-e-dispensada-na-inscricao-do-pic-2026",
+      "fontes_secundarias": [],
+      "captured_at": "2026-12-16T04:10:54Z",
+      "updated_at": "2026-12-16T04:10:54Z",
+      "prioridade": 10,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -25630,7 +25750,7 @@
       "data_limite": "2026-12-15",
       "fluxo_continuo": false,
       "data_abertura": "2026-11-17",
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "Interwoven is an international artist residency project taking place in Normandy, Sussex and Co.",
       "link_inscricao": "https://fabrica.org.uk/open-calls/interwoven-artist-residencies-open-call-for-artists",
       "link_edital": "https://on-the-move.org/news/interwoven-residencies-early-european-textiles-visual-artists-2027-france-ireland-uk",
@@ -25641,8 +25761,8 @@
       "source_url": "https://on-the-move.org/news/interwoven-residencies-early-european-textiles-visual-artists-2027-france-ireland-uk",
       "fontes_secundarias": [],
       "captured_at": "2026-11-17T17:58:54Z",
-      "updated_at": "2026-11-20T08:16:17Z",
-      "prioridade": 45,
+      "updated_at": "2026-12-16T04:50:55Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -25653,7 +25773,15 @@
         "coleta:onthemove"
       ],
       "valores_coletados": {},
-      "historico": [],
+      "historico": [
+        {
+          "em": "2026-12-16T04:50:55Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
+        }
+      ],
       "aliases": [],
       "revisao_pendente": false
     },
@@ -27440,7 +27568,7 @@
       "source_url": "https://periodicos.unemat.br/recs/pt_BR/announcement/view/84",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-15T08:14:08Z",
+      "updated_at": "2026-12-16T03:59:42Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -27768,7 +27896,7 @@
       "data_limite": "2026-12-15",
       "fluxo_continuo": false,
       "data_abertura": "2026-11-25",
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "The Fellowship Research Grant is a New Orleans Jazz & Heritage Archive programme that supports research on Louisiana’s diverse music, cultural, and artistic heritage.",
       "link_inscricao": "https://www.jazzandheritage.org/fellowship-research-grant-2/",
       "link_edital": "https://on-the-move.org/news/new-orleans-jazz-heritage-archive-fellowship-research-grant-2027-usa",
@@ -27779,8 +27907,8 @@
       "source_url": "https://on-the-move.org/news/new-orleans-jazz-heritage-archive-fellowship-research-grant-2027-usa",
       "fontes_secundarias": [],
       "captured_at": "2026-11-25T08:16:23Z",
-      "updated_at": "2026-11-29T17:21:34Z",
-      "prioridade": 10,
+      "updated_at": "2026-12-16T04:50:55Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -27791,7 +27919,15 @@
         "coleta:onthemove"
       ],
       "valores_coletados": {},
-      "historico": [],
+      "historico": [
+        {
+          "em": "2026-12-16T04:50:55Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
+        }
+      ],
       "aliases": [],
       "revisao_pendente": false
     },
@@ -30058,7 +30194,7 @@
       "fontes_secundarias": [],
       "captured_at": "2026-11-09T19:18:41Z",
       "updated_at": "2026-11-13T08:16:49Z",
-      "prioridade": 55,
+      "prioridade": 45,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -32090,7 +32226,7 @@
       "data_limite": "2026-12-15",
       "fluxo_continuo": false,
       "data_abertura": "2026-12-02",
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "The aim of the Veneto Residency Centre is to support artistic residencies as experimental laboratories for the performing arts, offering space and support to multidisciplinary artists at regional, national and international levels.",
       "link_inscricao": "https://onedrive.live.com/shared?id=/personal/f23bd800f236e02e/Documents/diana/residenze/INGLESE%202026%20call%20venere.pdf&amp;listurl=/personal/f23bd800f236e02e/Documents&amp;ithint=file%2Cpdf&amp;e=lJN2v4&amp;migratedtospo=true&amp;parent=/personal/f23bd800f236e02e/Documents/diana/residenze&amp;ga=1",
       "link_edital": "https://on-the-move.org/news/veneto-residency-centre-artist-residency-performing-arts-2027-italy",
@@ -32101,8 +32237,8 @@
       "source_url": "https://on-the-move.org/news/veneto-residency-centre-artist-residency-performing-arts-2027-italy",
       "fontes_secundarias": [],
       "captured_at": "2026-12-03T08:15:03Z",
-      "updated_at": "2026-12-09T08:17:34Z",
-      "prioridade": 45,
+      "updated_at": "2026-12-16T04:50:55Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -32113,7 +32249,15 @@
         "coleta:onthemove"
       ],
       "valores_coletados": {},
-      "historico": [],
+      "historico": [
+        {
+          "em": "2026-12-16T04:50:55Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
+        }
+      ],
       "aliases": [],
       "revisao_pendente": false
     },
