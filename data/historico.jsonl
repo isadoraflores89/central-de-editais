@@ -293,3 +293,4 @@
 {"id": "https-produtos-prosas-com-br-editais-edital-edital-id-19865-e7ac72", "em": "2026-12-18T08:31:01Z", "campo": "link_inscricao", "antes": "https://produtos.prosas.com.br/editais/edital?edital_id=20243", "depois": "https://mapacultural.secult.ce.gov.br/oportunidade/8624", "motivo": null}
 {"id": "https-www-cultura-sc-gov-br-noticias-26718-comunicado-b2f852", "em": "2026-12-18T08:31:01Z", "campo": "status", "antes": "aberto", "depois": "encerrado", "motivo": "prazo vencido"}
 {"id": "https-www-cultura-sp-gov-br-1dmy-amp-pswid-z7-287941", "em": "2026-12-18T08:31:01Z", "campo": "status", "antes": "aberto", "depois": "encerrado", "motivo": "prazo vencido"}
+{"id": "https-produtos-prosas-com-br-editais-edital-edital-id-19865-e7ac72", "em": "2026-12-18T15:43:38Z", "campo": "link_inscricao", "antes": "https://mapacultural.secult.ce.gov.br/oportunidade/8624", "depois": "https://produtos.prosas.com.br/editais/edital?edital_id=20263", "motivo": null}
