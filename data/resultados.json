@@ -1,9 +1,21 @@
 {
- "atualizado_em": "2026-12-17",
+ "atualizado_em": "2026-12-18",
  "fonte": "Central de Editais + busca diária (agente Claude)",
  "licenca": "CC BY 4.0",
- "total": 3,
+ "total": 4,
  "itens": [
+  {
+   "id": "https-portaldaproducaocultural-com-br-editais-bf111e7f-a468-8b0d7c",
+   "titulo": "Prêmio Açorianos de Dança 2026",
+   "orgao": "Secretaria Municipal de Cultura de Porto Alegre (SMC-POA)",
+   "areas": [],
+   "ufs": [],
+   "tipo": "final",
+   "data": "2026-12-16",
+   "resumo": "Prefeitura de Porto Alegre divulgou os vencedores do Prêmio Açorianos de Dança 2026; o espetáculo 7 Cidades, de La Negra Ana Medeiros, venceu como espetáculo do ano escolhido pelo júri.",
+   "link": "https://prefeitura.poa.br/node/52453",
+   "visto_em": "2026-12-18"
+  },
   {
    "id": "https-www-fortaleza-ce-gov-br-noticias-prefeitura-divulga-aa8436",
    "titulo": "Prefeitura divulga relação de inscrições deferidas e indeferidas para o Prêmio de Jornalismo 2026",
