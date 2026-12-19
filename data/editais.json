@@ -2,7 +2,7 @@
   "schema": 2,
   "licenca": "CC-BY-4.0",
   "atribuicao": "Central de Editais — Flores Educação e Cultura e Ponto de Cultura Lab Garra. Dados sob CC-BY 4.0; cite também a fonte original de cada registro (campo source_url).",
-  "total": 385,
+  "total": 388,
   "editais": [
     {
       "id": "2-premio-pretas-potencias-instituto-feira-preta-5cb0d7",
@@ -822,7 +822,7 @@
       "source_url": "https://on-the-move.org/news/aoyfcentre-de-la-photographie-geneve-7th-aoyf-human-rights-photography-prize-switzerland",
       "fontes_secundarias": [],
       "captured_at": "2026-12-16T19:12:36Z",
-      "updated_at": "2026-12-18T15:29:13Z",
+      "updated_at": "2026-12-19T08:17:09Z",
       "prioridade": 70,
       "curadoria": {
         "oculto": false,
@@ -1929,7 +1929,7 @@
       "source_url": "https://on-the-move.org/news/british-councilvilla-karo-design-climate-2027-residency-uk-and-west-african-based-designers",
       "fontes_secundarias": [],
       "captured_at": "2026-12-18T08:15:08Z",
-      "updated_at": "2026-12-18T15:29:13Z",
+      "updated_at": "2026-12-19T08:17:09Z",
       "prioridade": 90,
       "curadoria": {
         "oculto": false,
@@ -2557,7 +2557,7 @@
       "source_url": "https://seer.ufrgs.br/index.php/horizontesantropologicos/announcement/view/2127",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-18T15:28:51Z",
+      "updated_at": "2026-12-19T08:16:49Z",
       "prioridade": 10,
       "curadoria": {
         "oculto": false,
@@ -2639,7 +2639,7 @@
       "source_url": "https://seer.ufrgs.br/index.php/horizontesantropologicos/announcement/view/2234",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-18T15:28:51Z",
+      "updated_at": "2026-12-19T08:16:49Z",
       "prioridade": 0,
       "curadoria": {
         "oculto": false,
@@ -2730,7 +2730,7 @@
       "source_url": "https://periodicos.ufba.br/index.php/pculturais/announcement/view/937",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-18T15:28:51Z",
+      "updated_at": "2026-12-19T08:16:49Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -2813,7 +2813,7 @@
       "source_url": "https://periodicos.ufba.br/index.php/pculturais/announcement/view/972",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-18T15:28:51Z",
+      "updated_at": "2026-12-19T08:16:49Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -3739,7 +3739,7 @@
       "source_url": "https://revistas.usp.br/extraprensa/pt_BR/announcement/view/2105",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-18T15:28:51Z",
+      "updated_at": "2026-12-19T08:16:49Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -3821,7 +3821,7 @@
       "source_url": "https://revistas.usp.br/extraprensa/pt_BR/announcement/view/2088",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-18T15:28:51Z",
+      "updated_at": "2026-12-19T08:16:49Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -3904,7 +3904,7 @@
       "source_url": "https://periodicos.ufba.br/index.php/contemporaneaposcom/announcement/view/995",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-18T15:28:51Z",
+      "updated_at": "2026-12-19T08:16:49Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -4621,7 +4621,7 @@
       "data_limite": "2026-12-18",
       "fluxo_continuo": false,
       "data_abertura": "2026-11-10",
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "Emmanuel’s Artist-in-Residence programme supports a diverse group of artists, providing time and space for established and emerging artists to develop their work.",
       "link_inscricao": "https://www.ecartistresidency.com",
       "link_edital": "https://on-the-move.org/news/emmanuel-college-artist-residencies-ceramics-photography-printmaking-and-social-practice-2027",
@@ -4632,8 +4632,8 @@
       "source_url": "https://on-the-move.org/news/emmanuel-college-artist-residencies-ceramics-photography-printmaking-and-social-practice-2027",
       "fontes_secundarias": [],
       "captured_at": "2026-11-10T08:19:40Z",
-      "updated_at": "2026-11-15T15:57:39Z",
-      "prioridade": 55,
+      "updated_at": "2026-12-19T08:35:19Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -4644,7 +4644,15 @@
         "coleta:onthemove"
       ],
       "valores_coletados": {},
-      "historico": [],
+      "historico": [
+        {
+          "em": "2026-12-19T08:35:19Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
+        }
+      ],
       "aliases": [],
       "revisao_pendente": false
     },
@@ -5083,7 +5091,7 @@
       "source_url": "https://on-the-move.org/news/european-alliance-academies-recreate-europe-residencies-2027-recovery-war-and-aggression",
       "fontes_secundarias": [],
       "captured_at": "2026-12-16T19:12:36Z",
-      "updated_at": "2026-12-18T15:29:13Z",
+      "updated_at": "2026-12-19T08:17:09Z",
       "prioridade": 55,
       "curadoria": {
         "oculto": false,
@@ -7183,7 +7191,7 @@
       "source_url": "https://on-the-move.org/news/greenbeat-nexus-supporting-green-transition-european-music-sector-open-call-1",
       "fontes_secundarias": [],
       "captured_at": "2026-12-16T19:12:36Z",
-      "updated_at": "2026-12-18T15:29:13Z",
+      "updated_at": "2026-12-19T08:17:09Z",
       "prioridade": 20,
       "curadoria": {
         "oculto": false,
@@ -15138,6 +15146,85 @@
       "revisao_pendente": true
     },
     {
+      "id": "https-portaldaproducaocultural-com-br-editais-26855b6c-c482-355116",
+      "titulo": "Patrimônio",
+      "orgao": "Portal da Produção Cultural — Radar de Editais",
+      "vertical": "fomento",
+      "idiomas": [
+        "pt"
+      ],
+      "pais_organizador": "BR",
+      "elegivel_brasileiros": null,
+      "formato": null,
+      "taxa_inscricao": null,
+      "taxa_moeda": null,
+      "cobre": [],
+      "moeda": null,
+      "valor_original": null,
+      "valor_brl_estimado": null,
+      "cotacao_data": null,
+      "modalidade": null,
+      "formato_academico": null,
+      "periodico": null,
+      "evento": null,
+      "issn": null,
+      "qualis": null,
+      "indexadores": [],
+      "apc": null,
+      "apc_moeda": null,
+      "data_resumo": null,
+      "data_texto_completo": null,
+      "data_evento": null,
+      "tema_dossie": null,
+      "organizadores": [],
+      "link_normas": null,
+      "tipo_apoio": null,
+      "mecanismo": [],
+      "leis_estaduais": [],
+      "exige_projeto_aprovado": null,
+      "abrangencia": "nacional",
+      "ufs": [],
+      "cidades": [],
+      "areas": [],
+      "publico_prioritario": [],
+      "proponente": [],
+      "valor_por_projeto_min": null,
+      "valor_por_projeto_max": null,
+      "valor_total": null,
+      "valor_texto": null,
+      "prazo_texto": "Inscrições até 19/12/2026 Mais Informações Chamada Aberta para Edição jan-mar 2027 da Revi",
+      "data_limite": "2026-12-19",
+      "fluxo_continuo": false,
+      "data_abertura": null,
+      "status": "aberto",
+      "resumo": "Embaixadores da Cultura USA 2026 · Radar de Editais Radar de Editais Editais Abertos Um mapa dos editais culturais no Brasil e no mundo.",
+      "link_inscricao": "https://portaldaproducaocultural.com.br/editais/26855b6c-c482-4e2f-ae9d-cedb4be4e704",
+      "link_edital": "https://portaldaproducaocultural.com.br/editais/26855b6c-c482-4e2f-ae9d-cedb4be4e704",
+      "observacoes": "Lido de Portal da Produção Cultural — Radar de Editais em 2026-12-19 pelo buscador.",
+      "imagem": "https://storage.googleapis.com/gpt-engineer-file-uploads/8NprHyN1PFdfKJxm715li33VEmy2/social-images/social-1783549103684-producao-cultural-mock.webp",
+      "imagem_verificada_em": "2026-12-19T08:35:19Z",
+      "fonte": "portal-da-producao-cultural-radar-de-editais",
+      "source_url": "https://portaldaproducaocultural.com.br/editais/26855b6c-c482-4e2f-ae9d-cedb4be4e704",
+      "fontes_secundarias": [],
+      "captured_at": "2026-12-19T08:17:25Z",
+      "updated_at": "2026-12-19T08:17:25Z",
+      "prioridade": 35,
+      "curadoria": {
+        "oculto": false,
+        "destaque": false,
+        "tags": [],
+        "nota": null
+      },
+      "marcadores": [
+        "coleta:pagina",
+        "fonte:portal-da-producao-cultural-radar-de-editais"
+      ],
+      "valores_coletados": {},
+      "historico": [],
+      "aliases": [],
+      "revisao_pendente": false
+    },
+    {
       "id": "https-portaldaproducaocultural-com-br-editais-28dd9901-384c-60bbba",
       "titulo": "Bloco Afro Ilê Aiyê (Salvador) Ilê Aiyê – Deusa do Ébano 2027: seleção para a 46ª Noite da Beleza Negra Para mulheres negras de 18 a 35 anos de todo o Brasil; finalistas anunciadas em 12/12/202... Dan",
       "orgao": "Portal da Produção Cultural — Radar de Editais",
@@ -15536,14 +15623,14 @@
       "valor_por_projeto_max": null,
       "valor_total": null,
       "valor_texto": null,
-      "prazo_texto": "Inscrições até 14/12/2026 Mais Informações Música Sesc Edital de Seleção FERAIZ 2027 Inscr",
-      "data_limite": "2026-12-14",
+      "prazo_texto": "Inscrições até 19/12/2026 Mais Informações Chamada Aberta para Edição jan-mar 2027 da Revi",
+      "data_limite": "2026-12-19",
       "fluxo_continuo": false,
       "data_abertura": null,
-      "status": "encerrado",
-      "resumo": "DAAD Artists-in-Berlin 2028: residência em literatura, música e cinema · Radar de Editais Radar de Editais Editais Abertos Um mapa dos editais culturais no Brasil e no mundo.",
-      "link_inscricao": "https://portaldaproducaocultural.com.br/editais/c55f12eb-9200-4304-96b9-8af00a6f27c0",
-      "link_edital": "https://portaldaproducaocultural.com.br/editais/c55f12eb-9200-4304-96b9-8af00a6f27c0",
+      "status": "prorrogado",
+      "resumo": "Minicurso Elaboração e Gestão de Projetos Culturais · Radar de Editais Radar de Editais Editais Abertos Um mapa dos editais culturais no Brasil e no mundo.",
+      "link_inscricao": "https://portaldaproducaocultural.com.br/editais/7bae1241-bf88-4b4b-b376-38c7dcac0dcf",
+      "link_edital": "https://portaldaproducaocultural.com.br/editais/7bae1241-bf88-4b4b-b376-38c7dcac0dcf",
       "observacoes": "Lido de Portal da Produção Cultural — Radar de Editais em 2026-11-21 pelo buscador.",
       "imagem": "https://storage.googleapis.com/gpt-engineer-file-uploads/8NprHyN1PFdfKJxm715li33VEmy2/social-images/social-1783549103684-producao-cultural-mock.webp",
       "imagem_verificada_em": "2026-12-05T08:40:07Z",
@@ -15551,8 +15638,8 @@
       "source_url": "https://portaldaproducaocultural.com.br/editais/76048896-16f4-4ba6-902f-a3919ae07b4e",
       "fontes_secundarias": [],
       "captured_at": "2026-11-21T08:14:25Z",
-      "updated_at": "2026-12-15T06:06:24Z",
-      "prioridade": 0,
+      "updated_at": "2026-12-19T08:35:19Z",
+      "prioridade": 35,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -15697,6 +15784,34 @@
           "antes": "prorrogado",
           "depois": "encerrado",
           "motivo": "prazo vencido"
+        },
+        {
+          "em": "2026-12-19T08:35:19Z",
+          "campo": "data_limite",
+          "antes": "2026-12-14",
+          "depois": "2026-12-19",
+          "motivo": "prorrogado"
+        },
+        {
+          "em": "2026-12-19T08:35:19Z",
+          "campo": "prazo_texto",
+          "antes": "Inscrições até 14/12/2026 Mais Informações Música Sesc Edital de Seleção FERAIZ 2027 Inscr",
+          "depois": "Inscrições até 19/12/2026 Mais Informações Chamada Aberta para Edição jan-mar 2027 da Revi",
+          "motivo": null
+        },
+        {
+          "em": "2026-12-19T08:35:19Z",
+          "campo": "link_inscricao",
+          "antes": "https://portaldaproducaocultural.com.br/editais/c55f12eb-9200-4304-96b9-8af00a6f27c0",
+          "depois": "https://portaldaproducaocultural.com.br/editais/7bae1241-bf88-4b4b-b376-38c7dcac0dcf",
+          "motivo": null
+        },
+        {
+          "em": "2026-12-19T08:35:19Z",
+          "campo": "status",
+          "antes": "encerrado",
+          "depois": "prorrogado",
+          "motivo": null
         }
       ],
       "aliases": [],
@@ -15786,6 +15901,85 @@
           "motivo": "prazo vencido"
         }
       ],
+      "aliases": [],
+      "revisao_pendente": false
+    },
+    {
+      "id": "https-portaldaproducaocultural-com-br-editais-b5e58ad3-ede5-3e34a4",
+      "titulo": "Chamada Aberta para Edição jan-mar 2027 da Revista te vejo nas entrelinhas Abertas submissões para a próxima edição da revista. Literatura Nacional",
+      "orgao": "Portal da Produção Cultural — Radar de Editais",
+      "vertical": "fomento",
+      "idiomas": [
+        "pt"
+      ],
+      "pais_organizador": "BR",
+      "elegivel_brasileiros": null,
+      "formato": null,
+      "taxa_inscricao": null,
+      "taxa_moeda": null,
+      "cobre": [],
+      "moeda": null,
+      "valor_original": null,
+      "valor_brl_estimado": null,
+      "cotacao_data": null,
+      "modalidade": null,
+      "formato_academico": null,
+      "periodico": null,
+      "evento": null,
+      "issn": null,
+      "qualis": null,
+      "indexadores": [],
+      "apc": null,
+      "apc_moeda": null,
+      "data_resumo": null,
+      "data_texto_completo": null,
+      "data_evento": null,
+      "tema_dossie": null,
+      "organizadores": [],
+      "link_normas": null,
+      "tipo_apoio": null,
+      "mecanismo": [],
+      "leis_estaduais": [],
+      "exige_projeto_aprovado": null,
+      "abrangencia": "nacional",
+      "ufs": [],
+      "cidades": [],
+      "areas": [],
+      "publico_prioritario": [],
+      "proponente": [],
+      "valor_por_projeto_min": null,
+      "valor_por_projeto_max": null,
+      "valor_total": null,
+      "valor_texto": null,
+      "prazo_texto": "Inscrições até 19/12/2026 Mais Informações Chamada Aberta para Edição jan-mar 2027 da Revi",
+      "data_limite": "2026-12-19",
+      "fluxo_continuo": false,
+      "data_abertura": null,
+      "status": "aberto",
+      "resumo": "Chamada Aberta para Edição jan-mar 2027 da Revista te vejo nas entrelinhas · Radar de Editais Radar de Editais Editais Abertos Um mapa dos editais culturais no Brasil e no mundo.",
+      "link_inscricao": "https://portaldaproducaocultural.com.br/editais/b5e58ad3-ede5-4b2b-8816-570b8c98e300",
+      "link_edital": "https://portaldaproducaocultural.com.br/editais/b5e58ad3-ede5-4b2b-8816-570b8c98e300",
+      "observacoes": "Lido de Portal da Produção Cultural — Radar de Editais em 2026-12-19 pelo buscador.",
+      "imagem": "https://mapa.cultura.gov.br/files/opportunity/13412/file/11468900/no-5-chamada-7226583daa4082eabd9739947c5e1696.png",
+      "imagem_verificada_em": "2026-12-19T08:35:19Z",
+      "fonte": "portal-da-producao-cultural-radar-de-editais",
+      "source_url": "https://portaldaproducaocultural.com.br/editais/b5e58ad3-ede5-4b2b-8816-570b8c98e300",
+      "fontes_secundarias": [],
+      "captured_at": "2026-12-19T08:17:25Z",
+      "updated_at": "2026-12-19T08:17:25Z",
+      "prioridade": 35,
+      "curadoria": {
+        "oculto": false,
+        "destaque": false,
+        "tags": [],
+        "nota": null
+      },
+      "marcadores": [
+        "coleta:pagina",
+        "fonte:portal-da-producao-cultural-radar-de-editais"
+      ],
+      "valores_coletados": {},
+      "historico": [],
       "aliases": [],
       "revisao_pendente": false
     },
@@ -15995,6 +16189,85 @@
           "motivo": "prazo vencido"
         }
       ],
+      "aliases": [],
+      "revisao_pendente": false
+    },
+    {
+      "id": "https-portaldaproducaocultural-com-br-editais-dfe722a9-127e-a09e5f",
+      "titulo": "Malta Dance Film Festival Malta Dance Film Festival 2026/27 – chamada de dança-filme até 13 min Dança-filme de até 13 min; inscrição pelo FilmFreeway, com taxa; sem prêmio em dinheiro. Dança Internaci",
+      "orgao": "Portal da Produção Cultural — Radar de Editais",
+      "vertical": "fomento",
+      "idiomas": [
+        "pt"
+      ],
+      "pais_organizador": "BR",
+      "elegivel_brasileiros": null,
+      "formato": null,
+      "taxa_inscricao": null,
+      "taxa_moeda": null,
+      "cobre": [],
+      "moeda": null,
+      "valor_original": null,
+      "valor_brl_estimado": null,
+      "cotacao_data": null,
+      "modalidade": null,
+      "formato_academico": null,
+      "periodico": null,
+      "evento": null,
+      "issn": null,
+      "qualis": null,
+      "indexadores": [],
+      "apc": null,
+      "apc_moeda": null,
+      "data_resumo": null,
+      "data_texto_completo": null,
+      "data_evento": null,
+      "tema_dossie": null,
+      "organizadores": [],
+      "link_normas": null,
+      "tipo_apoio": null,
+      "mecanismo": [],
+      "leis_estaduais": [],
+      "exige_projeto_aprovado": null,
+      "abrangencia": "nacional",
+      "ufs": [],
+      "cidades": [],
+      "areas": [],
+      "publico_prioritario": [],
+      "proponente": [],
+      "valor_por_projeto_min": null,
+      "valor_por_projeto_max": null,
+      "valor_total": null,
+      "valor_texto": null,
+      "prazo_texto": "Inscrições até 19/12/2026 Mais Informações Chamada Aberta para Edição jan-mar 2027 da Revi",
+      "data_limite": "2026-12-19",
+      "fluxo_continuo": false,
+      "data_abertura": null,
+      "status": "aberto",
+      "resumo": "Malta Dance Film Festival 2026/27 – chamada de dança-filme até 13 min · Radar de Editais Radar de Editais Editais Abertos Um mapa dos editais culturais no Brasil e no mundo.",
+      "link_inscricao": "https://portaldaproducaocultural.com.br/editais/dfe722a9-127e-4e60-b334-3943f3c25a70",
+      "link_edital": "https://portaldaproducaocultural.com.br/editais/dfe722a9-127e-4e60-b334-3943f3c25a70",
+      "observacoes": "Lido de Portal da Produção Cultural — Radar de Editais em 2026-12-19 pelo buscador.",
+      "imagem": "https://storage.googleapis.com/gpt-engineer-file-uploads/8NprHyN1PFdfKJxm715li33VEmy2/social-images/social-1783549103684-producao-cultural-mock.webp",
+      "imagem_verificada_em": "2026-12-19T08:35:19Z",
+      "fonte": "portal-da-producao-cultural-radar-de-editais",
+      "source_url": "https://portaldaproducaocultural.com.br/editais/dfe722a9-127e-4e60-b334-3943f3c25a70",
+      "fontes_secundarias": [],
+      "captured_at": "2026-12-19T08:17:25Z",
+      "updated_at": "2026-12-19T08:17:25Z",
+      "prioridade": 35,
+      "curadoria": {
+        "oculto": false,
+        "destaque": false,
+        "tags": [],
+        "nota": null
+      },
+      "marcadores": [
+        "coleta:pagina",
+        "fonte:portal-da-producao-cultural-radar-de-editais"
+      ],
+      "valores_coletados": {},
+      "historico": [],
       "aliases": [],
       "revisao_pendente": false
     },
@@ -18356,7 +18629,7 @@
       "data_limite": "2026-12-18",
       "fluxo_continuo": false,
       "data_abertura": null,
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "Ayudas y subvenciones de Patrimonio cultural | Ministerio de Cultura Ud está aquí: Inicio Servicios a la ciudadanía Catálogo de trámites y servicios Becas, ayudas y subvenciones Ayudas y subvenciones Ayudas y subvenciones de Patrimonio cultural Cerrar Ayudas y subvenciones de Patrimonio cultural Ayudas, en régimen de concurrencia competitiva, para proyectos de salvaguarda del Patrimonio Cultural Inmaterial.",
       "link_inscricao": "https://www.cultura.gob.es/servicios-a-la-ciudadania/catalogo/becas-ayudas-y-subvenciones/ayudas-y-subvenciones/patrimonio.html",
       "link_edital": "https://www.cultura.gob.es/servicios-a-la-ciudadania/catalogo/becas-ayudas-y-subvenciones/ayudas-y-subvenciones/patrimonio.html",
@@ -18367,8 +18640,8 @@
       "source_url": "https://www.cultura.gob.es/servicios-a-la-ciudadania/catalogo/becas-ayudas-y-subvenciones/ayudas-y-subvenciones/patrimonio.html",
       "fontes_secundarias": [],
       "captured_at": "2026-12-09T08:17:50Z",
-      "updated_at": "2026-12-09T08:17:50Z",
-      "prioridade": 10,
+      "updated_at": "2026-12-19T08:35:19Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -18380,7 +18653,15 @@
         "fonte:ministerio-de-cultura-ayudas-y-subvenciones"
       ],
       "valores_coletados": {},
-      "historico": [],
+      "historico": [
+        {
+          "em": "2026-12-19T08:35:19Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
+        }
+      ],
       "aliases": [],
       "revisao_pendente": false
     },
@@ -19672,7 +19953,7 @@
       "data_limite": "2026-12-18",
       "fluxo_continuo": false,
       "data_abertura": null,
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "FCC - Fundação Catarinense de Cultura - Inscrições para o Programa de Incentivo à Cultura são prorrogadas Pesquisar...",
       "link_inscricao": "https://www.cultura.sc.gov.br/noticias/26722-inscricoes-para-o-programa-de-incentivo-a-cultura-sao-prorrogadas",
       "link_edital": "https://www.cultura.sc.gov.br/noticias/26722-inscricoes-para-o-programa-de-incentivo-a-cultura-sao-prorrogadas",
@@ -19683,8 +19964,8 @@
       "source_url": "https://www.cultura.sc.gov.br/noticias/26722-inscricoes-para-o-programa-de-incentivo-a-cultura-sao-prorrogadas",
       "fontes_secundarias": [],
       "captured_at": "2026-12-18T08:15:25Z",
-      "updated_at": "2026-12-18T08:15:25Z",
-      "prioridade": 10,
+      "updated_at": "2026-12-19T08:35:19Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -19696,7 +19977,15 @@
         "fonte:fundacao-catarinense-de-cultura"
       ],
       "valores_coletados": {},
-      "historico": [],
+      "historico": [
+        {
+          "em": "2026-12-19T08:35:19Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
+        }
+      ],
       "aliases": [],
       "revisao_pendente": false
     },
@@ -20342,7 +20631,7 @@
       "link_edital": "https://www.dom.salvador.ba.gov.br/diario/7232",
       "observacoes": "Lido de Diário Oficial do Município de Salvador em 2026-12-04 pelo buscador.",
       "imagem": "https://dom.salvador.ba.gov.br/images/Logo-Diario-oficial-azul.png",
-      "imagem_verificada_em": "2026-12-04T17:53:27Z",
+      "imagem_verificada_em": "2026-12-19T08:35:19Z",
       "fonte": "diario-oficial-do-municipio-de-salvador",
       "source_url": "https://www.dom.salvador.ba.gov.br/diario/7232",
       "fontes_secundarias": [],
@@ -26955,7 +27244,7 @@
       "source_url": "https://on-the-move.org/news/invisible-cartographies-2027-residency-neurodivergence-and-sensory-experience-space-serbia",
       "fontes_secundarias": [],
       "captured_at": "2026-12-17T08:13:46Z",
-      "updated_at": "2026-12-18T15:29:13Z",
+      "updated_at": "2026-12-19T08:17:09Z",
       "prioridade": 35,
       "curadoria": {
         "oculto": false,
@@ -28033,7 +28322,7 @@
       "data_limite": "2026-12-18",
       "fluxo_continuo": false,
       "data_abertura": "2026-11-27",
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "Mohamed bin Zayed University of Artificial Intelligence (MBZUAI) invites professional artists and artist teams worldwide to submit their qualifications for a major, site-specific artwork – a suspended sculpture or installation – for the university’s campus in Abu Dhabi.",
       "link_inscricao": "https://mbzuai.ac.ae/campus-community/artworks-special-collections/open-call",
       "link_edital": "https://on-the-move.org/news/mbzuai-site-specific-artwork-commission-2027-uae",
@@ -28044,8 +28333,8 @@
       "source_url": "https://on-the-move.org/news/mbzuai-site-specific-artwork-commission-2027-uae",
       "fontes_secundarias": [],
       "captured_at": "2026-11-27T18:33:47Z",
-      "updated_at": "2026-12-02T08:14:34Z",
-      "prioridade": 40,
+      "updated_at": "2026-12-19T08:35:19Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -28056,7 +28345,15 @@
         "coleta:onthemove"
       ],
       "valores_coletados": {},
-      "historico": [],
+      "historico": [
+        {
+          "em": "2026-12-19T08:35:19Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
+        }
+      ],
       "aliases": [],
       "revisao_pendente": false
     },
@@ -28754,7 +29051,7 @@
       "source_url": "https://periodicos.unemat.br/recs/pt_BR/announcement/view/84",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-18T15:28:51Z",
+      "updated_at": "2026-12-19T08:16:49Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -29183,7 +29480,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1033",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-18T15:28:51Z",
+      "updated_at": "2026-12-19T08:16:49Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -29280,7 +29577,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1066",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-18T15:28:51Z",
+      "updated_at": "2026-12-19T08:16:49Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -29465,7 +29762,7 @@
       "source_url": "https://on-the-move.org/news/olbrich-botanical-gardens-2027-gleam-light-based-installations-usa",
       "fontes_secundarias": [],
       "captured_at": "2026-12-16T19:12:36Z",
-      "updated_at": "2026-12-18T15:29:13Z",
+      "updated_at": "2026-12-19T08:17:09Z",
       "prioridade": 55,
       "curadoria": {
         "oculto": false,
@@ -29898,7 +30195,7 @@
       "source_url": "https://on-the-move.org/news/polaris-call-evaluators-remote",
       "fontes_secundarias": [],
       "captured_at": "2026-12-17T08:13:46Z",
-      "updated_at": "2026-12-18T15:29:13Z",
+      "updated_at": "2026-12-19T08:17:09Z",
       "prioridade": 30,
       "curadoria": {
         "oculto": false,
@@ -30409,7 +30706,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1056",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-18T15:28:51Z",
+      "updated_at": "2026-12-19T08:16:49Z",
       "prioridade": 0,
       "curadoria": {
         "oculto": false,
@@ -30606,7 +30903,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1088",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-18T15:28:51Z",
+      "updated_at": "2026-12-19T08:16:49Z",
       "prioridade": 0,
       "curadoria": {
         "oculto": false,
@@ -30796,7 +31093,7 @@
       "source_url": "https://on-the-move.org/news/rencontres-audiovisuelles-video-mapping-awards-2027-france",
       "fontes_secundarias": [],
       "captured_at": "2026-12-15T05:50:55Z",
-      "updated_at": "2026-12-18T15:29:13Z",
+      "updated_at": "2026-12-19T08:17:09Z",
       "prioridade": 55,
       "curadoria": {
         "oculto": false,
@@ -32592,7 +32889,7 @@
       "source_url": "https://on-the-move.org/news/st-regis-veniceartelier-pop-installation-during-venice-architecture-biennale-2027-italy",
       "fontes_secundarias": [],
       "captured_at": "2026-12-15T05:50:55Z",
-      "updated_at": "2026-12-18T15:29:13Z",
+      "updated_at": "2026-12-19T08:17:09Z",
       "prioridade": 55,
       "curadoria": {
         "oculto": false,
@@ -32868,7 +33165,7 @@
       "source_url": "https://periodicos.ufba.br/index.php/contemporaneaposcom/announcement/view/1019",
       "fontes_secundarias": [],
       "captured_at": "2026-11-13T16:50:27Z",
-      "updated_at": "2026-12-18T15:28:51Z",
+      "updated_at": "2026-12-19T08:16:49Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -34139,7 +34436,7 @@
       "source_url": "https://on-the-move.org/news/yves-klein-foundation-research-grant-2027-switzerland",
       "fontes_secundarias": [],
       "captured_at": "2026-12-16T19:12:36Z",
-      "updated_at": "2026-12-18T15:29:13Z",
+      "updated_at": "2026-12-19T08:17:09Z",
       "prioridade": 0,
       "curadoria": {
         "oculto": false,
