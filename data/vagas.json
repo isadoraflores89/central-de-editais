@@ -1,9 +1,65 @@
 {
- "atualizado_em": "2026-12-19",
+ "atualizado_em": "2026-12-20",
  "fonte": "busca diária na web (agente Claude)",
  "licenca": "CC BY 4.0",
- "total": 30,
+ "total": 31,
  "itens": [
+  {
+   "titulo": "Supervisor(a) de Conservação",
+   "organizacao": "MASP — Museu de Arte de São Paulo",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "remoto": false,
+   "area": "museus",
+   "regime": "clt",
+   "prazo": "",
+   "salario": "",
+   "resumo": "MASP abriu vaga CLT para supervisão de conservação, exigindo pós-graduação em conservação-restauro de bens culturais móveis com especialização em pintura.",
+   "link": "https://masp.org.br/sobre/trabalhe-conosco",
+   "visto_em": "2026-12-20"
+  },
+  {
+   "titulo": "Assistente de Captação – Relações Institucionais",
+   "organizacao": "Pinacoteca de São Paulo (APAC)",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "remoto": false,
+   "area": "gestao_cultural",
+   "regime": "clt",
+   "prazo": "",
+   "salario": "",
+   "resumo": "Vaga para apoiar a captação de recursos e as relações institucionais da Pinacoteca de São Paulo, divulgada pela newsletter Trabalhe na Cultura.",
+   "link": "https://trabalhenacultura.substack.com/p/vaga-para-assistente-de-captacao",
+   "visto_em": "2026-12-20"
+  },
+  {
+   "titulo": "Estágio em Mediação Cultural",
+   "organizacao": "Itaú Cultural",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "remoto": false,
+   "area": "educacao",
+   "regime": "estagio",
+   "prazo": "",
+   "salario": "",
+   "resumo": "Estágio em mediação cultural no Itaú Cultural, atuando na recepção e mediação de público nos programas educativos da instituição.",
+   "link": "https://trabalhenacultura.substack.com/p/vaga-para-estagio-em-mediacao-cultural-8fa",
+   "visto_em": "2026-12-20"
+  },
+  {
+   "titulo": "Estágio em Produção de Exposições",
+   "organizacao": "Itaú Cultural",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "remoto": false,
+   "area": "producao",
+   "regime": "estagio",
+   "prazo": "",
+   "salario": "",
+   "resumo": "Estágio em produção de exposições no Itaú Cultural, apoiando a montagem e a operação das mostras da instituição.",
+   "link": "https://trabalhenacultura.substack.com/p/vaga-para-estagio-em-producao-de-69a",
+   "visto_em": "2026-12-20"
+  },
   {
    "titulo": "Credenciamento de pareceristas e habilitadores (PNAB e Profice)",
    "organizacao": "Secretaria de Estado da Cultura do Paraná",
@@ -229,20 +285,6 @@
    "visto_em": "2026-12-11"
   },
   {
-   "titulo": "Social Media",
-   "organizacao": "Instituto BR Cultural",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "remoto": false,
-   "area": "comunicacao",
-   "regime": "clt",
-   "prazo": "",
-   "salario": "",
-   "resumo": "Vaga para gestão de redes sociais e conteúdo digital do Instituto BR Cultural, organização de educação e cultura.",
-   "link": "https://www.idealist.org/pt/ong-emprego/0dbd2fccc1514bebbe190ed339f6d041-social-media-instituto-br-cultural-sao-paulo",
-   "visto_em": "2026-12-11"
-  },
-  {
    "titulo": "Analista de Comunicação Júnior",
    "organizacao": "Museu das Favelas (IDG)",
    "cidade": "São Paulo",
@@ -369,20 +411,6 @@
    "visto_em": "2026-12-07"
   },
   {
-   "titulo": "Processo Seletivo para Cadastro Reserva — Complexo Cultural Vila das Artes",
-   "organizacao": "Instituto Cultural Iracema",
-   "cidade": "Fortaleza",
-   "uf": "CE",
-   "remoto": false,
-   "area": "gestao_cultural",
-   "regime": "outro",
-   "prazo": "",
-   "salario": "",
-   "resumo": "Seleção para cadastro de reserva de profissionais para atuar no Complexo Cultural Vila das Artes, gerido pelo Instituto Cultural Iracema em Fortaleza.",
-   "link": "https://artvsm.substack.com/p/vagas-de-trabalho-masp-feevale-and",
-   "visto_em": "2026-12-07"
-  },
-  {
    "titulo": "Gestor(a) de Projetos Sênior — Pacto pela Alfabetização",
    "organizacao": "Instituto Raiar",
    "cidade": "Belo Horizonte",
@@ -409,20 +437,6 @@
    "resumo": "Chamamento público em fluxo contínuo para credenciar pessoas físicas e MEIs como pareceristas de avaliação técnica e de mérito cultural em Sergipe.",
    "link": "https://www.se.gov.br/anexos/uploads/download/filename_novo/15641/6f9b65c85a99265cfc900fb4bd4f97db.pdf",
    "visto_em": "2026-12-06"
-  },
-  {
-   "titulo": "Analista Cultural",
-   "organizacao": "Cartier Comunicação Corporativa (via agência Trabalha Brasil)",
-   "cidade": "Salvador",
-   "uf": "BA",
-   "remoto": true,
-   "area": "comunicacao",
-   "regime": "clt",
-   "prazo": "",
-   "salario": "R$ 1.900,00",
-   "resumo": "Vaga de analista cultural em regime home office para empresa de comunicação corporativa, anunciada em Salvador.",
-   "link": "https://br.linkedin.com/jobs/view/vaga-de-emprego-para-analista-cultural-na-empresa-cartier-comunicacao-corporativa-em-salvador-ba-at-trabalha-brasil-3530967701",
-   "visto_em": "2026-12-05"
   }
  ]
 }
