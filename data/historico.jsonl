@@ -316,3 +316,15 @@
 {"id": "https-portaldaproducaocultural-com-br-editais-b5e58ad3-ede5-3e34a4", "em": "2026-12-20T08:31:31Z", "campo": "status", "antes": "aberto", "depois": "encerrado", "motivo": "prazo vencido"}
 {"id": "https-portaldaproducaocultural-com-br-editais-dfe722a9-127e-a09e5f", "em": "2026-12-20T08:31:31Z", "campo": "status", "antes": "aberto", "depois": "encerrado", "motivo": "prazo vencido"}
 {"id": "https-produtos-prosas-com-br-editais-edital-edital-id-19865-e7ac72", "em": "2026-12-20T08:31:31Z", "campo": "link_inscricao", "antes": "https://mapacultural.secult.ce.gov.br/oportunidade/8618", "depois": "https://produtos.prosas.com.br/editais/edital?edital_id=20408", "motivo": null}
+{"id": "aoyfcentre-de-la-photographie-geneve-7th-aoyf-human-rights-7efe82", "em": "2026-12-21T08:34:15Z", "campo": "status", "antes": "aberto", "depois": "encerrado", "motivo": "prazo vencido"}
+{"id": "https-produtos-prosas-com-br-editais-edital-edital-id-19865-e7ac72", "em": "2026-12-21T08:34:15Z", "campo": "data_limite", "antes": "2026-12-30", "depois": "2026-12-31", "motivo": "prorrogado"}
+{"id": "https-produtos-prosas-com-br-editais-edital-edital-id-19865-e7ac72", "em": "2026-12-21T08:34:15Z", "campo": "prazo_texto", "antes": "Inscrições abertas de 10/12/2026 a 30/12/2026 às 23:59 Para se inscrever é preciso ter uma", "depois": "inscrições até o dia 31 de dezembro de 2026", "motivo": null}
+{"id": "https-produtos-prosas-com-br-editais-edital-edital-id-19865-e7ac72", "em": "2026-12-21T08:34:15Z", "campo": "link_inscricao", "antes": "https://produtos.prosas.com.br/editais/edital?edital_id=20408", "depois": "https://produtos.prosas.com.br/editais/edital?edital_id=17439", "motivo": null}
+{"id": "https-www-dom-salvador-ba-gov-br-diario-7129-db8e01", "em": "2026-12-21T08:34:15Z", "campo": "status", "antes": "aberto", "depois": "encerrado", "motivo": "prazo vencido"}
+{"id": "https-www-dom-salvador-ba-gov-br-diario-7145-c9fb7c", "em": "2026-12-21T08:34:15Z", "campo": "status", "antes": "aberto", "depois": "encerrado", "motivo": "prazo vencido"}
+{"id": "https-www-dom-salvador-ba-gov-br-diario-7148-4fc281", "em": "2026-12-21T08:34:15Z", "campo": "status", "antes": "aberto", "depois": "encerrado", "motivo": "prazo vencido"}
+{"id": "https-www-dom-salvador-ba-gov-br-diario-7232-c398de", "em": "2026-12-21T08:34:15Z", "campo": "status", "antes": "aberto", "depois": "encerrado", "motivo": "prazo vencido"}
+{"id": "https-www-dom-salvador-ba-gov-br-diario-7241-035b86", "em": "2026-12-21T08:34:15Z", "campo": "status", "antes": "aberto", "depois": "encerrado", "motivo": "prazo vencido"}
+{"id": "https-www-dom-salvador-ba-gov-br-diario-7243-89a23b", "em": "2026-12-21T08:34:15Z", "campo": "status", "antes": "aberto", "depois": "encerrado", "motivo": "prazo vencido"}
+{"id": "https-www-dom-salvador-ba-gov-br-diario-7267-6355ff", "em": "2026-12-21T08:34:15Z", "campo": "status", "antes": "aberto", "depois": "encerrado", "motivo": "prazo vencido"}
+{"id": "villa-karo-peer-mentoring-music-and-visual-art-benin-424d69", "em": "2026-12-21T08:34:15Z", "campo": "status", "antes": "aberto", "depois": "encerrado", "motivo": "prazo vencido"}
