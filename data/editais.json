@@ -2,7 +2,7 @@
   "schema": 2,
   "licenca": "CC-BY-4.0",
   "atribuicao": "Central de Editais — Flores Educação e Cultura e Ponto de Cultura Lab Garra. Dados sob CC-BY 4.0; cite também a fonte original de cada registro (campo source_url).",
-  "total": 396,
+  "total": 397,
   "editais": [
     {
       "id": "2-premio-pretas-potencias-instituto-feira-preta-5cb0d7",
@@ -822,7 +822,7 @@
       "source_url": "https://on-the-move.org/news/aoyfcentre-de-la-photographie-geneve-7th-aoyf-human-rights-photography-prize-switzerland",
       "fontes_secundarias": [],
       "captured_at": "2026-12-16T19:12:36Z",
-      "updated_at": "2026-12-21T18:26:18Z",
+      "updated_at": "2026-12-22T16:18:20Z",
       "prioridade": 0,
       "curadoria": {
         "oculto": false,
@@ -1937,7 +1937,7 @@
       "source_url": "https://on-the-move.org/news/british-councilvilla-karo-design-climate-2027-residency-uk-and-west-african-based-designers",
       "fontes_secundarias": [],
       "captured_at": "2026-12-18T08:15:08Z",
-      "updated_at": "2026-12-21T18:26:18Z",
+      "updated_at": "2026-12-22T16:18:20Z",
       "prioridade": 90,
       "curadoria": {
         "oculto": false,
@@ -2565,7 +2565,7 @@
       "source_url": "https://seer.ufrgs.br/index.php/horizontesantropologicos/announcement/view/2127",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-21T18:21:18Z",
+      "updated_at": "2026-12-22T16:18:01Z",
       "prioridade": 10,
       "curadoria": {
         "oculto": false,
@@ -2647,7 +2647,7 @@
       "source_url": "https://seer.ufrgs.br/index.php/horizontesantropologicos/announcement/view/2234",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-21T18:21:18Z",
+      "updated_at": "2026-12-22T16:18:01Z",
       "prioridade": 0,
       "curadoria": {
         "oculto": false,
@@ -2821,7 +2821,7 @@
       "source_url": "https://periodicos.ufba.br/index.php/pculturais/announcement/view/972",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-20T14:56:47Z",
+      "updated_at": "2026-12-22T16:18:01Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -3747,7 +3747,7 @@
       "source_url": "https://revistas.usp.br/extraprensa/pt_BR/announcement/view/2105",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-22T08:13:45Z",
+      "updated_at": "2026-12-22T16:18:01Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -3829,7 +3829,7 @@
       "source_url": "https://revistas.usp.br/extraprensa/pt_BR/announcement/view/2088",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-22T08:13:45Z",
+      "updated_at": "2026-12-22T16:18:01Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -3912,7 +3912,7 @@
       "source_url": "https://periodicos.ufba.br/index.php/contemporaneaposcom/announcement/view/995",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-20T14:56:47Z",
+      "updated_at": "2026-12-22T16:18:01Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -4924,7 +4924,7 @@
       "source_url": "https://on-the-move.org/news/eu-com-e-call-participatory-art-projects-germany-france-italy",
       "fontes_secundarias": [],
       "captured_at": "2026-12-21T08:19:01Z",
-      "updated_at": "2026-12-21T18:26:18Z",
+      "updated_at": "2026-12-22T16:18:20Z",
       "prioridade": 55,
       "curadoria": {
         "oculto": false,
@@ -5188,7 +5188,7 @@
       "source_url": "https://on-the-move.org/news/european-alliance-academies-recreate-europe-residencies-2027-recovery-war-and-aggression",
       "fontes_secundarias": [],
       "captured_at": "2026-12-16T19:12:36Z",
-      "updated_at": "2026-12-21T18:26:18Z",
+      "updated_at": "2026-12-22T16:18:20Z",
       "prioridade": 55,
       "curadoria": {
         "oculto": false,
@@ -7296,7 +7296,7 @@
       "source_url": "https://on-the-move.org/news/greenbeat-nexus-supporting-green-transition-european-music-sector-open-call-1",
       "fontes_secundarias": [],
       "captured_at": "2026-12-16T19:12:36Z",
-      "updated_at": "2026-12-21T18:26:18Z",
+      "updated_at": "2026-12-22T16:18:20Z",
       "prioridade": 20,
       "curadoria": {
         "oculto": false,
@@ -17630,8 +17630,8 @@
       "data_abertura": null,
       "status": "prorrogado",
       "resumo": "Prosas | Entre para a conversa Menu {{'editais' | translate}} {{ 'esqueceu-senha.possui-perfil' | translate }}?",
-      "link_inscricao": "https://produtos.prosas.com.br/editais/edital?edital_id=17526",
-      "link_edital": "https://produtos.prosas.com.br/editais/edital?edital_id=17526",
+      "link_inscricao": "https://produtos.prosas.com.br/editais/edital?edital_id=17322",
+      "link_edital": "https://produtos.prosas.com.br/editais/edital?edital_id=17322",
       "observacoes": "Lido de LabEC — Oportunidades em 2026-11-19 pelo buscador. Sem prazo confirmado: confira na fonte e aprove com campos.data_limite.",
       "imagem": "https://mapacultural.secult.ce.gov.br/assets/img/share-ca-3154003589-1789578174.png",
       "imagem_verificada_em": "2026-12-18T15:43:39Z",
@@ -17639,7 +17639,7 @@
       "source_url": "https://produtos.prosas.com.br/editais/edital?edital_id=19865",
       "fontes_secundarias": [],
       "captured_at": "2026-11-19T20:35:47Z",
-      "updated_at": "2026-12-21T18:43:22Z",
+      "updated_at": "2026-12-22T16:33:59Z",
       "prioridade": 45,
       "curadoria": {
         "oculto": false,
@@ -18457,6 +18457,13 @@
           "campo": "link_inscricao",
           "antes": "https://produtos.prosas.com.br/editais/edital?edital_id=17439",
           "depois": "https://produtos.prosas.com.br/editais/edital?edital_id=17526",
+          "motivo": null
+        },
+        {
+          "em": "2026-12-22T16:33:59Z",
+          "campo": "link_inscricao",
+          "antes": "https://produtos.prosas.com.br/editais/edital?edital_id=17526",
+          "depois": "https://produtos.prosas.com.br/editais/edital?edital_id=17322",
           "motivo": null
         }
       ],
@@ -28095,7 +28102,7 @@
       "source_url": "https://on-the-move.org/news/invisible-cartographies-2027-residency-neurodivergence-and-sensory-experience-space-serbia",
       "fontes_secundarias": [],
       "captured_at": "2026-12-17T08:13:46Z",
-      "updated_at": "2026-12-21T18:26:18Z",
+      "updated_at": "2026-12-22T16:18:20Z",
       "prioridade": 35,
       "curadoria": {
         "oculto": false,
@@ -28183,6 +28190,92 @@
       "captured_at": "2026-11-30T08:16:05Z",
       "updated_at": "2026-12-03T08:15:03Z",
       "prioridade": 55,
+      "curadoria": {
+        "oculto": false,
+        "destaque": false,
+        "tags": [],
+        "nota": null
+      },
+      "marcadores": [
+        "coleta:onthemove"
+      ],
+      "valores_coletados": {},
+      "historico": [],
+      "aliases": [],
+      "revisao_pendente": false
+    },
+    {
+      "id": "kucku-residence-2027-kucku-sapiens-finland-f3e334",
+      "titulo": "Kucku Residence 2027 on ‘Kucku Sapiens’ (Finland)",
+      "orgao": null,
+      "vertical": "open_call",
+      "idiomas": [
+        "en"
+      ],
+      "pais_organizador": "FI",
+      "elegivel_brasileiros": null,
+      "formato": "residencia",
+      "taxa_inscricao": null,
+      "taxa_moeda": null,
+      "cobre": [
+        "passagem",
+        "hospedagem",
+        "honorario"
+      ],
+      "moeda": null,
+      "valor_original": null,
+      "valor_brl_estimado": null,
+      "cotacao_data": null,
+      "modalidade": null,
+      "formato_academico": null,
+      "periodico": null,
+      "evento": null,
+      "issn": null,
+      "qualis": null,
+      "indexadores": [],
+      "apc": null,
+      "apc_moeda": null,
+      "data_resumo": null,
+      "data_texto_completo": null,
+      "data_evento": null,
+      "tema_dossie": null,
+      "organizadores": [],
+      "link_normas": null,
+      "tipo_apoio": null,
+      "mecanismo": [],
+      "leis_estaduais": [],
+      "exige_projeto_aprovado": null,
+      "abrangencia": null,
+      "ufs": [],
+      "cidades": [
+        "Finland"
+      ],
+      "areas": [
+        "multi"
+      ],
+      "publico_prioritario": [],
+      "proponente": [],
+      "valor_por_projeto_min": null,
+      "valor_por_projeto_max": null,
+      "valor_total": null,
+      "valor_texto": null,
+      "prazo_texto": null,
+      "data_limite": "2027-01-11",
+      "fluxo_continuo": false,
+      "data_abertura": "2026-12-22",
+      "status": "aberto",
+      "resumo": "Kucku Residence invites artists from different artistic disciplines to stay and work in Loviisa, Finland.",
+      "link_inscricao": "https://kucku.fi/english/kucku-residence-open-call-2027-2028/",
+      "link_edital": "https://on-the-move.org/news/kucku-residence-2027-kucku-sapiens-finland",
+      "observacoes": null,
+      "imagem": "https://on-the-move.org/sites/default/files/news/2026-12/kucku26-11-26.jpg",
+      "imagem_verificada_em": "2026-12-22T16:34:00Z",
+      "fonte": "onthemove",
+      "source_url": "https://on-the-move.org/news/kucku-residence-2027-kucku-sapiens-finland",
+      "fontes_secundarias": [],
+      "captured_at": "2026-12-22T16:18:20Z",
+      "updated_at": "2026-12-22T16:18:20Z",
+      "prioridade": 45,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -29902,7 +29995,7 @@
       "source_url": "https://periodicos.unemat.br/recs/pt_BR/announcement/view/84",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-22T08:13:45Z",
+      "updated_at": "2026-12-22T16:18:01Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -30331,7 +30424,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1033",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-21T18:21:18Z",
+      "updated_at": "2026-12-22T16:18:01Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -30428,7 +30521,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1066",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-21T18:21:18Z",
+      "updated_at": "2026-12-22T16:18:01Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -30613,7 +30706,7 @@
       "source_url": "https://on-the-move.org/news/olbrich-botanical-gardens-2027-gleam-light-based-installations-usa",
       "fontes_secundarias": [],
       "captured_at": "2026-12-16T19:12:36Z",
-      "updated_at": "2026-12-21T18:26:18Z",
+      "updated_at": "2026-12-22T16:18:20Z",
       "prioridade": 55,
       "curadoria": {
         "oculto": false,
@@ -31046,7 +31139,7 @@
       "source_url": "https://on-the-move.org/news/polaris-call-evaluators-remote",
       "fontes_secundarias": [],
       "captured_at": "2026-12-17T08:13:46Z",
-      "updated_at": "2026-12-21T18:26:18Z",
+      "updated_at": "2026-12-22T16:18:20Z",
       "prioridade": 30,
       "curadoria": {
         "oculto": false,
@@ -31557,7 +31650,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1056",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-21T18:21:18Z",
+      "updated_at": "2026-12-22T16:18:01Z",
       "prioridade": 0,
       "curadoria": {
         "oculto": false,
@@ -31754,7 +31847,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1088",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-21T18:21:18Z",
+      "updated_at": "2026-12-22T16:18:01Z",
       "prioridade": 0,
       "curadoria": {
         "oculto": false,
@@ -33740,7 +33833,7 @@
       "source_url": "https://on-the-move.org/news/st-regis-veniceartelier-pop-installation-during-venice-architecture-biennale-2027-italy",
       "fontes_secundarias": [],
       "captured_at": "2026-12-15T05:50:55Z",
-      "updated_at": "2026-12-21T18:26:18Z",
+      "updated_at": "2026-12-22T16:18:20Z",
       "prioridade": 55,
       "curadoria": {
         "oculto": false,
@@ -34016,7 +34109,7 @@
       "source_url": "https://periodicos.ufba.br/index.php/contemporaneaposcom/announcement/view/1019",
       "fontes_secundarias": [],
       "captured_at": "2026-11-13T16:50:27Z",
-      "updated_at": "2026-12-20T14:56:47Z",
+      "updated_at": "2026-12-22T16:18:01Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
