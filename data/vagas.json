@@ -1,9 +1,23 @@
 {
- "atualizado_em": "2026-12-21",
+ "atualizado_em": "2026-12-22",
  "fonte": "busca diária na web (agente Claude)",
  "licenca": "CC BY 4.0",
- "total": 31,
+ "total": 32,
  "itens": [
+  {
+   "titulo": "Pessoa Coordenadora da Escola de Conteúdo, Design e Artes Visuais",
+   "organizacao": "Instituto de Desenvolvimento e Gestão (IDG)",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "remoto": false,
+   "area": "formacao",
+   "regime": "clt",
+   "prazo": "",
+   "salario": "",
+   "resumo": "IDG busca coordenador(a) para a escola de conteúdo, design e artes visuais de um programa de capacitação cultural em São Paulo.",
+   "link": "https://www.idealist.org/en/job/62273a176baf4a6aaf1ce59aad9e9d3c-pessoa-coordenadora-da-escola-de-conteudo-design-e-artes-visuais-instituto-de-desenvolvimento-e-gestao-sao-paulo",
+   "visto_em": "2026-12-22"
+  },
   {
    "titulo": "Supervisor(a) de Conservação",
    "organizacao": "MASP — Museu de Arte de São Paulo",
