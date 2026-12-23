@@ -2,7 +2,7 @@
   "schema": 2,
   "licenca": "CC-BY-4.0",
   "atribuicao": "Central de Editais — Flores Educação e Cultura e Ponto de Cultura Lab Garra. Dados sob CC-BY 4.0; cite também a fonte original de cada registro (campo source_url).",
-  "total": 397,
+  "total": 400,
   "editais": [
     {
       "id": "2-premio-pretas-potencias-instituto-feira-preta-5cb0d7",
@@ -1937,7 +1937,7 @@
       "source_url": "https://on-the-move.org/news/british-councilvilla-karo-design-climate-2027-residency-uk-and-west-african-based-designers",
       "fontes_secundarias": [],
       "captured_at": "2026-12-18T08:15:08Z",
-      "updated_at": "2026-12-22T16:18:20Z",
+      "updated_at": "2026-12-23T08:14:21Z",
       "prioridade": 90,
       "curadoria": {
         "oculto": false,
@@ -2565,7 +2565,7 @@
       "source_url": "https://seer.ufrgs.br/index.php/horizontesantropologicos/announcement/view/2127",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-22T16:18:01Z",
+      "updated_at": "2026-12-23T08:13:57Z",
       "prioridade": 10,
       "curadoria": {
         "oculto": false,
@@ -2647,7 +2647,7 @@
       "source_url": "https://seer.ufrgs.br/index.php/horizontesantropologicos/announcement/view/2234",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-22T16:18:01Z",
+      "updated_at": "2026-12-23T08:13:57Z",
       "prioridade": 0,
       "curadoria": {
         "oculto": false,
@@ -2821,7 +2821,7 @@
       "source_url": "https://periodicos.ufba.br/index.php/pculturais/announcement/view/972",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-22T16:18:01Z",
+      "updated_at": "2026-12-23T08:13:57Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -3747,7 +3747,7 @@
       "source_url": "https://revistas.usp.br/extraprensa/pt_BR/announcement/view/2105",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-22T16:18:01Z",
+      "updated_at": "2026-12-23T08:13:57Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -3829,7 +3829,7 @@
       "source_url": "https://revistas.usp.br/extraprensa/pt_BR/announcement/view/2088",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-22T16:18:01Z",
+      "updated_at": "2026-12-23T08:13:57Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -3912,7 +3912,7 @@
       "source_url": "https://periodicos.ufba.br/index.php/contemporaneaposcom/announcement/view/995",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-22T16:18:01Z",
+      "updated_at": "2026-12-23T08:13:57Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -4924,7 +4924,7 @@
       "source_url": "https://on-the-move.org/news/eu-com-e-call-participatory-art-projects-germany-france-italy",
       "fontes_secundarias": [],
       "captured_at": "2026-12-21T08:19:01Z",
-      "updated_at": "2026-12-22T16:18:20Z",
+      "updated_at": "2026-12-23T08:14:21Z",
       "prioridade": 55,
       "curadoria": {
         "oculto": false,
@@ -5188,7 +5188,7 @@
       "source_url": "https://on-the-move.org/news/european-alliance-academies-recreate-europe-residencies-2027-recovery-war-and-aggression",
       "fontes_secundarias": [],
       "captured_at": "2026-12-16T19:12:36Z",
-      "updated_at": "2026-12-22T16:18:20Z",
+      "updated_at": "2026-12-23T08:14:21Z",
       "prioridade": 55,
       "curadoria": {
         "oculto": false,
@@ -6971,6 +6971,93 @@
       "revisao_pendente": false
     },
     {
+      "id": "gnrationteatro-das-figuras-performance-work-media-art-219790",
+      "titulo": "Gnration/Teatro das Figuras: Performance Work in Media Art Residency and Presentation 2027 (Portugal)",
+      "orgao": null,
+      "vertical": "open_call",
+      "idiomas": [
+        "en"
+      ],
+      "pais_organizador": "PT",
+      "elegivel_brasileiros": null,
+      "formato": "residencia",
+      "taxa_inscricao": null,
+      "taxa_moeda": null,
+      "cobre": [
+        "passagem",
+        "hospedagem",
+        "alimentacao"
+      ],
+      "moeda": null,
+      "valor_original": null,
+      "valor_brl_estimado": null,
+      "cotacao_data": null,
+      "modalidade": null,
+      "formato_academico": null,
+      "periodico": null,
+      "evento": null,
+      "issn": null,
+      "qualis": null,
+      "indexadores": [],
+      "apc": null,
+      "apc_moeda": null,
+      "data_resumo": null,
+      "data_texto_completo": null,
+      "data_evento": null,
+      "tema_dossie": null,
+      "organizadores": [],
+      "link_normas": null,
+      "tipo_apoio": null,
+      "mecanismo": [],
+      "leis_estaduais": [],
+      "exige_projeto_aprovado": null,
+      "abrangencia": null,
+      "ufs": [],
+      "cidades": [
+        "Portugal"
+      ],
+      "areas": [
+        "artes_visuais",
+        "artes_cenicas"
+      ],
+      "publico_prioritario": [],
+      "proponente": [],
+      "valor_por_projeto_min": null,
+      "valor_por_projeto_max": null,
+      "valor_total": null,
+      "valor_texto": null,
+      "prazo_texto": null,
+      "data_limite": "2026-12-29",
+      "fluxo_continuo": false,
+      "data_abertura": "2026-12-22",
+      "status": "aberto",
+      "resumo": "The gnration and the Theater of Figures are coming together to promote the open call Binary.",
+      "link_inscricao": "https://teatrodasfiguras.pt/teatro/iniciativas-e-projetos/binario",
+      "link_edital": "https://on-the-move.org/news/gnrationteatro-das-figuras-performance-work-media-art-residency-and-presentation-2027-portugal",
+      "observacoes": null,
+      "imagem": "https://on-the-move.org/sites/default/files/news/2026-12/Binary-portugal.jpg",
+      "imagem_verificada_em": "2026-12-23T08:31:38Z",
+      "fonte": "onthemove",
+      "source_url": "https://on-the-move.org/news/gnrationteatro-das-figuras-performance-work-media-art-residency-and-presentation-2027-portugal",
+      "fontes_secundarias": [],
+      "captured_at": "2026-12-23T08:14:21Z",
+      "updated_at": "2026-12-23T08:14:21Z",
+      "prioridade": 25,
+      "curadoria": {
+        "oculto": false,
+        "destaque": false,
+        "tags": [],
+        "nota": null
+      },
+      "marcadores": [
+        "coleta:onthemove"
+      ],
+      "valores_coletados": {},
+      "historico": [],
+      "aliases": [],
+      "revisao_pendente": false
+    },
+    {
       "id": "google-projetos-incentivados-via-incentiv-me-4dd790",
       "titulo": "Google — Projetos Incentivados (via Incentiv.me)",
       "orgao": "Google (via Incentiv.me)",
@@ -7296,7 +7383,7 @@
       "source_url": "https://on-the-move.org/news/greenbeat-nexus-supporting-green-transition-european-music-sector-open-call-1",
       "fontes_secundarias": [],
       "captured_at": "2026-12-16T19:12:36Z",
-      "updated_at": "2026-12-22T16:18:20Z",
+      "updated_at": "2026-12-23T08:14:21Z",
       "prioridade": 20,
       "curadoria": {
         "oculto": false,
@@ -7563,7 +7650,7 @@
       "link_edital": "http://cultura.rj.gov.br/governo-do-estado-chega-a-marca-de-100-editais-de-cultura-com-novo-investimento-de-r-6-milhoes",
       "observacoes": "Lido de Secretaria de Estado de Cultura e Economia Criativa do RJ em 2026-12-08 pelo buscador.",
       "imagem": null,
-      "imagem_verificada_em": "2026-12-08T21:21:20Z",
+      "imagem_verificada_em": "2026-12-23T08:31:38Z",
       "fonte": "secretaria-de-estado-de-cultura-e-economia-criativ",
       "source_url": "http://cultura.rj.gov.br/governo-do-estado-chega-a-marca-de-100-editais-de-cultura-com-novo-investimento-de-r-6-milhoes",
       "fontes_secundarias": [],
@@ -14099,7 +14186,7 @@
       "link_edital": "https://institutoculturalvale.org/editais/chamada-instituto-cultural-vale",
       "observacoes": "Lido de Instituto Cultural Vale em 2026-11-24 pelo buscador.",
       "imagem": null,
-      "imagem_verificada_em": "2026-12-08T21:21:20Z",
+      "imagem_verificada_em": "2026-12-23T08:31:38Z",
       "fonte": "instituto-cultural-vale",
       "source_url": "https://institutoculturalvale.org/editais/chamada-instituto-cultural-vale",
       "fontes_secundarias": [],
@@ -19255,7 +19342,7 @@
       "fontes_secundarias": [],
       "captured_at": "2026-11-25T08:16:39Z",
       "updated_at": "2026-12-09T08:33:44Z",
-      "prioridade": 45,
+      "prioridade": 35,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -19518,7 +19605,7 @@
       "data_limite": "2026-12-22",
       "fluxo_continuo": false,
       "data_abertura": null,
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "Ayudas y Subvenciones de Artes Visuales y Creación Contemporánea | Ministerio de Cultura Ud está aquí: Inicio Servicios a la ciudadanía Catálogo de trámites y servicios Becas, ayudas y subvenciones Ayudas y subvenciones Ayudas y Subvenciones de Artes Visuales y Creación Contemporánea Cerrar Ayudas y Subvenciones de Artes Visuales y Creación Contemporánea Información de las últimas convocatorias de ayudas y subvenciones, que incluye, entre otros contenidos, el plazo de presentación, los requisitos, los modelos de solicitud y resolución.",
       "link_inscricao": "https://www.cultura.gob.es/servicios-a-la-ciudadania/catalogo/becas-ayudas-y-subvenciones/ayudas-y-subvenciones/promoarte.html",
       "link_edital": "https://www.cultura.gob.es/servicios-a-la-ciudadania/catalogo/becas-ayudas-y-subvenciones/ayudas-y-subvenciones/promoarte.html",
@@ -19529,8 +19616,8 @@
       "source_url": "https://www.cultura.gob.es/servicios-a-la-ciudadania/catalogo/becas-ayudas-y-subvenciones/ayudas-y-subvenciones/promoarte.html",
       "fontes_secundarias": [],
       "captured_at": "2026-12-09T08:17:50Z",
-      "updated_at": "2026-12-09T08:17:50Z",
-      "prioridade": 10,
+      "updated_at": "2026-12-23T08:31:38Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -19542,7 +19629,15 @@
         "fonte:ministerio-de-cultura-ayudas-y-subvenciones"
       ],
       "valores_coletados": {},
-      "historico": [],
+      "historico": [
+        {
+          "em": "2026-12-23T08:31:38Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
+        }
+      ],
       "aliases": [],
       "revisao_pendente": false
     },
@@ -21034,6 +21129,88 @@
       "fontes_secundarias": [],
       "captured_at": "2026-11-27T18:34:03Z",
       "updated_at": "2026-11-27T18:34:03Z",
+      "prioridade": 0,
+      "curadoria": {
+        "oculto": false,
+        "destaque": false,
+        "tags": [],
+        "nota": null
+      },
+      "marcadores": [
+        "coleta:pagina",
+        "fonte:secretaria-da-cultura-economia-e-industria-criativ",
+        "aguardando_aprovacao"
+      ],
+      "valores_coletados": {},
+      "historico": [],
+      "aliases": [],
+      "revisao_pendente": true
+    },
+    {
+      "id": "https-www-cultura-sp-gov-br-1dmy-amp-pswid-z7-72f520",
+      "titulo": "Última chamada: Agenda Viva SP traz roteiro cultural imperdível para final do ano",
+      "orgao": "Secretaria da Cultura, Economia e Indústria Criativas de SP",
+      "vertical": "fomento",
+      "idiomas": [
+        "pt"
+      ],
+      "pais_organizador": "BR",
+      "elegivel_brasileiros": null,
+      "formato": null,
+      "taxa_inscricao": null,
+      "taxa_moeda": null,
+      "cobre": [],
+      "moeda": null,
+      "valor_original": null,
+      "valor_brl_estimado": null,
+      "cotacao_data": null,
+      "modalidade": null,
+      "formato_academico": null,
+      "periodico": null,
+      "evento": null,
+      "issn": null,
+      "qualis": null,
+      "indexadores": [],
+      "apc": null,
+      "apc_moeda": null,
+      "data_resumo": null,
+      "data_texto_completo": null,
+      "data_evento": null,
+      "tema_dossie": null,
+      "organizadores": [],
+      "link_normas": null,
+      "tipo_apoio": null,
+      "mecanismo": [],
+      "leis_estaduais": [],
+      "exige_projeto_aprovado": null,
+      "abrangencia": "estadual",
+      "ufs": [
+        "SP"
+      ],
+      "cidades": [],
+      "areas": [],
+      "publico_prioritario": [],
+      "proponente": [],
+      "valor_por_projeto_min": null,
+      "valor_por_projeto_max": null,
+      "valor_total": null,
+      "valor_texto": null,
+      "prazo_texto": null,
+      "data_limite": null,
+      "fluxo_continuo": false,
+      "data_abertura": null,
+      "status": "indefinido",
+      "resumo": "Secretaria da Cultura | Governo do Estado de SP Secretaria da Cultura, Economia e Indústria Criativas Nos dias 17 e 18/11/2026, das 14h30 às 16h, iremos ministrar um treinamento introdutório ao Google Analytics , com foco em Marketing Digital e análise de audiência.",
+      "link_inscricao": "https://www.cultura.sp.gov.br/?1dmy&amp;pswid=Z7_086423G031LID06L95AK39HH45&amp;urile=wcm%3apath%3a/wcm/connect/cultura_content/cultura/noticias/noticias_da_secretaria_da_cultura/agenda+viva+sp",
+      "link_edital": "https://www.cultura.sp.gov.br/?1dmy&amp;pswid=Z7_086423G031LID06L95AK39HH45&amp;urile=wcm%3apath%3a/wcm/connect/cultura_content/cultura/noticias/noticias_da_secretaria_da_cultura/agenda+viva+sp",
+      "observacoes": "Lido de Secretaria da Cultura, Economia e Indústria Criativas de SP em 2026-12-23 pelo buscador. Sem prazo confirmado: confira na fonte e aprove com campos.data_limite.",
+      "imagem": null,
+      "imagem_verificada_em": null,
+      "fonte": "secretaria-da-cultura-economia-e-industria-criativ",
+      "source_url": "https://www.cultura.sp.gov.br/?1dmy&amp;pswid=Z7_086423G031LID06L95AK39HH45&amp;urile=wcm%3apath%3a/wcm/connect/cultura_content/cultura/noticias/noticias_da_secretaria_da_cultura/agenda+viva+sp",
+      "fontes_secundarias": [],
+      "captured_at": "2026-12-23T08:14:38Z",
+      "updated_at": "2026-12-23T08:14:38Z",
       "prioridade": 0,
       "curadoria": {
         "oculto": false,
@@ -28102,7 +28279,7 @@
       "source_url": "https://on-the-move.org/news/invisible-cartographies-2027-residency-neurodivergence-and-sensory-experience-space-serbia",
       "fontes_secundarias": [],
       "captured_at": "2026-12-17T08:13:46Z",
-      "updated_at": "2026-12-22T16:18:20Z",
+      "updated_at": "2026-12-23T08:14:21Z",
       "prioridade": 35,
       "curadoria": {
         "oculto": false,
@@ -28274,7 +28451,7 @@
       "source_url": "https://on-the-move.org/news/kucku-residence-2027-kucku-sapiens-finland",
       "fontes_secundarias": [],
       "captured_at": "2026-12-22T16:18:20Z",
-      "updated_at": "2026-12-22T16:18:20Z",
+      "updated_at": "2026-12-23T08:14:21Z",
       "prioridade": 45,
       "curadoria": {
         "oculto": false,
@@ -29302,6 +29479,93 @@
       "revisao_pendente": false
     },
     {
+      "id": "mecam-residential-fellowships-postdoctoral-and-advanced-40feed",
+      "titulo": "MECAM: Residential Fellowships for Postdoctoral and Advanced Scholars (Tunisia)",
+      "orgao": null,
+      "vertical": "open_call",
+      "idiomas": [
+        "en"
+      ],
+      "pais_organizador": null,
+      "elegivel_brasileiros": null,
+      "formato": "bolsa_mobilidade",
+      "taxa_inscricao": null,
+      "taxa_moeda": null,
+      "cobre": [
+        "passagem",
+        "hospedagem",
+        "honorario",
+        "ajuda_custo"
+      ],
+      "moeda": null,
+      "valor_original": null,
+      "valor_brl_estimado": null,
+      "cotacao_data": null,
+      "modalidade": null,
+      "formato_academico": null,
+      "periodico": null,
+      "evento": null,
+      "issn": null,
+      "qualis": null,
+      "indexadores": [],
+      "apc": null,
+      "apc_moeda": null,
+      "data_resumo": null,
+      "data_texto_completo": null,
+      "data_evento": null,
+      "tema_dossie": null,
+      "organizadores": [],
+      "link_normas": null,
+      "tipo_apoio": null,
+      "mecanismo": [],
+      "leis_estaduais": [],
+      "exige_projeto_aprovado": null,
+      "abrangencia": null,
+      "ufs": [],
+      "cidades": [
+        "Tunisia"
+      ],
+      "areas": [
+        "patrimonio"
+      ],
+      "publico_prioritario": [],
+      "proponente": [],
+      "valor_por_projeto_min": null,
+      "valor_por_projeto_max": null,
+      "valor_total": null,
+      "valor_texto": null,
+      "prazo_texto": null,
+      "data_limite": "2027-01-18",
+      "fluxo_continuo": false,
+      "data_abertura": "2026-12-23",
+      "status": "aberto",
+      "resumo": "The Merian Centre for Advanced Studies in the Maghreb (MECAM – based at the Université de Tunis, Tunisia) invites applications for eight residential fellowships for postdoctoral and advanced researchers in the humanities and social sciences for the period from September 2027 to April 2028.",
+      "link_inscricao": "https://mecam.tn/call-for-applications-fellowship-2027-2028/?lang=en",
+      "link_edital": "https://on-the-move.org/news/mecam-residential-fellowships-postdoctoral-and-advanced-scholars-tunisia",
+      "observacoes": null,
+      "imagem": "https://on-the-move.org/sites/default/files/news/2026-12/MECAM-2027-8.jpg",
+      "imagem_verificada_em": "2026-12-23T08:31:38Z",
+      "fonte": "onthemove",
+      "source_url": "https://on-the-move.org/news/mecam-residential-fellowships-postdoctoral-and-advanced-scholars-tunisia",
+      "fontes_secundarias": [],
+      "captured_at": "2026-12-23T08:14:21Z",
+      "updated_at": "2026-12-23T08:14:21Z",
+      "prioridade": 45,
+      "curadoria": {
+        "oculto": false,
+        "destaque": false,
+        "tags": [],
+        "nota": null
+      },
+      "marcadores": [
+        "coleta:onthemove"
+      ],
+      "valores_coletados": {},
+      "historico": [],
+      "aliases": [],
+      "revisao_pendente": false
+    },
+    {
       "id": "minc-edital-de-credenciamento-de-pareceristas-tecnicos-849778",
       "titulo": "MinC — Edital de Credenciamento de Pareceristas Técnicos",
       "orgao": "MinC",
@@ -29995,7 +30259,7 @@
       "source_url": "https://periodicos.unemat.br/recs/pt_BR/announcement/view/84",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-22T16:18:01Z",
+      "updated_at": "2026-12-23T08:13:57Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -30415,8 +30679,8 @@
       "data_abertura": "2026-01-23",
       "status": "indefinido",
       "resumo": "A Edição 29 da Revista Pragmatizes, que inclui o dossiê \"Narrar: gesto metodológico e indagação epistemológica\", já está no ar. Ela pode ser vista integralmente no link: https://periodicos.uff.br/pragmatizes/issue/view/3280.",
-      "link_inscricao": "https://periodicos.uff.br/pragmatizes/announcement/view/1033",
-      "link_edital": "https://periodicos.uff.br/pragmatizes/announcement/view/1033",
+      "link_inscricao": "https://200.20.0.39/pragmatizes/announcement/view/1033",
+      "link_edital": "https://200.20.0.39/pragmatizes/announcement/view/1033",
       "observacoes": null,
       "imagem": null,
       "imagem_verificada_em": null,
@@ -30424,7 +30688,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1033",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-22T16:18:01Z",
+      "updated_at": "2026-12-23T08:31:38Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -30449,6 +30713,13 @@
           "campo": "link_inscricao",
           "antes": "https://200.20.0.39/pragmatizes/announcement/view/1033",
           "depois": "https://periodicos.uff.br/pragmatizes/announcement/view/1033",
+          "motivo": null
+        },
+        {
+          "em": "2026-12-23T08:31:38Z",
+          "campo": "link_inscricao",
+          "antes": "https://periodicos.uff.br/pragmatizes/announcement/view/1033",
+          "depois": "https://200.20.0.39/pragmatizes/announcement/view/1033",
           "motivo": null
         }
       ],
@@ -30512,8 +30783,8 @@
       "data_abertura": "2026-06-05",
       "status": "indefinido",
       "resumo": "Informamos às/aos leitoras/as e autoras/es que, a partir de 2026, a PragMATIZES - Revista Latino-Americana de Estudos Culturais passa a ter periodicidade anual. A Revista permanecerá publicando duas chamadas de dossiês a cada ano, junto aos artigos encaminhados para o fluxo contínuo. Em breve a edição deste ano iniciará sua publicização.",
-      "link_inscricao": "https://periodicos.uff.br/pragmatizes/announcement/view/1066",
-      "link_edital": "https://periodicos.uff.br/pragmatizes/announcement/view/1066",
+      "link_inscricao": "https://200.20.0.39/pragmatizes/announcement/view/1066",
+      "link_edital": "https://200.20.0.39/pragmatizes/announcement/view/1066",
       "observacoes": null,
       "imagem": null,
       "imagem_verificada_em": null,
@@ -30521,7 +30792,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1066",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-22T16:18:01Z",
+      "updated_at": "2026-12-23T08:31:38Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -30546,6 +30817,13 @@
           "campo": "link_inscricao",
           "antes": "https://200.20.0.39/pragmatizes/announcement/view/1066",
           "depois": "https://periodicos.uff.br/pragmatizes/announcement/view/1066",
+          "motivo": null
+        },
+        {
+          "em": "2026-12-23T08:31:38Z",
+          "campo": "link_inscricao",
+          "antes": "https://periodicos.uff.br/pragmatizes/announcement/view/1066",
+          "depois": "https://200.20.0.39/pragmatizes/announcement/view/1066",
           "motivo": null
         }
       ],
@@ -30706,7 +30984,7 @@
       "source_url": "https://on-the-move.org/news/olbrich-botanical-gardens-2027-gleam-light-based-installations-usa",
       "fontes_secundarias": [],
       "captured_at": "2026-12-16T19:12:36Z",
-      "updated_at": "2026-12-22T16:18:20Z",
+      "updated_at": "2026-12-23T08:14:21Z",
       "prioridade": 55,
       "curadoria": {
         "oculto": false,
@@ -31139,7 +31417,7 @@
       "source_url": "https://on-the-move.org/news/polaris-call-evaluators-remote",
       "fontes_secundarias": [],
       "captured_at": "2026-12-17T08:13:46Z",
-      "updated_at": "2026-12-22T16:18:20Z",
+      "updated_at": "2026-12-23T08:14:21Z",
       "prioridade": 30,
       "curadoria": {
         "oculto": false,
@@ -31641,8 +31919,8 @@
       "data_abertura": "2026-05-26",
       "status": "encerrado",
       "resumo": "Dossiê \"Cultura e Economia Noturnas: Dinâmicas Urbanas, Sociais, Identitárias e Territoriais\" Organizadores: Élvis Christian Madureira Ramos (UFMS), Wellington dos Santos Figueiredo (Centro Paula Souza/SP). Eli Fernando Tavano Toledo (IFSP). Este dossiê propõe reunir pesquisas e análises sobre as múltiplas interfaces entre cultura e economia noturnas em ambientes urbanos. O foco concentra-se nas dinâmicas, agentes e expressões que ocupam as cidades à noite, entendendo-a como um espaço cronotópico distinto, marcado por relações próprias de trabalho, lazer e circuitos econômicos, além de diferentes agenciamentos, cenas e territorialidades. O dossiê busca estimular o diálogo interdisciplinar e promover reflexões críticas sobre a noite como espaço cultural de criatividade, experimentação, sociabilidade, pluralidade e vitalidade econômica. São bem-vindas contribuições teóricas, empíricas, metodológicas e aplicadas com o intuito de ampliar o entendimento sobre as culturas e economias…",
-      "link_inscricao": "https://periodicos.uff.br/pragmatizes/announcement/view/1056",
-      "link_edital": "https://periodicos.uff.br/pragmatizes/announcement/view/1056",
+      "link_inscricao": "https://200.20.0.39/pragmatizes/announcement/view/1056",
+      "link_edital": "https://200.20.0.39/pragmatizes/announcement/view/1056",
       "observacoes": null,
       "imagem": null,
       "imagem_verificada_em": "2026-11-30T08:23:00Z",
@@ -31650,7 +31928,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1056",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-22T16:18:01Z",
+      "updated_at": "2026-12-23T08:31:38Z",
       "prioridade": 0,
       "curadoria": {
         "oculto": false,
@@ -31683,6 +31961,13 @@
           "antes": "aberto",
           "depois": "encerrado",
           "motivo": "prazo vencido"
+        },
+        {
+          "em": "2026-12-23T08:31:38Z",
+          "campo": "link_inscricao",
+          "antes": "https://periodicos.uff.br/pragmatizes/announcement/view/1056",
+          "depois": "https://200.20.0.39/pragmatizes/announcement/view/1056",
+          "motivo": null
         }
       ],
       "aliases": [],
@@ -31838,8 +32123,8 @@
       "data_abertura": "2026-09-10",
       "status": "encerrado",
       "resumo": "Artigos livres, Resenhas e Entrevistas A Revista Pragmatizes recebe artigos livres, resenhas e entrevistas em fluxo contínuo. Próximos dossiês: Dossiê: Cultura e Economia Noturnas: Dinâmicas Urbanas, Sociais, Identitárias e Territoriais Organizadores: Élvis Christian Madureira Ramos (UFMS), Wellington dos Santos Figueiredo (Centro Paula Souza/SP). Eli Fernando Tavano Toledo (IFSP). Ementa: Este dossiê propõe reunir pesquisas e análises sobre as múltiplas interfaces entre cultura e economia noturnas em ambientes urbanos. O foco concentra-se nas dinâmicas, agentes e expressões que ocupam as cidades à noite, entendendo-a como um espaço cronotópico distinto, marcado por relações próprias de trabalho, lazer e circuitos econômicos, além de diferentes agenciamentos, cenas e territorialidades. O dossiê busca estimular o diálogo interdisciplinar e promover reflexões críticas sobre a noite como espaço cultural de criatividade, experimentação, sociabilidade, pluralidade e vitalidade econômica.…",
-      "link_inscricao": "https://periodicos.uff.br/pragmatizes/announcement/view/1088",
-      "link_edital": "https://periodicos.uff.br/pragmatizes/announcement/view/1088",
+      "link_inscricao": "https://200.20.0.39/pragmatizes/announcement/view/1088",
+      "link_edital": "https://200.20.0.39/pragmatizes/announcement/view/1088",
       "observacoes": null,
       "imagem": null,
       "imagem_verificada_em": "2026-11-30T08:23:00Z",
@@ -31847,7 +32132,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1088",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-22T16:18:01Z",
+      "updated_at": "2026-12-23T08:31:38Z",
       "prioridade": 0,
       "curadoria": {
         "oculto": false,
@@ -31880,6 +32165,13 @@
           "antes": "aberto",
           "depois": "encerrado",
           "motivo": "prazo vencido"
+        },
+        {
+          "em": "2026-12-23T08:31:38Z",
+          "campo": "link_inscricao",
+          "antes": "https://periodicos.uff.br/pragmatizes/announcement/view/1088",
+          "depois": "https://200.20.0.39/pragmatizes/announcement/view/1088",
+          "motivo": null
         }
       ],
       "aliases": [],
@@ -32776,7 +33068,7 @@
       "data_limite": "2026-12-22",
       "fluxo_continuo": false,
       "data_abertura": "2026-11-09",
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "Building on past editions and networks formed domestically and internationally, the Sado Island Galaxy Art Festival treats the entire island of Sado as an experimental platform where research, dialogue, Sado’s inherent historical contexts, and contemporary modes of expression intersect.",
       "link_inscricao": "https://sado-art.com/en/news/4499/",
       "link_edital": "https://on-the-move.org/news/sado-island-galaxy-art-festival-2027-japan",
@@ -32787,8 +33079,8 @@
       "source_url": "https://on-the-move.org/news/sado-island-galaxy-art-festival-2027-japan",
       "fontes_secundarias": [],
       "captured_at": "2026-11-09T19:18:41Z",
-      "updated_at": "2026-11-13T08:16:49Z",
-      "prioridade": 45,
+      "updated_at": "2026-12-23T08:31:38Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -32799,7 +33091,15 @@
         "coleta:onthemove"
       ],
       "valores_coletados": {},
-      "historico": [],
+      "historico": [
+        {
+          "em": "2026-12-23T08:31:38Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
+        }
+      ],
       "aliases": [],
       "revisao_pendente": false
     },
@@ -34109,7 +34409,7 @@
       "source_url": "https://periodicos.ufba.br/index.php/contemporaneaposcom/announcement/view/1019",
       "fontes_secundarias": [],
       "captured_at": "2026-11-13T16:50:27Z",
-      "updated_at": "2026-12-22T16:18:01Z",
+      "updated_at": "2026-12-23T08:13:57Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
