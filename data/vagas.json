@@ -1,9 +1,23 @@
 {
- "atualizado_em": "2026-12-25",
+ "atualizado_em": "2026-12-26",
  "fonte": "busca diária na web (agente Claude)",
  "licenca": "CC BY 4.0",
- "total": 34,
+ "total": 35,
  "itens": [
+  {
+   "titulo": "Seleção de Agentes Palmarinos — cultura afro-brasileira (Edital nº 02/2026)",
+   "organizacao": "Fundação Casa de Rui Barbosa / Ministério da Cultura / Fundação Cultural Palmares",
+   "cidade": "",
+   "uf": "",
+   "remoto": false,
+   "area": "culturas_populares",
+   "regime": "credenciamento",
+   "prazo": "2027-01-08",
+   "salario": "",
+   "resumo": "Projeto piloto do MinC com a Casa de Rui Barbosa e a Fundação Cultural Palmares seleciona agentes de cultura afro-brasileira para atuar em territórios prioritários; inscrições de 15/12/2026 a 08/01/2027.",
+   "link": "https://www.gov.br/casaruibarbosa/pt-br/noticias/2026/ministerio-da-cultura-fundacao-casa-de-rui-barbosa-e-fundacao-cultural-palmares-lancam-projeto-piloto-para-fortalecer-a-cultura-afro-brasileira-em-cinco-estados",
+   "visto_em": "2026-12-26"
+  },
   {
    "titulo": "Credenciamento de pareceristas e habilitadores (PNAB e Profice)",
    "organizacao": "Secretaria de Estado da Cultura do Paraná",
