@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-26",
+ "atualizado_em": "2026-12-27",
  "fonte": "busca diária na web (agente Claude)",
  "licenca": "CC BY 4.0",
- "total": 35,
+ "total": 36,
  "itens": [
   {
    "titulo": "Seleção de Agentes Palmarinos — cultura afro-brasileira (Edital nº 02/2026)",
@@ -493,6 +493,20 @@
    "resumo": "Edital nº 08/2026 do projeto 914BRZ4027 seleciona consultor(a) individual com perfil em gestão para apoiar atividades do Iphan em Belo Horizonte.",
    "link": "https://www.gov.br/iphan/pt-br/acesso-a-informacao/editais-e-selecoes/abertos/projeto-914brz4027-edital-no-08-2026-perfil-gestao-iphan-mg-belo-horizonte-mg/c2-edital-08-completo-1.pdf",
    "visto_em": "2026-12-23"
+  },
+  {
+   "titulo": "Consultor(a) Individual — Perfil História (Projeto IPHAN/Unesco)",
+   "organizacao": "IPHAN — Instituto do Patrimônio Histórico e Artístico Nacional",
+   "cidade": "",
+   "uf": "",
+   "remoto": true,
+   "area": "patrimonio",
+   "regime": "outro",
+   "prazo": "",
+   "salario": "",
+   "resumo": "Edital nº 07/2026 do projeto 914BRZ4027 seleciona consultor(a) individual com formação em História para pesquisa e redação de volumes da coleção Memória e História do Iphan, em regime remoto.",
+   "link": "https://www.gov.br/iphan/pt-br/acesso-a-informacao/editais-e-selecoes/abertos/projeto-914brz4027-edital-no-07-2026-perfil-historia-iphan-sede-remoto/c2-edital-07-completo-1.pdf",
+   "visto_em": "2026-12-27"
   }
  ]
 }
