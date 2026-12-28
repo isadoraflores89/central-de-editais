@@ -1,9 +1,23 @@
 {
- "atualizado_em": "2026-12-27",
+ "atualizado_em": "2026-12-28",
  "fonte": "busca diária na web (agente Claude)",
  "licenca": "CC BY 4.0",
- "total": 36,
+ "total": 37,
  "itens": [
+  {
+   "titulo": "Analista de Departamento Pessoal",
+   "organizacao": "Fundação Osesp",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "remoto": false,
+   "area": "gestao_cultural",
+   "regime": "clt",
+   "prazo": "2026-12-29",
+   "salario": "R$ 5.640,00",
+   "resumo": "Fundação Osesp busca analista de Departamento Pessoal para a área administrativa da orquestra, com inscrições encerrando em 29/12/2026.",
+   "link": "https://trabalhenacultura.substack.com/p/sao-paulo-vaga-para-analista-de-departamento-8b1",
+   "visto_em": "2026-12-28"
+  },
   {
    "titulo": "Seleção de Agentes Palmarinos — cultura afro-brasileira (Edital nº 02/2026)",
    "organizacao": "Fundação Casa de Rui Barbosa / Ministério da Cultura / Fundação Cultural Palmares",
