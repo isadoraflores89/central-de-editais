@@ -2,7 +2,7 @@
   "schema": 2,
   "licenca": "CC-BY-4.0",
   "atribuicao": "Central de Editais — Flores Educação e Cultura e Ponto de Cultura Lab Garra. Dados sob CC-BY 4.0; cite também a fonte original de cada registro (campo source_url).",
-  "total": 425,
+  "total": 426,
   "editais": [
     {
       "id": "2-premio-pretas-potencias-instituto-feira-preta-5cb0d7",
@@ -266,7 +266,7 @@
       "source_url": "https://on-the-move.org/news/421-residency-artists-west-asia-north-africa-and-south-asia-2027-uae",
       "fontes_secundarias": [],
       "captured_at": "2026-12-25T08:19:04Z",
-      "updated_at": "2026-12-29T08:13:57Z",
+      "updated_at": "2026-12-29T16:52:55Z",
       "prioridade": 35,
       "curadoria": {
         "oculto": false,
@@ -2026,7 +2026,7 @@
       "source_url": "https://on-the-move.org/news/british-councilvilla-karo-design-climate-2027-residency-uk-and-west-african-based-designers",
       "fontes_secundarias": [],
       "captured_at": "2026-12-18T08:15:08Z",
-      "updated_at": "2026-12-29T08:13:57Z",
+      "updated_at": "2026-12-29T16:52:55Z",
       "prioridade": 80,
       "curadoria": {
         "oculto": false,
@@ -2654,7 +2654,7 @@
       "source_url": "https://seer.ufrgs.br/index.php/horizontesantropologicos/announcement/view/2127",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-29T08:13:38Z",
+      "updated_at": "2026-12-29T16:52:11Z",
       "prioridade": 10,
       "curadoria": {
         "oculto": false,
@@ -2736,7 +2736,7 @@
       "source_url": "https://seer.ufrgs.br/index.php/horizontesantropologicos/announcement/view/2234",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-29T08:13:38Z",
+      "updated_at": "2026-12-29T16:52:11Z",
       "prioridade": 0,
       "curadoria": {
         "oculto": false,
@@ -2910,7 +2910,7 @@
       "source_url": "https://periodicos.ufba.br/index.php/pculturais/announcement/view/972",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-29T08:13:38Z",
+      "updated_at": "2026-12-29T16:52:11Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -3836,7 +3836,7 @@
       "source_url": "https://revistas.usp.br/extraprensa/pt_BR/announcement/view/2105",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-29T08:13:38Z",
+      "updated_at": "2026-12-29T16:52:11Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -3918,7 +3918,7 @@
       "source_url": "https://revistas.usp.br/extraprensa/pt_BR/announcement/view/2088",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-29T08:13:38Z",
+      "updated_at": "2026-12-29T16:52:11Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -4001,7 +4001,7 @@
       "source_url": "https://periodicos.ufba.br/index.php/contemporaneaposcom/announcement/view/995",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-29T08:13:38Z",
+      "updated_at": "2026-12-29T16:52:11Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -5013,7 +5013,7 @@
       "source_url": "https://on-the-move.org/news/eu-com-e-call-participatory-art-projects-germany-france-italy",
       "fontes_secundarias": [],
       "captured_at": "2026-12-21T08:19:01Z",
-      "updated_at": "2026-12-29T08:13:57Z",
+      "updated_at": "2026-12-29T16:52:55Z",
       "prioridade": 55,
       "curadoria": {
         "oculto": false,
@@ -6954,7 +6954,7 @@
       "source_url": "https://on-the-move.org/news/gasworksupe-foundation-2027-residency-artists-baltics-uk",
       "fontes_secundarias": [],
       "captured_at": "2026-12-29T08:13:57Z",
-      "updated_at": "2026-12-29T08:13:57Z",
+      "updated_at": "2026-12-29T16:52:55Z",
       "prioridade": 45,
       "curadoria": {
         "oculto": false,
@@ -7216,7 +7216,7 @@
       "source_url": "https://on-the-move.org/news/gnrationteatro-das-figuras-performance-work-media-art-residency-and-presentation-2027-portugal",
       "fontes_secundarias": [],
       "captured_at": "2026-12-23T08:14:21Z",
-      "updated_at": "2026-12-29T08:13:57Z",
+      "updated_at": "2026-12-29T16:52:55Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -12936,6 +12936,87 @@
           "motivo": "prazo vencido"
         }
       ],
+      "aliases": [],
+      "revisao_pendente": false
+    },
+    {
+      "id": "https-cultura-rs-gov-br-secretaria-da-cultura-lanca-seis-3efe66",
+      "titulo": "Secretaria da Cultura lança seis editais para o audiovisual gaúcho com investimento de mais de R$ 35 milhões",
+      "orgao": "Secretaria da Cultura do Rio Grande do Sul",
+      "vertical": "fomento",
+      "idiomas": [
+        "pt"
+      ],
+      "pais_organizador": "BR",
+      "elegivel_brasileiros": null,
+      "formato": null,
+      "taxa_inscricao": null,
+      "taxa_moeda": null,
+      "cobre": [],
+      "moeda": null,
+      "valor_original": null,
+      "valor_brl_estimado": null,
+      "cotacao_data": null,
+      "modalidade": null,
+      "formato_academico": null,
+      "periodico": null,
+      "evento": null,
+      "issn": null,
+      "qualis": null,
+      "indexadores": [],
+      "apc": null,
+      "apc_moeda": null,
+      "data_resumo": null,
+      "data_texto_completo": null,
+      "data_evento": null,
+      "tema_dossie": null,
+      "organizadores": [],
+      "link_normas": null,
+      "tipo_apoio": null,
+      "mecanismo": [],
+      "leis_estaduais": [],
+      "exige_projeto_aprovado": null,
+      "abrangencia": "estadual",
+      "ufs": [
+        "RS"
+      ],
+      "cidades": [],
+      "areas": [],
+      "publico_prioritario": [],
+      "proponente": [],
+      "valor_por_projeto_min": null,
+      "valor_por_projeto_max": null,
+      "valor_total": null,
+      "valor_texto": null,
+      "prazo_texto": "inscrições abertas e os outros dois abrem em janeiro 29/12/2026 - 12h34min Secretaria da C",
+      "data_limite": "2026-12-29",
+      "fluxo_continuo": false,
+      "data_abertura": null,
+      "status": "aberto",
+      "resumo": "Secretaria da Cultura lança seis editais para o audiovisual gaúcho com investimento de mais de R$ 35 milhões - Secretaria da Cultura Conteúdo [1] Menu [2] Busca [3] Acessibilidade Contraste Contraste Fale conosco Mapa do site Início do conteúdo Inicial Notícias Secretaria da Cultura lança seis Voltar Imprimir RSS --> Quatro editais já estão com inscrições abertas e os outros dois abrem em janeiro Por Ascom Sedac A Secretaria da Cultura (Sedac) lançou seis novos editais voltados ao fortalecimento da cadeia produtiva do audiovisual no Rio Grande do Sul.",
+      "link_inscricao": "https://cultura.rs.gov.br/secretaria-da-cultura-lanca-seis-editais-para-o-audiovisual-gaucho-com-investimento-de-mais-de-r-35-milhoes",
+      "link_edital": "https://cultura.rs.gov.br/secretaria-da-cultura-lanca-seis-editais-para-o-audiovisual-gaucho-com-investimento-de-mais-de-r-35-milhoes",
+      "observacoes": "Lido de Secretaria da Cultura do Rio Grande do Sul em 2026-12-29 pelo buscador.",
+      "imagem": "https://cultura.rs.gov.br/upload/recortes/202612/29122856_199185_GD.png",
+      "imagem_verificada_em": "2026-12-29T17:08:25Z",
+      "fonte": "secretaria-da-cultura-do-rio-grande-do-sul",
+      "source_url": "https://cultura.rs.gov.br/secretaria-da-cultura-lanca-seis-editais-para-o-audiovisual-gaucho-com-investimento-de-mais-de-r-35-milhoes",
+      "fontes_secundarias": [],
+      "captured_at": "2026-12-29T16:53:14Z",
+      "updated_at": "2026-12-29T16:53:14Z",
+      "prioridade": 10,
+      "curadoria": {
+        "oculto": false,
+        "destaque": false,
+        "tags": [],
+        "nota": null
+      },
+      "marcadores": [
+        "coleta:pagina",
+        "fonte:secretaria-da-cultura-do-rio-grande-do-sul"
+      ],
+      "valores_coletados": {},
+      "historico": [],
       "aliases": [],
       "revisao_pendente": false
     },
@@ -18797,8 +18878,8 @@
       "data_abertura": null,
       "status": "prorrogado",
       "resumo": "Prosas | Entre para a conversa Menu {{'editais' | translate}} {{ 'esqueceu-senha.possui-perfil' | translate }}?",
-      "link_inscricao": "https://produtos.prosas.com.br/editais/edital?edital_id=20531",
-      "link_edital": "https://produtos.prosas.com.br/editais/edital?edital_id=20531",
+      "link_inscricao": "https://produtos.prosas.com.br/editais/edital?edital_id=19943",
+      "link_edital": "https://produtos.prosas.com.br/editais/edital?edital_id=19943",
       "observacoes": "Lido de LabEC — Oportunidades em 2026-11-19 pelo buscador. Sem prazo confirmado: confira na fonte e aprove com campos.data_limite.",
       "imagem": "https://mapacultural.secult.ce.gov.br/assets/img/share-ca-3154003589-1789578174.png",
       "imagem_verificada_em": "2026-12-18T15:43:39Z",
@@ -18806,7 +18887,7 @@
       "source_url": "https://produtos.prosas.com.br/editais/edital?edital_id=19865",
       "fontes_secundarias": [],
       "captured_at": "2026-11-19T20:35:47Z",
-      "updated_at": "2026-12-28T19:53:11Z",
+      "updated_at": "2026-12-29T17:08:24Z",
       "prioridade": 35,
       "curadoria": {
         "oculto": false,
@@ -19708,6 +19789,13 @@
           "campo": "link_inscricao",
           "antes": "https://mapacultural.secult.ce.gov.br/oportunidade/8584",
           "depois": "https://produtos.prosas.com.br/editais/edital?edital_id=20531",
+          "motivo": null
+        },
+        {
+          "em": "2026-12-29T17:08:24Z",
+          "campo": "link_inscricao",
+          "antes": "https://produtos.prosas.com.br/editais/edital?edital_id=20531",
+          "depois": "https://produtos.prosas.com.br/editais/edital?edital_id=19943",
           "motivo": null
         }
       ],
@@ -29777,7 +29865,7 @@
       "source_url": "https://on-the-move.org/news/imma-creative-europe-grant-writer-remote",
       "fontes_secundarias": [],
       "captured_at": "2026-12-24T08:14:33Z",
-      "updated_at": "2026-12-29T08:13:57Z",
+      "updated_at": "2026-12-29T16:52:55Z",
       "prioridade": 10,
       "curadoria": {
         "oculto": false,
@@ -30595,7 +30683,7 @@
       "source_url": "https://on-the-move.org/news/kucku-residence-2027-kucku-sapiens-finland",
       "fontes_secundarias": [],
       "captured_at": "2026-12-22T16:18:20Z",
-      "updated_at": "2026-12-29T08:13:57Z",
+      "updated_at": "2026-12-29T16:52:55Z",
       "prioridade": 45,
       "curadoria": {
         "oculto": false,
@@ -31693,7 +31781,7 @@
       "source_url": "https://on-the-move.org/news/mecam-residential-fellowships-postdoctoral-and-advanced-scholars-tunisia",
       "fontes_secundarias": [],
       "captured_at": "2026-12-23T08:14:21Z",
-      "updated_at": "2026-12-29T08:13:57Z",
+      "updated_at": "2026-12-29T16:52:55Z",
       "prioridade": 45,
       "curadoria": {
         "oculto": false,
@@ -32403,7 +32491,7 @@
       "source_url": "https://periodicos.unemat.br/recs/pt_BR/announcement/view/84",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-29T08:13:38Z",
+      "updated_at": "2026-12-29T16:52:11Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -32840,7 +32928,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1033",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-29T08:13:38Z",
+      "updated_at": "2026-12-29T16:52:11Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -32951,7 +33039,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1066",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-29T08:13:38Z",
+      "updated_at": "2026-12-29T16:52:11Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -33591,7 +33679,7 @@
       "source_url": "https://on-the-move.org/news/polaris-call-evaluators-remote",
       "fontes_secundarias": [],
       "captured_at": "2026-12-17T08:13:46Z",
-      "updated_at": "2026-12-29T08:13:57Z",
+      "updated_at": "2026-12-29T16:52:55Z",
       "prioridade": 30,
       "curadoria": {
         "oculto": false,
@@ -34110,7 +34198,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1056",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-29T08:13:38Z",
+      "updated_at": "2026-12-29T16:52:11Z",
       "prioridade": 0,
       "curadoria": {
         "oculto": false,
@@ -34321,7 +34409,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1088",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-29T08:13:38Z",
+      "updated_at": "2026-12-29T16:52:11Z",
       "prioridade": 0,
       "curadoria": {
         "oculto": false,
@@ -35276,7 +35364,7 @@
       "source_url": "https://on-the-move.org/news/sac-international-curatorial-residency-programme-2027-spain-remote",
       "fontes_secundarias": [],
       "captured_at": "2026-12-28T08:18:45Z",
-      "updated_at": "2026-12-29T08:13:57Z",
+      "updated_at": "2026-12-29T16:52:55Z",
       "prioridade": 55,
       "curadoria": {
         "oculto": false,
@@ -36691,7 +36779,7 @@
       "source_url": "https://periodicos.ufba.br/index.php/contemporaneaposcom/announcement/view/1019",
       "fontes_secundarias": [],
       "captured_at": "2026-11-13T16:50:27Z",
-      "updated_at": "2026-12-29T08:13:38Z",
+      "updated_at": "2026-12-29T16:52:11Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
