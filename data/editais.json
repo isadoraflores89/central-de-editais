@@ -2,7 +2,7 @@
   "schema": 2,
   "licenca": "CC-BY-4.0",
   "atribuicao": "Central de Editais — Flores Educação e Cultura e Ponto de Cultura Lab Garra. Dados sob CC-BY 4.0; cite também a fonte original de cada registro (campo source_url).",
-  "total": 424,
+  "total": 425,
   "editais": [
     {
       "id": "2-premio-pretas-potencias-instituto-feira-preta-5cb0d7",
@@ -266,7 +266,7 @@
       "source_url": "https://on-the-move.org/news/421-residency-artists-west-asia-north-africa-and-south-asia-2027-uae",
       "fontes_secundarias": [],
       "captured_at": "2026-12-25T08:19:04Z",
-      "updated_at": "2026-12-28T19:34:40Z",
+      "updated_at": "2026-12-29T08:13:57Z",
       "prioridade": 35,
       "curadoria": {
         "oculto": false,
@@ -2026,8 +2026,8 @@
       "source_url": "https://on-the-move.org/news/british-councilvilla-karo-design-climate-2027-residency-uk-and-west-african-based-designers",
       "fontes_secundarias": [],
       "captured_at": "2026-12-18T08:15:08Z",
-      "updated_at": "2026-12-28T19:34:40Z",
-      "prioridade": 90,
+      "updated_at": "2026-12-29T08:13:57Z",
+      "prioridade": 80,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -2654,7 +2654,7 @@
       "source_url": "https://seer.ufrgs.br/index.php/horizontesantropologicos/announcement/view/2127",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-28T19:34:19Z",
+      "updated_at": "2026-12-29T08:13:38Z",
       "prioridade": 10,
       "curadoria": {
         "oculto": false,
@@ -2736,7 +2736,7 @@
       "source_url": "https://seer.ufrgs.br/index.php/horizontesantropologicos/announcement/view/2234",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-28T19:34:19Z",
+      "updated_at": "2026-12-29T08:13:38Z",
       "prioridade": 0,
       "curadoria": {
         "oculto": false,
@@ -2910,7 +2910,7 @@
       "source_url": "https://periodicos.ufba.br/index.php/pculturais/announcement/view/972",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-28T19:34:19Z",
+      "updated_at": "2026-12-29T08:13:38Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -3836,7 +3836,7 @@
       "source_url": "https://revistas.usp.br/extraprensa/pt_BR/announcement/view/2105",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-28T19:34:19Z",
+      "updated_at": "2026-12-29T08:13:38Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -3918,7 +3918,7 @@
       "source_url": "https://revistas.usp.br/extraprensa/pt_BR/announcement/view/2088",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-28T19:34:19Z",
+      "updated_at": "2026-12-29T08:13:38Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -4001,7 +4001,7 @@
       "source_url": "https://periodicos.ufba.br/index.php/contemporaneaposcom/announcement/view/995",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-28T19:34:19Z",
+      "updated_at": "2026-12-29T08:13:38Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -5013,7 +5013,7 @@
       "source_url": "https://on-the-move.org/news/eu-com-e-call-participatory-art-projects-germany-france-italy",
       "fontes_secundarias": [],
       "captured_at": "2026-12-21T08:19:01Z",
-      "updated_at": "2026-12-28T19:34:40Z",
+      "updated_at": "2026-12-29T08:13:57Z",
       "prioridade": 55,
       "curadoria": {
         "oculto": false,
@@ -6885,6 +6885,92 @@
       "revisao_pendente": false
     },
     {
+      "id": "gasworksupe-foundation-2027-residency-artists-baltics-uk-69d941",
+      "titulo": "Gasworks/Upė Foundation: 2027 Residency for Artists in the Baltics (UK)",
+      "orgao": null,
+      "vertical": "open_call",
+      "idiomas": [
+        "en"
+      ],
+      "pais_organizador": "GB",
+      "elegivel_brasileiros": null,
+      "formato": "residencia",
+      "taxa_inscricao": null,
+      "taxa_moeda": null,
+      "cobre": [
+        "passagem",
+        "hospedagem",
+        "honorario"
+      ],
+      "moeda": null,
+      "valor_original": null,
+      "valor_brl_estimado": null,
+      "cotacao_data": null,
+      "modalidade": null,
+      "formato_academico": null,
+      "periodico": null,
+      "evento": null,
+      "issn": null,
+      "qualis": null,
+      "indexadores": [],
+      "apc": null,
+      "apc_moeda": null,
+      "data_resumo": null,
+      "data_texto_completo": null,
+      "data_evento": null,
+      "tema_dossie": null,
+      "organizadores": [],
+      "link_normas": null,
+      "tipo_apoio": null,
+      "mecanismo": [],
+      "leis_estaduais": [],
+      "exige_projeto_aprovado": null,
+      "abrangencia": null,
+      "ufs": [],
+      "cidades": [
+        "United Kingdom"
+      ],
+      "areas": [
+        "artes_visuais"
+      ],
+      "publico_prioritario": [],
+      "proponente": [],
+      "valor_por_projeto_min": null,
+      "valor_por_projeto_max": null,
+      "valor_total": null,
+      "valor_texto": null,
+      "prazo_texto": null,
+      "data_limite": "2027-02-02",
+      "fluxo_continuo": false,
+      "data_abertura": "2026-12-29",
+      "status": "aberto",
+      "resumo": "Gasworks is calling for applications from artists based in Lithuania, Latvia or Estonia for an 11-week, fully funded residency in 2027 with a solo exhibition at Gasworks the following year.",
+      "link_inscricao": "https://www.gasworks.org.uk/opportunities/residency-open-call-for-artists-based-in-the-baltics-2027",
+      "link_edital": "https://on-the-move.org/news/gasworksupe-foundation-2027-residency-artists-baltics-uk",
+      "observacoes": null,
+      "imagem": "https://on-the-move.org/sites/default/files/news/2026-12/Gasworks-Baltic-artists.jpeg",
+      "imagem_verificada_em": "2026-12-29T08:30:22Z",
+      "fonte": "onthemove",
+      "source_url": "https://on-the-move.org/news/gasworksupe-foundation-2027-residency-artists-baltics-uk",
+      "fontes_secundarias": [],
+      "captured_at": "2026-12-29T08:13:57Z",
+      "updated_at": "2026-12-29T08:13:57Z",
+      "prioridade": 45,
+      "curadoria": {
+        "oculto": false,
+        "destaque": false,
+        "tags": [],
+        "nota": null
+      },
+      "marcadores": [
+        "coleta:onthemove"
+      ],
+      "valores_coletados": {},
+      "historico": [],
+      "aliases": [],
+      "revisao_pendente": false
+    },
+    {
       "id": "george-town-festival-2027-international-open-call-malaysia-f52be2",
       "titulo": "George Town Festival: 2027 International Open Call (Malaysia)",
       "orgao": null,
@@ -7130,7 +7216,7 @@
       "source_url": "https://on-the-move.org/news/gnrationteatro-das-figuras-performance-work-media-art-residency-and-presentation-2027-portugal",
       "fontes_secundarias": [],
       "captured_at": "2026-12-23T08:14:21Z",
-      "updated_at": "2026-12-28T19:34:40Z",
+      "updated_at": "2026-12-29T08:13:57Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -12554,7 +12640,7 @@
       "data_limite": "2026-12-28",
       "fluxo_continuo": false,
       "data_abertura": null,
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "Seleção pública de educadores Vila das Artes 2026 Fortaleza · Capitaai Índice do artigo + Quem pode aplicar (e quem deveria nem tentar) Perfis aceitos pelo edital Quem não se encaixa O que esse edital realmente financia Áreas temáticas elegíveis Expectativas de entrega e contrapartida Como aplicar passo a passo Os 5 erros que mais reprovam projetos similares Como aumentar suas chances de aprovação Antes de começar a escrever Durante a montagem do portfólio Antes de submeter Perguntas frequentes sobre o edital da Vila das Artes Quem exatamente pode aplicar neste edital?",
       "link_inscricao": "https://capitaai.com.br/captacao/selecao-publica-pessoas-educadoras-escolas-formacao-basica-vila-ke5h05",
       "link_edital": "https://capitaai.com.br/captacao/selecao-publica-pessoas-educadoras-escolas-formacao-basica-vila-ke5h05",
@@ -12565,8 +12651,8 @@
       "source_url": "https://capitaai.com.br/captacao/selecao-publica-pessoas-educadoras-escolas-formacao-basica-vila-ke5h05",
       "fontes_secundarias": [],
       "captured_at": "2026-12-13T00:48:25Z",
-      "updated_at": "2026-12-13T00:48:25Z",
-      "prioridade": 35,
+      "updated_at": "2026-12-29T08:30:21Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -12578,7 +12664,15 @@
         "fonte:capitaai"
       ],
       "valores_coletados": {},
-      "historico": [],
+      "historico": [
+        {
+          "em": "2026-12-29T08:30:21Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
+        }
+      ],
       "aliases": [],
       "revisao_pendente": false
     },
@@ -29683,8 +29777,8 @@
       "source_url": "https://on-the-move.org/news/imma-creative-europe-grant-writer-remote",
       "fontes_secundarias": [],
       "captured_at": "2026-12-24T08:14:33Z",
-      "updated_at": "2026-12-28T19:34:40Z",
-      "prioridade": 20,
+      "updated_at": "2026-12-29T08:13:57Z",
+      "prioridade": 10,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -30501,7 +30595,7 @@
       "source_url": "https://on-the-move.org/news/kucku-residence-2027-kucku-sapiens-finland",
       "fontes_secundarias": [],
       "captured_at": "2026-12-22T16:18:20Z",
-      "updated_at": "2026-12-28T19:34:40Z",
+      "updated_at": "2026-12-29T08:13:57Z",
       "prioridade": 45,
       "curadoria": {
         "oculto": false,
@@ -31599,7 +31693,7 @@
       "source_url": "https://on-the-move.org/news/mecam-residential-fellowships-postdoctoral-and-advanced-scholars-tunisia",
       "fontes_secundarias": [],
       "captured_at": "2026-12-23T08:14:21Z",
-      "updated_at": "2026-12-28T19:34:40Z",
+      "updated_at": "2026-12-29T08:13:57Z",
       "prioridade": 45,
       "curadoria": {
         "oculto": false,
@@ -32229,7 +32323,7 @@
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:41:13Z",
       "updated_at": "2026-11-02T01:50:59Z",
-      "prioridade": 65,
+      "prioridade": 55,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -32309,7 +32403,7 @@
       "source_url": "https://periodicos.unemat.br/recs/pt_BR/announcement/view/84",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-28T19:34:19Z",
+      "updated_at": "2026-12-29T08:13:38Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -32475,7 +32569,7 @@
       "data_limite": "2026-12-28",
       "fluxo_continuo": false,
       "data_abertura": "2026-11-30",
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "Narva Art Residency (NART), together with Tallinn University’s (TLU) research project ‘From Transition to Transformations: Commoning Securities, Green Practices and Livelihoods’, has announced an open call for a two-month funded artistic research fellowship.",
       "link_inscricao": "https://www.nart.ee/en/open-call-tallinn-university-artistic-research-fellowship-at-nart/",
       "link_edital": "https://on-the-move.org/news/narva-art-residency-artistic-research-fellowship-2027-commoning-securities-green-practices-and",
@@ -32486,8 +32580,8 @@
       "source_url": "https://on-the-move.org/news/narva-art-residency-artistic-research-fellowship-2027-commoning-securities-green-practices-and",
       "fontes_secundarias": [],
       "captured_at": "2026-11-30T08:16:05Z",
-      "updated_at": "2026-12-03T08:15:03Z",
-      "prioridade": 45,
+      "updated_at": "2026-12-29T08:30:21Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -32498,7 +32592,15 @@
         "coleta:onthemove"
       ],
       "valores_coletados": {},
-      "historico": [],
+      "historico": [
+        {
+          "em": "2026-12-29T08:30:21Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
+        }
+      ],
       "aliases": [],
       "revisao_pendente": false
     },
@@ -32738,7 +32840,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1033",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-28T19:34:19Z",
+      "updated_at": "2026-12-29T08:13:38Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -32849,7 +32951,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1066",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-28T19:34:19Z",
+      "updated_at": "2026-12-29T08:13:38Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -33489,7 +33591,7 @@
       "source_url": "https://on-the-move.org/news/polaris-call-evaluators-remote",
       "fontes_secundarias": [],
       "captured_at": "2026-12-17T08:13:46Z",
-      "updated_at": "2026-12-28T19:34:40Z",
+      "updated_at": "2026-12-29T08:13:57Z",
       "prioridade": 30,
       "curadoria": {
         "oculto": false,
@@ -34008,7 +34110,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1056",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-28T19:34:19Z",
+      "updated_at": "2026-12-29T08:13:38Z",
       "prioridade": 0,
       "curadoria": {
         "oculto": false,
@@ -34219,7 +34321,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1088",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-28T19:34:19Z",
+      "updated_at": "2026-12-29T08:13:38Z",
       "prioridade": 0,
       "curadoria": {
         "oculto": false,
@@ -34418,13 +34520,13 @@
       "link_edital": "https://on-the-move.org/news/rencontres-audiovisuelles-video-mapping-awards-2027-france",
       "observacoes": null,
       "imagem": "https://on-the-move.org/sites/default/files/news/2026-12/VMF27_Call_global_900-500.jpeg",
-      "imagem_verificada_em": "2026-12-15T06:06:25Z",
+      "imagem_verificada_em": "2026-12-29T08:30:22Z",
       "fonte": "onthemove",
       "source_url": "https://on-the-move.org/news/rencontres-audiovisuelles-video-mapping-awards-2027-france",
       "fontes_secundarias": [],
       "captured_at": "2026-12-15T05:50:55Z",
       "updated_at": "2026-12-21T18:26:18Z",
-      "prioridade": 55,
+      "prioridade": 45,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -35174,7 +35276,7 @@
       "source_url": "https://on-the-move.org/news/sac-international-curatorial-residency-programme-2027-spain-remote",
       "fontes_secundarias": [],
       "captured_at": "2026-12-28T08:18:45Z",
-      "updated_at": "2026-12-28T19:34:40Z",
+      "updated_at": "2026-12-29T08:13:57Z",
       "prioridade": 55,
       "curadoria": {
         "oculto": false,
@@ -36308,7 +36410,7 @@
       "link_edital": "https://on-the-move.org/news/st-regis-veniceartelier-pop-installation-during-venice-architecture-biennale-2027-italy",
       "observacoes": null,
       "imagem": "https://on-the-move.org/sites/default/files/news/2026-12/Artelier-venice.jpg",
-      "imagem_verificada_em": "2026-12-15T06:06:25Z",
+      "imagem_verificada_em": "2026-12-29T08:30:22Z",
       "fonte": "onthemove",
       "source_url": "https://on-the-move.org/news/st-regis-veniceartelier-pop-installation-during-venice-architecture-biennale-2027-italy",
       "fontes_secundarias": [],
@@ -36589,7 +36691,7 @@
       "source_url": "https://periodicos.ufba.br/index.php/contemporaneaposcom/announcement/view/1019",
       "fontes_secundarias": [],
       "captured_at": "2026-11-13T16:50:27Z",
-      "updated_at": "2026-12-28T19:34:19Z",
+      "updated_at": "2026-12-29T08:13:38Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -37116,7 +37218,7 @@
       "data_limite": "2026-12-28",
       "fluxo_continuo": false,
       "data_abertura": "2026-12-07",
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "Ukrainian Cultural Foundation and Cultural Vistas (Germany) are accepting applications for the Artistic Mobility call within the Cultural Horizons programme, co-funded by the European Union.",
       "link_inscricao": "https://ucf.in.ua/en/news/mobilnist-eu",
       "link_edital": "https://on-the-move.org/news/ukrainian-cultural-foundationcultural-vistas-artistic-mobility-ukrainian-arts-workers-2027",
@@ -37127,8 +37229,8 @@
       "source_url": "https://on-the-move.org/news/ukrainian-cultural-foundationcultural-vistas-artistic-mobility-ukrainian-arts-workers-2027",
       "fontes_secundarias": [],
       "captured_at": "2026-12-07T22:15:38Z",
-      "updated_at": "2026-12-11T02:13:58Z",
-      "prioridade": 40,
+      "updated_at": "2026-12-29T08:30:21Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -37139,7 +37241,15 @@
         "coleta:onthemove"
       ],
       "valores_coletados": {},
-      "historico": [],
+      "historico": [
+        {
+          "em": "2026-12-29T08:30:21Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
+        }
+      ],
       "aliases": [],
       "revisao_pendente": false
     },
