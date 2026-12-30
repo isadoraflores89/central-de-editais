@@ -2,7 +2,7 @@
   "schema": 2,
   "licenca": "CC-BY-4.0",
   "atribuicao": "Central de Editais — Flores Educação e Cultura e Ponto de Cultura Lab Garra. Dados sob CC-BY 4.0; cite também a fonte original de cada registro (campo source_url).",
-  "total": 426,
+  "total": 429,
   "editais": [
     {
       "id": "2-premio-pretas-potencias-instituto-feira-preta-5cb0d7",
@@ -266,7 +266,7 @@
       "source_url": "https://on-the-move.org/news/421-residency-artists-west-asia-north-africa-and-south-asia-2027-uae",
       "fontes_secundarias": [],
       "captured_at": "2026-12-25T08:19:04Z",
-      "updated_at": "2026-12-29T16:52:55Z",
+      "updated_at": "2026-12-30T08:17:47Z",
       "prioridade": 35,
       "curadoria": {
         "oculto": false,
@@ -2026,7 +2026,7 @@
       "source_url": "https://on-the-move.org/news/british-councilvilla-karo-design-climate-2027-residency-uk-and-west-african-based-designers",
       "fontes_secundarias": [],
       "captured_at": "2026-12-18T08:15:08Z",
-      "updated_at": "2026-12-29T16:52:55Z",
+      "updated_at": "2026-12-30T08:17:47Z",
       "prioridade": 80,
       "curadoria": {
         "oculto": false,
@@ -2654,7 +2654,7 @@
       "source_url": "https://seer.ufrgs.br/index.php/horizontesantropologicos/announcement/view/2127",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-29T16:52:11Z",
+      "updated_at": "2026-12-30T08:12:48Z",
       "prioridade": 10,
       "curadoria": {
         "oculto": false,
@@ -2736,7 +2736,7 @@
       "source_url": "https://seer.ufrgs.br/index.php/horizontesantropologicos/announcement/view/2234",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-29T16:52:11Z",
+      "updated_at": "2026-12-30T08:12:48Z",
       "prioridade": 0,
       "curadoria": {
         "oculto": false,
@@ -3836,7 +3836,7 @@
       "source_url": "https://revistas.usp.br/extraprensa/pt_BR/announcement/view/2105",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-29T16:52:11Z",
+      "updated_at": "2026-12-30T08:12:48Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -3918,7 +3918,7 @@
       "source_url": "https://revistas.usp.br/extraprensa/pt_BR/announcement/view/2088",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-29T16:52:11Z",
+      "updated_at": "2026-12-30T08:12:48Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -5013,7 +5013,7 @@
       "source_url": "https://on-the-move.org/news/eu-com-e-call-participatory-art-projects-germany-france-italy",
       "fontes_secundarias": [],
       "captured_at": "2026-12-21T08:19:01Z",
-      "updated_at": "2026-12-29T16:52:55Z",
+      "updated_at": "2026-12-30T08:17:47Z",
       "prioridade": 55,
       "curadoria": {
         "oculto": false,
@@ -6954,7 +6954,7 @@
       "source_url": "https://on-the-move.org/news/gasworksupe-foundation-2027-residency-artists-baltics-uk",
       "fontes_secundarias": [],
       "captured_at": "2026-12-29T08:13:57Z",
-      "updated_at": "2026-12-29T16:52:55Z",
+      "updated_at": "2026-12-30T08:17:47Z",
       "prioridade": 45,
       "curadoria": {
         "oculto": false,
@@ -7205,7 +7205,7 @@
       "data_limite": "2026-12-29",
       "fluxo_continuo": false,
       "data_abertura": "2026-12-22",
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "The gnration and the Theater of Figures are coming together to promote the open call Binary.",
       "link_inscricao": "https://teatrodasfiguras.pt/teatro/iniciativas-e-projetos/binario",
       "link_edital": "https://on-the-move.org/news/gnrationteatro-das-figuras-performance-work-media-art-residency-and-presentation-2027-portugal",
@@ -7216,8 +7216,8 @@
       "source_url": "https://on-the-move.org/news/gnrationteatro-das-figuras-performance-work-media-art-residency-and-presentation-2027-portugal",
       "fontes_secundarias": [],
       "captured_at": "2026-12-23T08:14:21Z",
-      "updated_at": "2026-12-29T16:52:55Z",
-      "prioridade": 25,
+      "updated_at": "2026-12-30T08:34:38Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -7228,7 +7228,15 @@
         "coleta:onthemove"
       ],
       "valores_coletados": {},
-      "historico": [],
+      "historico": [
+        {
+          "em": "2026-12-30T08:34:38Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
+        }
+      ],
       "aliases": [],
       "revisao_pendente": false
     },
@@ -7645,7 +7653,7 @@
       "fontes_secundarias": [],
       "captured_at": "2026-12-14T08:13:26Z",
       "updated_at": "2026-12-16T19:12:36Z",
-      "prioridade": 65,
+      "prioridade": 55,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -12493,7 +12501,7 @@
       "fontes_secundarias": [],
       "captured_at": "2026-12-06T17:32:44Z",
       "updated_at": "2026-12-06T17:32:44Z",
-      "prioridade": 25,
+      "prioridade": 45,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -12992,7 +13000,7 @@
       "data_limite": "2026-12-29",
       "fluxo_continuo": false,
       "data_abertura": null,
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "Secretaria da Cultura lança seis editais para o audiovisual gaúcho com investimento de mais de R$ 35 milhões - Secretaria da Cultura Conteúdo [1] Menu [2] Busca [3] Acessibilidade Contraste Contraste Fale conosco Mapa do site Início do conteúdo Inicial Notícias Secretaria da Cultura lança seis Voltar Imprimir RSS --> Quatro editais já estão com inscrições abertas e os outros dois abrem em janeiro Por Ascom Sedac A Secretaria da Cultura (Sedac) lançou seis novos editais voltados ao fortalecimento da cadeia produtiva do audiovisual no Rio Grande do Sul.",
       "link_inscricao": "https://cultura.rs.gov.br/secretaria-da-cultura-lanca-seis-editais-para-o-audiovisual-gaucho-com-investimento-de-mais-de-r-35-milhoes",
       "link_edital": "https://cultura.rs.gov.br/secretaria-da-cultura-lanca-seis-editais-para-o-audiovisual-gaucho-com-investimento-de-mais-de-r-35-milhoes",
@@ -13003,8 +13011,8 @@
       "source_url": "https://cultura.rs.gov.br/secretaria-da-cultura-lanca-seis-editais-para-o-audiovisual-gaucho-com-investimento-de-mais-de-r-35-milhoes",
       "fontes_secundarias": [],
       "captured_at": "2026-12-29T16:53:14Z",
-      "updated_at": "2026-12-29T16:53:14Z",
-      "prioridade": 10,
+      "updated_at": "2026-12-30T08:34:38Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -13016,7 +13024,15 @@
         "fonte:secretaria-da-cultura-do-rio-grande-do-sul"
       ],
       "valores_coletados": {},
-      "historico": [],
+      "historico": [
+        {
+          "em": "2026-12-30T08:34:38Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
+        }
+      ],
       "aliases": [],
       "revisao_pendente": false
     },
@@ -13106,6 +13122,87 @@
           "motivo": "prazo vencido"
         }
       ],
+      "aliases": [],
+      "revisao_pendente": false
+    },
+    {
+      "id": "https-cultura-rs-gov-br-ultima-semana-de-inscricoes-para-o-4d7d1a",
+      "titulo": "Última semana de inscrições para o 1º Prêmio Internacional de Composição Ospa-Banrisul",
+      "orgao": "Secretaria da Cultura do Rio Grande do Sul",
+      "vertical": "fomento",
+      "idiomas": [
+        "pt"
+      ],
+      "pais_organizador": "BR",
+      "elegivel_brasileiros": null,
+      "formato": null,
+      "taxa_inscricao": null,
+      "taxa_moeda": null,
+      "cobre": [],
+      "moeda": null,
+      "valor_original": null,
+      "valor_brl_estimado": null,
+      "cotacao_data": null,
+      "modalidade": null,
+      "formato_academico": null,
+      "periodico": null,
+      "evento": null,
+      "issn": null,
+      "qualis": null,
+      "indexadores": [],
+      "apc": null,
+      "apc_moeda": null,
+      "data_resumo": null,
+      "data_texto_completo": null,
+      "data_evento": null,
+      "tema_dossie": null,
+      "organizadores": [],
+      "link_normas": null,
+      "tipo_apoio": null,
+      "mecanismo": [],
+      "leis_estaduais": [],
+      "exige_projeto_aprovado": null,
+      "abrangencia": "estadual",
+      "ufs": [
+        "RS"
+      ],
+      "cidades": [],
+      "areas": [],
+      "publico_prioritario": [],
+      "proponente": [],
+      "valor_por_projeto_min": null,
+      "valor_por_projeto_max": null,
+      "valor_total": null,
+      "valor_texto": null,
+      "prazo_texto": "até às 23h59 de 4 de janeiro de 2027, horário de Brasília",
+      "data_limite": "2027-01-04",
+      "fluxo_continuo": false,
+      "data_abertura": null,
+      "status": "aberto",
+      "resumo": "Última semana de inscrições para o 1º Prêmio Internacional de Composição Ospa-Banrisul - Secretaria da Cultura Conteúdo [1] Menu [2] Busca [3] Acessibilidade Contraste Contraste Fale conosco Mapa do site Início do conteúdo Inicial Notícias Última semana de inscrições para Voltar Imprimir RSS --> Composições inscritas deverão ter duração de 25 a 30 minutos - Foto: Vinícius Angeli/Divulgação Ospa Por ASCOM OSPA / EDIÇÃO: ASCOM SEDAC As inscrições para o 1º Prêmio Internacional de Composição Ospa-Banrisul se encerram na próxima segunda-feira (4/1).",
+      "link_inscricao": "https://cultura.rs.gov.br/ultima-semana-de-inscricoes-para-o-1-premio-internacional-de-composicao-ospa-banrisul",
+      "link_edital": "https://cultura.rs.gov.br/ultima-semana-de-inscricoes-para-o-1-premio-internacional-de-composicao-ospa-banrisul",
+      "observacoes": "Lido de Secretaria da Cultura do Rio Grande do Sul em 2026-12-30 pelo buscador.",
+      "imagem": "https://cultura.rs.gov.br/upload/recortes/202612/29154314_199196_GD.jpg",
+      "imagem_verificada_em": "2026-12-30T08:34:39Z",
+      "fonte": "secretaria-da-cultura-do-rio-grande-do-sul",
+      "source_url": "https://cultura.rs.gov.br/ultima-semana-de-inscricoes-para-o-1-premio-internacional-de-composicao-ospa-banrisul",
+      "fontes_secundarias": [],
+      "captured_at": "2026-12-30T08:18:04Z",
+      "updated_at": "2026-12-30T08:18:04Z",
+      "prioridade": 10,
+      "curadoria": {
+        "oculto": false,
+        "destaque": false,
+        "tags": [],
+        "nota": null
+      },
+      "marcadores": [
+        "coleta:pagina",
+        "fonte:secretaria-da-cultura-do-rio-grande-do-sul"
+      ],
+      "valores_coletados": {},
+      "historico": [],
       "aliases": [],
       "revisao_pendente": false
     },
@@ -14412,7 +14509,7 @@
       "fontes_secundarias": [],
       "captured_at": "2026-12-28T19:34:57Z",
       "updated_at": "2026-12-28T19:34:57Z",
-      "prioridade": 20,
+      "prioridade": 10,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -17427,7 +17524,7 @@
       "data_limite": "2026-12-29",
       "fluxo_continuo": false,
       "data_abertura": null,
-      "status": "prorrogado",
+      "status": "encerrado",
       "resumo": "The Fine Arts Film Festival 2027 · Radar de Editais Radar de Editais Editais Abertos Um mapa dos editais culturais no Brasil e no mundo.",
       "link_inscricao": "https://portaldaproducaocultural.com.br/editais/1dac87b0-99c5-44a2-a594-8de282c5f47d",
       "link_edital": "https://portaldaproducaocultural.com.br/editais/1dac87b0-99c5-44a2-a594-8de282c5f47d",
@@ -17438,8 +17535,8 @@
       "source_url": "https://portaldaproducaocultural.com.br/editais/3e329e1e-138c-426e-9c32-2ea7df5ec7d1",
       "fontes_secundarias": [],
       "captured_at": "2026-12-12T01:59:27Z",
-      "updated_at": "2026-12-26T08:36:19Z",
-      "prioridade": 35,
+      "updated_at": "2026-12-30T08:34:38Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -17493,6 +17590,13 @@
           "antes": "encerrado",
           "depois": "prorrogado",
           "motivo": null
+        },
+        {
+          "em": "2026-12-30T08:34:38Z",
+          "campo": "status",
+          "antes": "prorrogado",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
         }
       ],
       "aliases": [],
@@ -17549,7 +17653,7 @@
       "data_limite": "2026-12-29",
       "fluxo_continuo": false,
       "data_abertura": null,
-      "status": "prorrogado",
+      "status": "encerrado",
       "resumo": "Edital Seleção de Projetos Incentivados Sicredi · Radar de Editais Radar de Editais Editais Abertos Um mapa dos editais culturais no Brasil e no mundo.",
       "link_inscricao": "https://portaldaproducaocultural.com.br/editais/cd5ac6c5-3476-4ad5-a36f-2b1631d42ee7",
       "link_edital": "https://portaldaproducaocultural.com.br/editais/cd5ac6c5-3476-4ad5-a36f-2b1631d42ee7",
@@ -17560,8 +17664,8 @@
       "source_url": "https://portaldaproducaocultural.com.br/editais/76048896-16f4-4ba6-902f-a3919ae07b4e",
       "fontes_secundarias": [],
       "captured_at": "2026-11-21T08:14:25Z",
-      "updated_at": "2026-12-26T08:36:19Z",
-      "prioridade": 35,
+      "updated_at": "2026-12-30T08:34:38Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -17776,6 +17880,13 @@
           "antes": "encerrado",
           "depois": "prorrogado",
           "motivo": null
+        },
+        {
+          "em": "2026-12-30T08:34:38Z",
+          "campo": "status",
+          "antes": "prorrogado",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
         }
       ],
       "aliases": [],
@@ -20443,6 +20554,86 @@
       "revisao_pendente": true
     },
     {
+      "id": "https-www-argentina-gob-ar-cultura-convocatorias-17882-3ee215",
+      "titulo": "Abierta INCAA: cortometraje de animación 2026 Una nueva edición del concurso cortometraje de animación, una convocatoria para realizadores que tengan un proyecto original, de temática libre, y quieran",
+      "orgao": "Ministerio de Cultura / Secretaría de Cultura",
+      "vertical": "open_call",
+      "idiomas": [
+        "en"
+      ],
+      "pais_organizador": "AR",
+      "elegivel_brasileiros": null,
+      "formato": null,
+      "taxa_inscricao": null,
+      "taxa_moeda": null,
+      "cobre": [],
+      "moeda": null,
+      "valor_original": null,
+      "valor_brl_estimado": null,
+      "cotacao_data": null,
+      "modalidade": null,
+      "formato_academico": null,
+      "periodico": null,
+      "evento": null,
+      "issn": null,
+      "qualis": null,
+      "indexadores": [],
+      "apc": null,
+      "apc_moeda": null,
+      "data_resumo": null,
+      "data_texto_completo": null,
+      "data_evento": null,
+      "tema_dossie": null,
+      "organizadores": [],
+      "link_normas": null,
+      "tipo_apoio": null,
+      "mecanismo": [],
+      "leis_estaduais": [],
+      "exige_projeto_aprovado": null,
+      "abrangencia": "internacional",
+      "ufs": [],
+      "cidades": [],
+      "areas": [],
+      "publico_prioritario": [],
+      "proponente": [],
+      "valor_por_projeto_min": null,
+      "valor_por_projeto_max": null,
+      "valor_total": null,
+      "valor_texto": null,
+      "prazo_texto": null,
+      "data_limite": null,
+      "fluxo_continuo": false,
+      "data_abertura": null,
+      "status": "indefinido",
+      "resumo": "Convocatorias Cultura | Argentina.gob.ar Presidencia de la Nación Pasar al contenido principal Inicio Presidencia de la Nación Cultura Convocatorias, becas y concursos INCAA: cortometraje de animación 2026 abierta Del 21 de diciembre de 2026 al 28 de enero de 2027 .",
+      "link_inscricao": "https://www.argentina.gob.ar/cultura/convocatorias/17882",
+      "link_edital": "https://www.argentina.gob.ar/cultura/convocatorias/17882",
+      "observacoes": "Lido de Ministerio de Cultura / Secretaría de Cultura em 2026-12-30 pelo buscador. Sem prazo confirmado: confira na fonte e aprove com campos.data_limite.",
+      "imagem": null,
+      "imagem_verificada_em": null,
+      "fonte": "ministerio-de-cultura-secretaria-de-cultura",
+      "source_url": "https://www.argentina.gob.ar/cultura/convocatorias/17882",
+      "fontes_secundarias": [],
+      "captured_at": "2026-12-30T08:18:04Z",
+      "updated_at": "2026-12-30T08:18:04Z",
+      "prioridade": 0,
+      "curadoria": {
+        "oculto": false,
+        "destaque": false,
+        "tags": [],
+        "nota": null
+      },
+      "marcadores": [
+        "coleta:pagina",
+        "fonte:ministerio-de-cultura-secretaria-de-cultura",
+        "aguardando_aprovacao"
+      ],
+      "valores_coletados": {},
+      "historico": [],
+      "aliases": [],
+      "revisao_pendente": true
+    },
+    {
       "id": "https-www-ba-gov-br-fpc-iniciativas-edital-de-festa-feiras-427d99",
       "titulo": "Edital de Festas, Feiras e Festivais… DLL",
       "orgao": "Fundação Pedro Calmon",
@@ -20575,7 +20766,7 @@
       "data_limite": "2026-12-29",
       "fluxo_continuo": false,
       "data_abertura": null,
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "Projetos incentivados - Fundos dos Direitos do Idoso --> --> Ir para o conteudo Portal do Governo Brasileiro Atualize sua Barra de Governo Portal do Governo Brasileiro logo English Acessibilidade A+ A- ⁣ Threads do BNDES LinkedIn do BNDES Facebook do BNDES X do BNDES YouTube do BNDES TikTok do BNDES Instagram BNDES Data Financiamentos Transparência Desenvolvimento Sustentável Conhecimento Imprensa Busca Busca {} --> Z7_L9KEH4O0LOD070ADC6NP6310R0 --> Z7_L9KEH4O0LOD070ADC6NP6310R1 NO TOPO - INÍCIO --> Curtir Compartilhar Tweetar .",
       "link_inscricao": "https://www.bndes.gov.br/wps/portal/site/home/onde-atuamos/social/edital-projetos-fundo-idoso/!ut/p/z0/fY1JEoIwEEXP4oJlKnEoLJc4VFmKw1J7QwUSoRHSaBqH2wsegOX_7w8S5EWC0y_MNSM5XXX6CmESL_ab7eyk4tNazVW0XoXHczgdq-VY7iQMB7oFLB8PiCRk5Nh-WF5SZ6xP0HlGbrP_U6AKqm2gqENCc6tr8oHylGHPrEHWlWieVFomL26tMyTQkKf-YPI8rA65hEZzIdDdOnOo0dwh_b6j0Q-2tgHg",
       "link_edital": "https://www.bndes.gov.br/wps/portal/site/home/onde-atuamos/social/edital-projetos-fundo-idoso/!ut/p/z0/fY1JEoIwEEXP4oJlKnEoLJc4VFmKw1J7QwUSoRHSaBqH2wsegOX_7w8S5EWC0y_MNSM5XXX6CmESL_ab7eyk4tNazVW0XoXHczgdq-VY7iQMB7oFLB8PiCRk5Nh-WF5SZ6xP0HlGbrP_U6AKqm2gqENCc6tr8oHylGHPrEHWlWieVFomL26tMyTQkKf-YPI8rA65hEZzIdDdOnOo0dwh_b6j0Q-2tgHg",
@@ -20586,8 +20777,8 @@
       "source_url": "https://www.bndes.gov.br/?1dmy&amp;urile=wcm%3apath%3a%2Fbndes_institucional%2Fhome%2Fonde-atuamos%2Fsocial%2Fedital-projetos-fundo-idoso",
       "fontes_secundarias": [],
       "captured_at": "2026-11-25T08:16:39Z",
-      "updated_at": "2026-12-09T08:33:44Z",
-      "prioridade": 35,
+      "updated_at": "2026-12-30T08:34:38Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -20628,6 +20819,13 @@
           "antes": "indefinido",
           "depois": "aberto",
           "motivo": null
+        },
+        {
+          "em": "2026-12-30T08:34:38Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
         }
       ],
       "aliases": [],
@@ -29865,7 +30063,7 @@
       "source_url": "https://on-the-move.org/news/imma-creative-europe-grant-writer-remote",
       "fontes_secundarias": [],
       "captured_at": "2026-12-24T08:14:33Z",
-      "updated_at": "2026-12-29T16:52:55Z",
+      "updated_at": "2026-12-30T08:17:47Z",
       "prioridade": 10,
       "curadoria": {
         "oculto": false,
@@ -30683,7 +30881,7 @@
       "source_url": "https://on-the-move.org/news/kucku-residence-2027-kucku-sapiens-finland",
       "fontes_secundarias": [],
       "captured_at": "2026-12-22T16:18:20Z",
-      "updated_at": "2026-12-29T16:52:55Z",
+      "updated_at": "2026-12-30T08:17:47Z",
       "prioridade": 45,
       "curadoria": {
         "oculto": false,
@@ -31781,7 +31979,7 @@
       "source_url": "https://on-the-move.org/news/mecam-residential-fellowships-postdoctoral-and-advanced-scholars-tunisia",
       "fontes_secundarias": [],
       "captured_at": "2026-12-23T08:14:21Z",
-      "updated_at": "2026-12-29T16:52:55Z",
+      "updated_at": "2026-12-30T08:17:47Z",
       "prioridade": 45,
       "curadoria": {
         "oculto": false,
@@ -32491,7 +32689,7 @@
       "source_url": "https://periodicos.unemat.br/recs/pt_BR/announcement/view/84",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-29T16:52:11Z",
+      "updated_at": "2026-12-30T08:12:48Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -32928,7 +33126,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1033",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-29T16:52:11Z",
+      "updated_at": "2026-12-30T08:12:48Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -33039,7 +33237,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1066",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-29T16:52:11Z",
+      "updated_at": "2026-12-30T08:12:48Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -34198,7 +34396,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1056",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-29T16:52:11Z",
+      "updated_at": "2026-12-30T08:12:48Z",
       "prioridade": 0,
       "curadoria": {
         "oculto": false,
@@ -34409,7 +34607,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1088",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-29T16:52:11Z",
+      "updated_at": "2026-12-30T08:12:48Z",
       "prioridade": 0,
       "curadoria": {
         "oculto": false,
@@ -35364,7 +35562,7 @@
       "source_url": "https://on-the-move.org/news/sac-international-curatorial-residency-programme-2027-spain-remote",
       "fontes_secundarias": [],
       "captured_at": "2026-12-28T08:18:45Z",
-      "updated_at": "2026-12-29T16:52:55Z",
+      "updated_at": "2026-12-30T08:17:47Z",
       "prioridade": 55,
       "curadoria": {
         "oculto": false,
@@ -36504,7 +36702,7 @@
       "fontes_secundarias": [],
       "captured_at": "2026-12-15T05:50:55Z",
       "updated_at": "2026-12-22T16:18:20Z",
-      "prioridade": 55,
+      "prioridade": 45,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -37338,6 +37536,92 @@
           "motivo": "prazo vencido"
         }
       ],
+      "aliases": [],
+      "revisao_pendente": false
+    },
+    {
+      "id": "university-saskatchewan-structurist-creative-research-3bbb01",
+      "titulo": "University of Saskatchewan: Structurist Creative Research Fellowship 2027–2028 (Canada)",
+      "orgao": null,
+      "vertical": "open_call",
+      "idiomas": [
+        "en"
+      ],
+      "pais_organizador": "CA",
+      "elegivel_brasileiros": true,
+      "formato": "bolsa_mobilidade",
+      "taxa_inscricao": null,
+      "taxa_moeda": null,
+      "cobre": [
+        "passagem",
+        "hospedagem"
+      ],
+      "moeda": null,
+      "valor_original": null,
+      "valor_brl_estimado": null,
+      "cotacao_data": null,
+      "modalidade": "hibrida",
+      "formato_academico": null,
+      "periodico": null,
+      "evento": null,
+      "issn": null,
+      "qualis": null,
+      "indexadores": [],
+      "apc": null,
+      "apc_moeda": null,
+      "data_resumo": null,
+      "data_texto_completo": null,
+      "data_evento": null,
+      "tema_dossie": null,
+      "organizadores": [],
+      "link_normas": null,
+      "tipo_apoio": null,
+      "mecanismo": [],
+      "leis_estaduais": [],
+      "exige_projeto_aprovado": null,
+      "abrangencia": null,
+      "ufs": [],
+      "cidades": [
+        "Canada"
+      ],
+      "areas": [
+        "multi",
+        "artes_visuais"
+      ],
+      "publico_prioritario": [],
+      "proponente": [],
+      "valor_por_projeto_min": null,
+      "valor_por_projeto_max": null,
+      "valor_total": null,
+      "valor_texto": null,
+      "prazo_texto": null,
+      "data_limite": "2027-01-12",
+      "fluxo_continuo": false,
+      "data_abertura": "2026-12-30",
+      "status": "aberto",
+      "resumo": "The Structurist Creative Research Fellowship (SCRF) was established to carry forward the critical intentions of The Structurist, an international, interdisciplinary journal founded in 1960 by Eli Bornstein that addresses art, architecture, ecology, culture, and communication.",
+      "link_inscricao": "https://kagcag.usask.ca/engage/special-projects/structurist/fellowship.php",
+      "link_edital": "https://on-the-move.org/news/university-saskatchewan-structurist-creative-research-fellowship-2027-2028-canada",
+      "observacoes": null,
+      "imagem": "https://on-the-move.org/sites/default/files/news/2026-12/Structurists.jpg",
+      "imagem_verificada_em": "2026-12-30T08:34:39Z",
+      "fonte": "onthemove",
+      "source_url": "https://on-the-move.org/news/university-saskatchewan-structurist-creative-research-fellowship-2027-2028-canada",
+      "fontes_secundarias": [],
+      "captured_at": "2026-12-30T08:17:47Z",
+      "updated_at": "2026-12-30T08:17:47Z",
+      "prioridade": 55,
+      "curadoria": {
+        "oculto": false,
+        "destaque": false,
+        "tags": [],
+        "nota": null
+      },
+      "marcadores": [
+        "coleta:onthemove"
+      ],
+      "valores_coletados": {},
+      "historico": [],
       "aliases": [],
       "revisao_pendente": false
     },
