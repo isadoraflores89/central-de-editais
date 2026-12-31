@@ -2662,7 +2662,7 @@
       "source_url": "https://seer.ufrgs.br/index.php/horizontesantropologicos/announcement/view/2127",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-31T08:13:36Z",
+      "updated_at": "2026-12-31T16:52:29Z",
       "prioridade": 10,
       "curadoria": {
         "oculto": false,
@@ -2744,7 +2744,7 @@
       "source_url": "https://seer.ufrgs.br/index.php/horizontesantropologicos/announcement/view/2234",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-31T08:13:36Z",
+      "updated_at": "2026-12-31T16:52:29Z",
       "prioridade": 0,
       "curadoria": {
         "oculto": false,
@@ -2918,7 +2918,7 @@
       "source_url": "https://periodicos.ufba.br/index.php/pculturais/announcement/view/972",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-31T08:13:36Z",
+      "updated_at": "2026-12-31T16:52:29Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -3844,7 +3844,7 @@
       "source_url": "https://revistas.usp.br/extraprensa/pt_BR/announcement/view/2105",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-31T08:13:36Z",
+      "updated_at": "2026-12-31T16:52:29Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -3926,7 +3926,7 @@
       "source_url": "https://revistas.usp.br/extraprensa/pt_BR/announcement/view/2088",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-31T08:13:36Z",
+      "updated_at": "2026-12-31T16:52:29Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -4009,7 +4009,7 @@
       "source_url": "https://periodicos.ufba.br/index.php/contemporaneaposcom/announcement/view/995",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-31T08:13:36Z",
+      "updated_at": "2026-12-31T16:52:29Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -19039,14 +19039,14 @@
       "valor_por_projeto_max": null,
       "valor_total": null,
       "valor_texto": null,
-      "prazo_texto": "Inscrições abertas de 03/12/2026 a 03/01/2027 às 23:59 Para se inscrever é preciso ter uma",
-      "data_limite": "2027-01-03",
+      "prazo_texto": "Inscrições: até 04/01/2027 dez 12, 2026 ∙ Pago 2 Partilhar 💰 Remuneração: R$ 8",
+      "data_limite": "2027-01-04",
       "fluxo_continuo": false,
       "data_abertura": null,
       "status": "prorrogado",
       "resumo": "Prosas | Entre para a conversa Menu {{'editais' | translate}} {{ 'esqueceu-senha.possui-perfil' | translate }}?",
-      "link_inscricao": "https://produtos.prosas.com.br/editais/edital?edital_id=20626",
-      "link_edital": "https://produtos.prosas.com.br/editais/edital?edital_id=20626",
+      "link_inscricao": "https://produtos.prosas.com.br/editais/edital?edital_id=20533",
+      "link_edital": "https://produtos.prosas.com.br/editais/edital?edital_id=20533",
       "observacoes": "Lido de LabEC — Oportunidades em 2026-11-19 pelo buscador. Sem prazo confirmado: confira na fonte e aprove com campos.data_limite.",
       "imagem": "https://mapacultural.secult.ce.gov.br/assets/img/share-ca-3154003589-1789578174.png",
       "imagem_verificada_em": "2026-12-18T15:43:39Z",
@@ -19054,7 +19054,7 @@
       "source_url": "https://produtos.prosas.com.br/editais/edital?edital_id=19865",
       "fontes_secundarias": [],
       "captured_at": "2026-11-19T20:35:47Z",
-      "updated_at": "2026-12-31T08:31:57Z",
+      "updated_at": "2026-12-31T17:09:08Z",
       "prioridade": 35,
       "curadoria": {
         "oculto": false,
@@ -19970,6 +19970,27 @@
           "campo": "link_inscricao",
           "antes": "https://produtos.prosas.com.br/editais/edital?edital_id=19943",
           "depois": "https://produtos.prosas.com.br/editais/edital?edital_id=20626",
+          "motivo": null
+        },
+        {
+          "em": "2026-12-31T17:09:08Z",
+          "campo": "data_limite",
+          "antes": "2027-01-03",
+          "depois": "2027-01-04",
+          "motivo": "prorrogado"
+        },
+        {
+          "em": "2026-12-31T17:09:08Z",
+          "campo": "prazo_texto",
+          "antes": "Inscrições abertas de 03/12/2026 a 03/01/2027 às 23:59 Para se inscrever é preciso ter uma",
+          "depois": "Inscrições: até 04/01/2027 dez 12, 2026 ∙ Pago 2 Partilhar 💰 Remuneração: R$ 8",
+          "motivo": null
+        },
+        {
+          "em": "2026-12-31T17:09:08Z",
+          "campo": "link_inscricao",
+          "antes": "https://produtos.prosas.com.br/editais/edital?edital_id=20626",
+          "depois": "https://produtos.prosas.com.br/editais/edital?edital_id=20533",
           "motivo": null
         }
       ],
@@ -27155,7 +27176,7 @@
       "link_edital": "https://www.gov.br/povosindigenas/pt-br/governo-federal-intensifica-acoes-de-prevencao-e-combate-aos-incendios-florestais-no-para",
       "observacoes": "Lido de Ministério dos Povos Indígenas em 2026-12-03 pelo buscador.",
       "imagem": "https://www.gov.br/povosindigenas/pt-br/governo-federal-intensifica-acoes-de-prevencao-e-combate-aos-incendios-florestais-no-para/@@images/image-800-e28712560b7654fdff0c6d2ece6e5c17.jpeg",
-      "imagem_verificada_em": "2026-12-17T15:43:46Z",
+      "imagem_verificada_em": "2026-12-31T17:09:08Z",
       "fonte": "ministerio-dos-povos-indigenas",
       "source_url": "https://www.gov.br/povosindigenas/pt-br/governo-federal-intensifica-acoes-de-prevencao-e-combate-aos-incendios-florestais-no-para",
       "fontes_secundarias": [],
@@ -27633,7 +27654,7 @@
       "link_edital": "https://www.kunsten.be/en/calls/airwg-residency-programme-2027",
       "observacoes": "Lido de Flanders State of the Art / Kunstenpunt em 2026-12-03 pelo buscador.",
       "imagem": "https://kunstenpunt-wp.imgix.net/sites/4718/2026/11/WEB_airWG_Open-call_2027_DEF.jpg?w=1200&h=630&auto=format%2Ccompress&fit=crop&crop=faces%2Centropy",
-      "imagem_verificada_em": "2026-12-17T15:43:46Z",
+      "imagem_verificada_em": "2026-12-31T17:09:08Z",
       "fonte": "flanders-state-of-the-art-kunstenpunt",
       "source_url": "https://www.kunsten.be/en/calls/airwg-residency-programme-2027",
       "fontes_secundarias": [],
@@ -28446,7 +28467,7 @@
       "link_edital": "https://www.kunsten.be/en/calls/pitch-your-new-creation-during-plateforme-at-kunstenfestivaldesarts",
       "observacoes": "Lido de Flanders State of the Art / Kunstenpunt em 2026-12-03 pelo buscador.",
       "imagem": "https://kunstenpunt-wp.imgix.net/sites/4718/2026/12/Scherm­afbeelding-2026-12-02-om-10.30.37.png?w=1200&h=630&auto=format%2Ccompress&fit=crop&crop=faces%2Centropy",
-      "imagem_verificada_em": "2026-12-17T15:43:46Z",
+      "imagem_verificada_em": "2026-12-31T17:09:08Z",
       "fonte": "flanders-state-of-the-art-kunstenpunt",
       "source_url": "https://www.kunsten.be/en/calls/pitch-your-new-creation-during-plateforme-at-kunstenfestivaldesarts",
       "fontes_secundarias": [],
@@ -32839,7 +32860,7 @@
       "source_url": "https://periodicos.unemat.br/recs/pt_BR/announcement/view/84",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-31T08:13:36Z",
+      "updated_at": "2026-12-31T16:52:29Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -33276,7 +33297,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1033",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-31T08:13:36Z",
+      "updated_at": "2026-12-31T16:52:29Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -33387,7 +33408,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1066",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-31T08:13:36Z",
+      "updated_at": "2026-12-31T16:52:29Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -34546,7 +34567,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1056",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-31T08:13:36Z",
+      "updated_at": "2026-12-31T16:52:29Z",
       "prioridade": 0,
       "curadoria": {
         "oculto": false,
@@ -34757,7 +34778,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1088",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-31T08:13:36Z",
+      "updated_at": "2026-12-31T16:52:29Z",
       "prioridade": 0,
       "curadoria": {
         "oculto": false,
@@ -37213,7 +37234,7 @@
       "source_url": "https://periodicos.ufba.br/index.php/contemporaneaposcom/announcement/view/1019",
       "fontes_secundarias": [],
       "captured_at": "2026-11-13T16:50:27Z",
-      "updated_at": "2026-12-31T08:13:36Z",
+      "updated_at": "2026-12-31T16:52:29Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
