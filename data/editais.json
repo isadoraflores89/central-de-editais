@@ -166,7 +166,7 @@
       "data_limite": "2026-12-31",
       "fluxo_continuo": false,
       "data_abertura": "2026-10-28",
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "2200 gives emerging artists time and space away from their usual routine.",
       "link_inscricao": "https://2200.ch",
       "link_edital": "https://on-the-move.org/news/2200-2027-residency-emerging-artists-switzerland",
@@ -177,8 +177,8 @@
       "source_url": "https://on-the-move.org/news/2200-2027-residency-emerging-artists-switzerland",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:41:13Z",
-      "updated_at": "2026-11-02T18:59:24Z",
-      "prioridade": 35,
+      "updated_at": "2027-01-01T08:30:09Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -189,7 +189,15 @@
         "coleta:onthemove"
       ],
       "valores_coletados": {},
-      "historico": [],
+      "historico": [
+        {
+          "em": "2027-01-01T08:30:09Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
+        }
+      ],
       "aliases": [],
       "revisao_pendente": false
     },
@@ -266,7 +274,7 @@
       "source_url": "https://on-the-move.org/news/421-residency-artists-west-asia-north-africa-and-south-asia-2027-uae",
       "fontes_secundarias": [],
       "captured_at": "2026-12-25T08:19:04Z",
-      "updated_at": "2026-12-31T08:13:56Z",
+      "updated_at": "2027-01-01T08:15:09Z",
       "prioridade": 35,
       "curadoria": {
         "oculto": false,
@@ -340,7 +348,7 @@
       "data_limite": "2026-12-31",
       "fluxo_continuo": false,
       "data_abertura": "2026-12-09",
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "Dancing Routes is calling for applications from artists and creative groups working in contemporary dance, performance, and the performing arts to apply for its fifth edition, 16–18 April 2027 in Komotini, Greece.",
       "link_inscricao": "https://www.dancingrouteskomotini.gr/open-call/",
       "link_edital": "https://on-the-move.org/news/5th-dancing-routes-komotini-festival-greece",
@@ -351,8 +359,8 @@
       "source_url": "https://on-the-move.org/news/5th-dancing-routes-komotini-festival-greece",
       "fontes_secundarias": [],
       "captured_at": "2026-12-09T23:50:59Z",
-      "updated_at": "2026-12-11T08:20:50Z",
-      "prioridade": 25,
+      "updated_at": "2027-01-01T08:30:09Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -363,7 +371,15 @@
         "coleta:onthemove"
       ],
       "valores_coletados": {},
-      "historico": [],
+      "historico": [
+        {
+          "em": "2027-01-01T08:30:09Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
+        }
+      ],
       "aliases": [],
       "revisao_pendente": false
     },
@@ -2662,7 +2678,7 @@
       "source_url": "https://seer.ufrgs.br/index.php/horizontesantropologicos/announcement/view/2127",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-31T16:52:29Z",
+      "updated_at": "2027-01-01T08:12:30Z",
       "prioridade": 10,
       "curadoria": {
         "oculto": false,
@@ -2744,7 +2760,7 @@
       "source_url": "https://seer.ufrgs.br/index.php/horizontesantropologicos/announcement/view/2234",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-31T16:52:29Z",
+      "updated_at": "2027-01-01T08:12:30Z",
       "prioridade": 0,
       "curadoria": {
         "oculto": false,
@@ -3844,7 +3860,7 @@
       "source_url": "https://revistas.usp.br/extraprensa/pt_BR/announcement/view/2105",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-31T16:52:29Z",
+      "updated_at": "2027-01-01T08:12:30Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -3926,7 +3942,7 @@
       "source_url": "https://revistas.usp.br/extraprensa/pt_BR/announcement/view/2088",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-31T16:52:29Z",
+      "updated_at": "2027-01-01T08:12:30Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -4083,7 +4099,7 @@
       "data_limite": "2026-12-31",
       "fluxo_continuo": false,
       "data_abertura": null,
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "Cadastro contínuo da Celesc para projetos esportivos aprovados no Programa de Incentivo ao Esporte (PIE) de Santa Catarina, com seleção para recebimento de patrocínio com recursos próprios da empresa.",
       "link_inscricao": "https://prosas.com.br/editais/17521-edital-0012026-de-cadastro-de-projetos-do-programa-de-incentivo-ao-esporte-pie",
       "link_edital": null,
@@ -4100,8 +4116,8 @@
         }
       ],
       "captured_at": "2026-09-24T12:00:00-03:00",
-      "updated_at": "2026-09-24T12:00:00-03:00",
-      "prioridade": 10,
+      "updated_at": "2027-01-01T08:30:09Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -4113,7 +4129,15 @@
         "aba:lei_do_esporte"
       ],
       "valores_coletados": {},
-      "historico": [],
+      "historico": [
+        {
+          "em": "2027-01-01T08:30:09Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
+        }
+      ],
       "aliases": [],
       "revisao_pendente": false
     },
@@ -5029,7 +5053,7 @@
       "source_url": "https://on-the-move.org/news/eu-com-e-call-participatory-art-projects-germany-france-italy",
       "fontes_secundarias": [],
       "captured_at": "2026-12-21T08:19:01Z",
-      "updated_at": "2026-12-31T08:13:56Z",
+      "updated_at": "2027-01-01T08:15:09Z",
       "prioridade": 55,
       "curadoria": {
         "oculto": false,
@@ -5928,7 +5952,7 @@
       "data_limite": "2026-12-31",
       "fluxo_continuo": false,
       "data_abertura": null,
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "Programa de renúncia fiscal do ICMS da Bahia com R$ 15 milhões para 2026: empresas patrocinam projetos aprovados pelo Estado, com complemento de recursos próprios. Projetos de música, teatro, dança, audiovisual, literatura e culturas populares. Inscrição eletrônica pelo Clique Fomento (SIIC); atingido o teto, projetos aprovados sem captação aguardam o exercício seguinte.",
       "link_inscricao": "https://siic.cultura.ba.gov.br/clique_fomento/inscricoes/index",
       "link_edital": null,
@@ -5945,8 +5969,8 @@
         }
       ],
       "captured_at": "2026-09-24T12:00:00-03:00",
-      "updated_at": "2026-09-24T12:00:00-03:00",
-      "prioridade": 50,
+      "updated_at": "2027-01-01T08:30:09Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -5958,7 +5982,15 @@
         "aba:editais"
       ],
       "valores_coletados": {},
-      "historico": [],
+      "historico": [
+        {
+          "em": "2027-01-01T08:30:09Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
+        }
+      ],
       "aliases": [],
       "revisao_pendente": false
     },
@@ -6978,7 +7010,7 @@
       "source_url": "https://on-the-move.org/news/gasworksupe-foundation-2027-residency-artists-baltics-uk",
       "fontes_secundarias": [],
       "captured_at": "2026-12-29T08:13:57Z",
-      "updated_at": "2026-12-31T08:13:56Z",
+      "updated_at": "2027-01-01T08:15:09Z",
       "prioridade": 45,
       "curadoria": {
         "oculto": false,
@@ -7057,7 +7089,7 @@
       "data_limite": "2026-12-31",
       "fluxo_continuo": false,
       "data_abertura": "2026-11-30",
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "The George Town Festival (GTF) invites artists, creative practitioners and groups from Malaysia and around the world to share their ideas and propose programmes for GTF 2027, scheduled to take place in Penang, Malaysia from 6 to 15 August 2027.",
       "link_inscricao": "https://gtwhi.com.my/george-town-festival/",
       "link_edital": "https://on-the-move.org/news/george-town-festival-2027-international-open-call-malaysia",
@@ -7068,8 +7100,8 @@
       "source_url": "https://on-the-move.org/news/george-town-festival-2027-international-open-call-malaysia",
       "fontes_secundarias": [],
       "captured_at": "2026-11-30T08:16:05Z",
-      "updated_at": "2026-12-04T08:13:36Z",
-      "prioridade": 45,
+      "updated_at": "2027-01-01T08:30:09Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -7080,7 +7112,15 @@
         "coleta:onthemove"
       ],
       "valores_coletados": {},
-      "historico": [],
+      "historico": [
+        {
+          "em": "2027-01-01T08:30:09Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
+        }
+      ],
       "aliases": [],
       "revisao_pendente": false
     },
@@ -7248,7 +7288,7 @@
       "source_url": "https://on-the-move.org/news/gnrationteatro-das-figuras-performance-work-media-art-residency-and-presentation-2027-portugal",
       "fontes_secundarias": [],
       "captured_at": "2026-12-23T08:14:21Z",
-      "updated_at": "2026-12-31T08:13:56Z",
+      "updated_at": "2027-01-01T08:15:09Z",
       "prioridade": 0,
       "curadoria": {
         "oculto": false,
@@ -9224,7 +9264,7 @@
       "data_limite": "2026-12-31",
       "fluxo_continuo": false,
       "data_abertura": null,
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "Edital CELESC Esporte 2026: Guia de Captação e Inscrição · Capitaai Índice do artigo + Quem pode aplicar (e quem deveria nem tentar) Perfis aceitos pelo edital Quem não se encaixa O que esse edital realmente financia Áreas temáticas elegíveis Faixas de valor e estruturação financeira Como aplicar passo a passo Os 5 erros que mais reprovam projetos similares Como aumentar suas chances de aprovação Antes de começar a escrever Durante a escrita do projeto Antes de submeter Perguntas frequentes sobre o edital Quem exatamente pode aplicar neste edital?",
       "link_inscricao": "https://capitaai.com.br/captacao/edital-0012026-cadastro-projetos-programa-incentivo-esporte-pie-7f5yez",
       "link_edital": "https://capitaai.com.br/captacao/edital-0012026-cadastro-projetos-programa-incentivo-esporte-pie-7f5yez",
@@ -9235,8 +9275,8 @@
       "source_url": "https://capitaai.com.br/captacao/edital-0012026-cadastro-projetos-programa-incentivo-esporte-pie-7f5yez",
       "fontes_secundarias": [],
       "captured_at": "2026-11-22T08:15:17Z",
-      "updated_at": "2026-11-22T08:15:17Z",
-      "prioridade": 35,
+      "updated_at": "2027-01-01T08:30:09Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -9248,7 +9288,15 @@
         "fonte:capitaai"
       ],
       "valores_coletados": {},
-      "historico": [],
+      "historico": [
+        {
+          "em": "2027-01-01T08:30:09Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
+        }
+      ],
       "aliases": [],
       "revisao_pendente": false
     },
@@ -15438,7 +15486,7 @@
       "data_limite": "2026-12-31",
       "fluxo_continuo": false,
       "data_abertura": null,
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "Instituto Cultural Vale | Chamada Instituto Cultural Vale 2026 Chamada Instituto Cultural Vale 2026 – Instituto Cultural Vale Instituto Cultural Vale Editais Chamada Instituto Cultural Vale 2026 Chamada Instituto Cultural Vale 2026 A Vale anuncia as 53 iniciativas culturais contempladas pela 7ª edição do edital nacional Chamada Instituto Cultural Vale.",
       "link_inscricao": "https://institutoculturalvale.org/editais/chamada-instituto-cultural-vale",
       "link_edital": "https://institutoculturalvale.org/editais/chamada-instituto-cultural-vale",
@@ -15449,8 +15497,8 @@
       "source_url": "https://institutoculturalvale.org/editais/chamada-instituto-cultural-vale",
       "fontes_secundarias": [],
       "captured_at": "2026-11-24T08:15:55Z",
-      "updated_at": "2026-11-24T08:15:55Z",
-      "prioridade": 35,
+      "updated_at": "2027-01-01T08:30:09Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -15462,7 +15510,15 @@
         "fonte:instituto-cultural-vale"
       ],
       "valores_coletados": {},
-      "historico": [],
+      "historico": [
+        {
+          "em": "2027-01-01T08:30:09Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
+        }
+      ],
       "aliases": [],
       "revisao_pendente": false
     },
@@ -19045,8 +19101,8 @@
       "data_abertura": null,
       "status": "prorrogado",
       "resumo": "Prosas | Entre para a conversa Menu {{'editais' | translate}} {{ 'esqueceu-senha.possui-perfil' | translate }}?",
-      "link_inscricao": "https://produtos.prosas.com.br/editais/edital?edital_id=20533",
-      "link_edital": "https://produtos.prosas.com.br/editais/edital?edital_id=20533",
+      "link_inscricao": "https://produtos.prosas.com.br/editais/edital?edital_id=20377",
+      "link_edital": "https://produtos.prosas.com.br/editais/edital?edital_id=20377",
       "observacoes": "Lido de LabEC — Oportunidades em 2026-11-19 pelo buscador. Sem prazo confirmado: confira na fonte e aprove com campos.data_limite.",
       "imagem": "https://mapacultural.secult.ce.gov.br/assets/img/share-ca-3154003589-1789578174.png",
       "imagem_verificada_em": "2026-12-18T15:43:39Z",
@@ -19054,7 +19110,7 @@
       "source_url": "https://produtos.prosas.com.br/editais/edital?edital_id=19865",
       "fontes_secundarias": [],
       "captured_at": "2026-11-19T20:35:47Z",
-      "updated_at": "2026-12-31T17:09:08Z",
+      "updated_at": "2027-01-01T08:30:09Z",
       "prioridade": 35,
       "curadoria": {
         "oculto": false,
@@ -19991,6 +20047,13 @@
           "campo": "link_inscricao",
           "antes": "https://produtos.prosas.com.br/editais/edital?edital_id=20626",
           "depois": "https://produtos.prosas.com.br/editais/edital?edital_id=20533",
+          "motivo": null
+        },
+        {
+          "em": "2027-01-01T08:30:09Z",
+          "campo": "link_inscricao",
+          "antes": "https://produtos.prosas.com.br/editais/edital?edital_id=20533",
+          "depois": "https://produtos.prosas.com.br/editais/edital?edital_id=20377",
           "motivo": null
         }
       ],
@@ -27648,7 +27711,7 @@
       "data_limite": "2026-12-31",
       "fluxo_continuo": false,
       "data_abertura": null,
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "airWG residency programme 2027 | Flanders Arts Institute Our offices are open!",
       "link_inscricao": "https://www.kunsten.be/en/calls/airwg-residency-programme-2027",
       "link_edital": "https://www.kunsten.be/en/calls/airwg-residency-programme-2027",
@@ -27659,8 +27722,8 @@
       "source_url": "https://www.kunsten.be/en/calls/airwg-residency-programme-2027",
       "fontes_secundarias": [],
       "captured_at": "2026-12-03T08:15:20Z",
-      "updated_at": "2026-12-03T08:15:20Z",
-      "prioridade": 10,
+      "updated_at": "2027-01-01T08:30:09Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -27672,7 +27735,15 @@
         "fonte:flanders-state-of-the-art-kunstenpunt"
       ],
       "valores_coletados": {},
-      "historico": [],
+      "historico": [
+        {
+          "em": "2027-01-01T08:30:09Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
+        }
+      ],
       "aliases": [],
       "revisao_pendente": false
     },
@@ -28632,7 +28703,7 @@
       "fontes_secundarias": [],
       "captured_at": "2026-12-10T08:16:44Z",
       "updated_at": "2026-12-10T08:16:44Z",
-      "prioridade": 20,
+      "prioridade": 10,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -30034,7 +30105,7 @@
       "data_limite": "2026-12-31",
       "fluxo_continuo": false,
       "data_abertura": null,
-      "status": "prorrogado",
+      "status": "encerrado",
       "resumo": "Chamada do ICMS Cultural da Paraíba voltada à indução de produções cinematográficas no estado. Inscrição pela plataforma Prosas.",
       "link_inscricao": "https://prosas.com.br/editais/17421",
       "link_edital": null,
@@ -30051,8 +30122,8 @@
         }
       ],
       "captured_at": "2026-09-24T12:00:00-03:00",
-      "updated_at": "2026-09-24T12:00:00-03:00",
-      "prioridade": 20,
+      "updated_at": "2027-01-01T08:30:09Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -30064,7 +30135,15 @@
         "aba:editais"
       ],
       "valores_coletados": {},
-      "historico": [],
+      "historico": [
+        {
+          "em": "2027-01-01T08:30:09Z",
+          "campo": "status",
+          "antes": "prorrogado",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
+        }
+      ],
       "aliases": [],
       "revisao_pendente": false
     },
@@ -30226,7 +30305,7 @@
       "source_url": "https://on-the-move.org/news/imma-creative-europe-grant-writer-remote",
       "fontes_secundarias": [],
       "captured_at": "2026-12-24T08:14:33Z",
-      "updated_at": "2026-12-31T08:13:56Z",
+      "updated_at": "2027-01-01T08:15:09Z",
       "prioridade": 10,
       "curadoria": {
         "oculto": false,
@@ -31052,7 +31131,7 @@
       "source_url": "https://on-the-move.org/news/kucku-residence-2027-kucku-sapiens-finland",
       "fontes_secundarias": [],
       "captured_at": "2026-12-22T16:18:20Z",
-      "updated_at": "2026-12-31T08:13:56Z",
+      "updated_at": "2027-01-01T08:15:09Z",
       "prioridade": 45,
       "curadoria": {
         "oculto": false,
@@ -31137,7 +31216,7 @@
       "fontes_secundarias": [],
       "captured_at": "2026-12-09T23:50:59Z",
       "updated_at": "2026-12-14T00:18:20Z",
-      "prioridade": 55,
+      "prioridade": 45,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -31293,7 +31372,7 @@
       "data_limite": "2026-12-31",
       "fluxo_continuo": true,
       "data_abertura": null,
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "Lei nº 11.438/2006 permite a pessoas físicas e jurídicas destinar parte do Imposto de Renda para patrocinar ou doar a projetos esportivos e paradesportivos (educacional, participação, rendimento). Entidades esportivas sem fins lucrativos, com no mínimo 1 ano de atuação e sem débitos federais, cadastram-se e submetem projetos pelo Sistema da Lei de Incentivo ao Esporte (SLI).",
       "link_inscricao": "https://sli.mds.gov.br/",
       "link_edital": "https://www.gov.br/esporte/pt-br/acoes-e-programas/lei-de-incentivo-ao-esporte",
@@ -31310,8 +31389,8 @@
         }
       ],
       "captured_at": "2026-09-24T12:00:00-03:00",
-      "updated_at": "2026-09-24T12:00:00-03:00",
-      "prioridade": 65,
+      "updated_at": "2027-01-01T08:30:09Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -31323,7 +31402,15 @@
         "aba:lei_do_esporte"
       ],
       "valores_coletados": {},
-      "historico": [],
+      "historico": [
+        {
+          "em": "2027-01-01T08:30:09Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
+        }
+      ],
       "aliases": [],
       "revisao_pendente": false
     },
@@ -31847,7 +31934,7 @@
       "data_limite": "2026-12-31",
       "fluxo_continuo": false,
       "data_abertura": "2026-11-30",
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "The Maja Arte Contemporanea Artist Residency 2027 call is open to female artists born after 1 January 1988 who express their creativity through photography.",
       "link_inscricao": "https://www.majartecontemporanea.com/en/artists-residency-2027/",
       "link_edital": "https://on-the-move.org/news/maja-arte-contemporanea-photography-residency-2027-women-artists-italy",
@@ -31858,8 +31945,8 @@
       "source_url": "https://on-the-move.org/news/maja-arte-contemporanea-photography-residency-2027-women-artists-italy",
       "fontes_secundarias": [],
       "captured_at": "2026-11-30T08:16:05Z",
-      "updated_at": "2026-12-07T08:14:32Z",
-      "prioridade": 10,
+      "updated_at": "2027-01-01T08:30:09Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -31870,7 +31957,15 @@
         "coleta:onthemove"
       ],
       "valores_coletados": {},
-      "historico": [],
+      "historico": [
+        {
+          "em": "2027-01-01T08:30:09Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
+        }
+      ],
       "aliases": [],
       "revisao_pendente": false
     },
@@ -32150,7 +32245,7 @@
       "source_url": "https://on-the-move.org/news/mecam-residential-fellowships-postdoctoral-and-advanced-scholars-tunisia",
       "fontes_secundarias": [],
       "captured_at": "2026-12-23T08:14:21Z",
-      "updated_at": "2026-12-31T08:13:56Z",
+      "updated_at": "2027-01-01T08:15:09Z",
       "prioridade": 45,
       "curadoria": {
         "oculto": false,
@@ -32860,7 +32955,7 @@
       "source_url": "https://periodicos.unemat.br/recs/pt_BR/announcement/view/84",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-31T16:52:29Z",
+      "updated_at": "2027-01-01T08:12:30Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -33297,7 +33392,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1033",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-31T16:52:29Z",
+      "updated_at": "2027-01-01T08:12:30Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -33408,7 +33503,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1066",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-31T16:52:29Z",
+      "updated_at": "2027-01-01T08:12:30Z",
       "prioridade": 25,
       "curadoria": {
         "oculto": false,
@@ -34778,7 +34873,7 @@
       "source_url": "https://periodicos.uff.br/pragmatizes/announcement/view/1088",
       "fontes_secundarias": [],
       "captured_at": "2026-10-31T13:40:43Z",
-      "updated_at": "2026-12-31T16:52:29Z",
+      "updated_at": "2027-01-01T08:12:30Z",
       "prioridade": 0,
       "curadoria": {
         "oculto": false,
@@ -34885,7 +34980,7 @@
       "data_limite": "2026-12-31",
       "fluxo_continuo": false,
       "data_abertura": "2026-12-10",
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "ren AiR is calling for applications from artists worldwide, regardless of where they are based, for their online residency.",
       "link_inscricao": "https://www.ren.global/air",
       "link_edital": "https://on-the-move.org/news/ren-air-2027-digital-residency-online",
@@ -34896,8 +34991,8 @@
       "source_url": "https://on-the-move.org/news/ren-air-2027-digital-residency-online",
       "fontes_secundarias": [],
       "captured_at": "2026-12-10T08:16:28Z",
-      "updated_at": "2026-12-14T08:13:26Z",
-      "prioridade": 30,
+      "updated_at": "2027-01-01T08:30:09Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -34908,7 +35003,15 @@
         "coleta:onthemove"
       ],
       "valores_coletados": {},
-      "historico": [],
+      "historico": [
+        {
+          "em": "2027-01-01T08:30:09Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
+        }
+      ],
       "aliases": [],
       "revisao_pendente": false
     },
@@ -35733,7 +35836,7 @@
       "source_url": "https://on-the-move.org/news/sac-international-curatorial-residency-programme-2027-spain-remote",
       "fontes_secundarias": [],
       "captured_at": "2026-12-28T08:18:45Z",
-      "updated_at": "2026-12-31T08:13:56Z",
+      "updated_at": "2027-01-01T08:15:09Z",
       "prioridade": 55,
       "curadoria": {
         "oculto": false,
@@ -36682,7 +36785,7 @@
       "source_url": "https://on-the-move.org/news/snark-research-residency-2027-italy",
       "fontes_secundarias": [],
       "captured_at": "2026-12-31T08:13:56Z",
-      "updated_at": "2026-12-31T08:13:56Z",
+      "updated_at": "2027-01-01T08:15:09Z",
       "prioridade": 35,
       "curadoria": {
         "oculto": false,
@@ -37490,7 +37593,7 @@
       "data_limite": "2026-12-31",
       "fluxo_continuo": false,
       "data_abertura": "2026-12-07",
-      "status": "aberto",
+      "status": "encerrado",
       "resumo": "Established in 2026 in partnership with Olmsted County Environmental Resources, the Transforming Trash Artist-in-Residence Programme provides paid opportunities for artists to create original artwork using reclaimed materials from local waste streams.",
       "link_inscricao": "https://www.transformingtrash.org/residency",
       "link_edital": "https://on-the-move.org/news/transforming-trash-2027-artist-residence-usa",
@@ -37501,8 +37604,8 @@
       "source_url": "https://on-the-move.org/news/transforming-trash-2027-artist-residence-usa",
       "fontes_secundarias": [],
       "captured_at": "2026-12-07T22:15:38Z",
-      "updated_at": "2026-12-11T02:13:58Z",
-      "prioridade": 55,
+      "updated_at": "2027-01-01T08:30:09Z",
+      "prioridade": 0,
       "curadoria": {
         "oculto": false,
         "destaque": false,
@@ -37513,7 +37616,15 @@
         "coleta:onthemove"
       ],
       "valores_coletados": {},
-      "historico": [],
+      "historico": [
+        {
+          "em": "2027-01-01T08:30:09Z",
+          "campo": "status",
+          "antes": "aberto",
+          "depois": "encerrado",
+          "motivo": "prazo vencido"
+        }
+      ],
       "aliases": [],
       "revisao_pendente": false
     },
@@ -37866,7 +37977,7 @@
       "source_url": "https://on-the-move.org/news/university-saskatchewan-structurist-creative-research-fellowship-2027-2028-canada",
       "fontes_secundarias": [],
       "captured_at": "2026-12-30T08:17:47Z",
-      "updated_at": "2026-12-31T08:13:56Z",
+      "updated_at": "2027-01-01T08:15:09Z",
       "prioridade": 55,
       "curadoria": {
         "oculto": false,
