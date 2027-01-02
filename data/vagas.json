@@ -1,9 +1,23 @@
 {
- "atualizado_em": "2027-01-01",
+ "atualizado_em": "2027-01-02",
  "fonte": "busca diária na web (agente Claude)",
  "licenca": "CC BY 4.0",
- "total": 38,
+ "total": 39,
  "itens": [
+  {
+   "titulo": "Pessoa Educadora (PJ/MEI)",
+   "organizacao": "MAM Rio — Museu de Arte Moderna do Rio de Janeiro",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "remoto": false,
+   "area": "museus",
+   "regime": "pj",
+   "prazo": "",
+   "salario": "R$ 3.000",
+   "resumo": "Vaga PJ/MEI para atuação educativa no MAM Rio, com folga às segundas e um dia de home office na semana, divulgada por portal de vagas do terceiro setor.",
+   "link": "https://remoteok.com/remote-jobs/remote-pj-pessoa-educadora-mam-rj-rio-de-janeiro-rj-portal-vagas-terceiro-setor-1132921",
+   "visto_em": "2027-01-02"
+  },
   {
    "titulo": "Seleção de Agentes Palmarinos — cultura afro-brasileira (Edital nº 02/2026)",
    "organizacao": "Fundação Casa de Rui Barbosa / Ministério da Cultura / Fundação Cultural Palmares",
